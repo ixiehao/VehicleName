@@ -11,7 +11,7 @@
 ![CI](https://img.shields.io/github/actions/workflow/status/ixiehao/VehicleName/validate.yml?label=validate)
 
 <p align="center">
-  <img src="vehicle-names-database/assets/banner.jpg" alt="VehicleName" width="100%" />
+  <img src="website/assets/vehicle-name-banner.webp" alt="VehicleName 四语汽车名称资料库横幅：英文、简体中文、繁体中文与日文车名对照" width="1280" height="640" />
 </p>
 
 ## 开源信息
