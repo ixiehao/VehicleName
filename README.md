@@ -6,7 +6,7 @@
 
 ![Data version](https://img.shields.io/badge/data-v1.2.0-2ea44f)
 ![Brands](https://img.shields.io/badge/brands-164-blue)
-![Models](https://img.shields.io/badge/models-3030-blue)
+![Models](https://img.shields.io/badge/models-3032-blue)
 ![License](https://img.shields.io/badge/license-CC%20BY--SA%204.0-lightgrey)
 ![CI](https://img.shields.io/github/actions/workflow/status/ixiehao/VehicleName/validate.yml?label=validate)
 

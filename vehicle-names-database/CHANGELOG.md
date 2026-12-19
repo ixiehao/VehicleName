@@ -11,8 +11,20 @@ This project loosely follows Semantic Versioning 2.0.0 (MAJOR.MINOR.PATCH):
 
 ## [Unreleased]
 
+### 新增 Added
+
+- 新增 871 条有官方来源的车名由来记录（带释义的车型 338 → 1209），补充 `explained_name_form`、`canonical_name_form` 等校验字段；同步重建 `dist/` 合并产物，并让官网按官方对应的名称列显示释义。
+- Added 871 officially sourced model-name origin records (models with an origin 338 → 1209), with `explained_name_form` / `canonical_name_form` validation fields; rebuilt the `dist/` artifacts and updated the website to show each origin beside its verified name column.
+
+### 数据修正 Data fixes
+
+- 校正铃木 XBee、国际版 S-Cross、印度 Grand Vitara 与日本 Landy 的市场/销售状态；新增“暂停接单”状态，区分暂停售新订单与永久停产。
+- Corrected the market and sales states for Suzuki XBee, global S-Cross, India-market Grand Vitara, and Japan-market Landy; added `order-suspended` to distinguish a pause in new orders from permanent discontinuation.
+
 ### Documentation
 
+- 中英文 README 增补官方车名由来记录规范，四语 README 同步 `order-suspended` 状态说明；根目录徽章中的车型数更新为 3032。
+- Added the official name-origin recording rules to the Chinese/English READMEs, documented `order-suspended` in all four READMEs, and updated the root README model count badge to 3032.
 - 新增繁體中文與日語的 README、貢獻指南，並在所有入口文件建立四語導航。
 - Added Traditional Chinese and Japanese README/contribution guides, with four-language navigation across entry documents.
 
