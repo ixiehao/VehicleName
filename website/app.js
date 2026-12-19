@@ -83,9 +83,9 @@
   }
 
   function nameOriginColumn(model) {
-    // Follow the model's canonical spelling column; source_language describes only the cited page.
+    // Anchor beside the verified name form, not the current UI/source language; never guess a column.
     return ["en", "zh-CN", "zh-TW", "ja"].includes(model.name_origin?.canonical_name_column)
-      ? model.name_origin.canonical_name_column : "en";
+      ? model.name_origin.canonical_name_column : "";
   }
 
   function updateSummary(found, start, end) {
@@ -104,7 +104,7 @@
   }
 
   function rowMarkup(model) {
-    const state = ["current", "discontinued", "concept"].includes(String(model.status)) ? String(model.status) : "current";
+    const state = ["current", "order-suspended", "discontinued", "concept"].includes(String(model.status)) ? String(model.status) : "current";
     const labels = copy.languageLabels;
     const originColumn = model.name_origin ? nameOriginColumn(model) : "";
     return "<tr>" +
