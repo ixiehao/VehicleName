@@ -31,3 +31,6 @@ reprocess_logos.py
 
 # Local website preview artifact
 _site/
+
+# --- Local git worktrees (nested checkouts, not repository content) ---
+.worktrees/
