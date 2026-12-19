@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:mitsubishi:asx-2",
+      "summary": {
+        "en": "Mitsubishi says ASX carries forward its compact-SUV name, expanded as “Active Sports Crossover.”",
+        "zh-CN": "三菱称，ASX 沿用其紧凑型 SUV 名称，展开为“Active Sports Crossover”。",
+        "zh-TW": "三菱表示，ASX 沿用其緊湊型 SUV 名稱，展開為「Active Sports Crossover」。",
+        "ja": "三菱によると、ASXは同社のコンパクトSUVの名称を継承し、「Active Sports Crossover」を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Mitsubishi Motors to Launch the All-New ASX VR-e Battery EV in Australia and New Zealand This Year",
+      "source_url": "https://www.mitsubishi-motors.com/en/newsroom/newsrelease/2026/20260817_2.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

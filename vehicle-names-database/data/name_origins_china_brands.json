@@ -3,15 +3,15 @@
     {
       "id": "model:great-wall:big-dog",
       "summary": {
-        "en": "GWM says HAVAL Dagou’s name was chosen by users through an online vote; its logo, trim names, and colors were co-created as well.",
-        "zh-CN": "长城官方称，哈弗大狗的名称由用户线上投票选出；车型标识、配置名称与车色也由用户共创。",
-        "zh-TW": "長城官方稱，哈弗大狗的名稱由用戶線上投票選出；車型標識、配置名稱與車色也由用戶共創。",
-        "ja": "長城汽車によると、哈弗大狗（HAVAL Dagou）の名称はオンライン投票でユーザーが選び、ロゴやグレード名、車体色もユーザーとの共創で決まりました。"
+        "en": "GWM says users chose HAVAL Dagou’s name in an online vote; its English release glosses the Chinese name as “Big Dog.”",
+        "zh-CN": "长城称，哈弗“大狗”之名由用户线上投票选出；英文官方稿将其译为 Big Dog。",
+        "zh-TW": "長城表示，哈弗「大狗」之名由用戶線上投票選出；英文官方稿將其譯為 Big Dog。",
+        "ja": "長城汽車によると、HAVAL Dagouの名称はユーザー投票で決まり、英語版公式発表では中国語名を「Big Dog」と訳しています。"
       },
       "source_language": "en",
       "source_title": "Auto China 2020: GWM Rebranded as Global Mobility Technology Company to Empower Intelligent Safety Experience",
       "source_url": "https://www.gwm-global.com/news/1155916.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "zh-CN"
     },
     {
       "id": "model:mg:mg4",

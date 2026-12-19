@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:byd:seal-05",
+      "summary": {
+        "en": "BYD defines “DM-i” as “Dual Mode Intelligence”; this explains the hybrid suffix only.",
+        "zh-CN": "比亚迪官方将 DM-i 解释为 Dual Mode Intelligence（双模智能）；这里只说明混动技术后缀。",
+        "zh-TW": "比亞迪官方將 DM-i 解釋為 Dual Mode Intelligence（雙模智慧）；此處只說明混動技術後綴。",
+        "ja": "BYDは「DM-i」を「Dual Mode Intelligence」と説明しています。ここではハイブリッド技術の接尾表記のみを説明します。"
+      },
+      "source_language": "es",
+      "source_title": "Secretos de la tecnología DM-i híbrida enchufable",
+      "source_url": "https://www.byd.com/es-es/news-list/como-exprimir-al-maximo-tecnologia-dmi",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "DM-i"
+    },
+    {
+      "id": "model:byd:06-dm-i",
+      "summary": {
+        "en": "BYD defines “DM-i” as “Dual Mode Intelligence”; this explains the hybrid suffix only.",
+        "zh-CN": "比亚迪官方将 DM-i 解释为 Dual Mode Intelligence（双模智能）；这里只说明混动技术后缀。",
+        "zh-TW": "比亞迪官方將 DM-i 解釋為 Dual Mode Intelligence（雙模智慧）；此處只說明混動技術後綴。",
+        "ja": "BYDは「DM-i」を「Dual Mode Intelligence」と説明しています。ここではハイブリッド技術の接尾表記のみを説明します。"
+      },
+      "source_language": "es",
+      "source_title": "Secretos de la tecnología DM-i híbrida enchufable",
+      "source_url": "https://www.byd.com/es-es/news-list/como-exprimir-al-maximo-tecnologia-dmi",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "DM-i"
+    },
+    {
+      "id": "model:byd:07-dm-i",
+      "summary": {
+        "en": "BYD defines “DM-i” as “Dual Mode Intelligence”; this explains the hybrid suffix only.",
+        "zh-CN": "比亚迪官方将 DM-i 解释为 Dual Mode Intelligence（双模智能）；这里只说明混动技术后缀。",
+        "zh-TW": "比亞迪官方將 DM-i 解釋為 Dual Mode Intelligence（雙模智慧）；此處只說明混動技術後綴。",
+        "ja": "BYDは「DM-i」を「Dual Mode Intelligence」と説明しています。ここではハイブリッド技術の接尾表記のみを説明します。"
+      },
+      "source_language": "es",
+      "source_title": "Secretos de la tecnología DM-i híbrida enchufable",
+      "source_url": "https://www.byd.com/es-es/news-list/como-exprimir-al-maximo-tecnologia-dmi",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "DM-i"
+    }
+  ]
+}

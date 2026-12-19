@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:dongfeng:dongfeng-k6",
+      "explained_name_form": "乾坤",
+      "summary": {
+        "en": "Dongfeng says the QianKun brand name draws on the phrases “Tian Xing Jian” and “Di Shi Kun”; this explains only “QianKun,” not K6.",
+        "zh-CN": "东风官方称，“乾坤”品牌取“天行健”“地势坤”之意；此处只解释“乾坤”，不解释 K6。",
+        "zh-TW": "東風官方指出，「乾坤」品牌取「天行健」「地勢坤」之意；此處僅解釋「乾坤」，不解釋 K6。",
+        "ja": "東風公式によると、乾坤ブランド名は「天行健」「地勢坤」の句意に由来します。ここでは「乾坤」のみを説明し、K6は説明しません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "东风轻型车新品牌新产品新战略发布",
+      "source_url": "https://etp.dfmc.com.cn/xydt/002002/20251113/c0503699-457b-477d-a458-a3a69a4026d7.html"
+    }
+  ]
+}

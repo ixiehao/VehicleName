@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:great-wall:pao",
+      "summary": {
+        "en": "GWM says its overseas name POER is inspired by Chinese Pao (炮), echoes “power,” and also stands for Powerful, Off-road, Enjoyable, Reliable.",
+        "zh-CN": "长城说明，海外名 POER 取意“炮”，读音呼应 POWER，也对应 Powerful、Off-road、Enjoyable、Reliable。",
+        "zh-TW": "長城表示，海外名 POER 取意「炮」，讀音呼應 POWER，也代表 Powerful、Off-road、Enjoyable、Reliable。",
+        "ja": "長城によると、海外名POERは中国語の「炮（Pao）」に着想を得てPOWERを連想させるほか、Powerful・Off-road・Enjoyable・Reliableの頭文字を表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "zh-CN",
+      "source_title": "Auto China 2020: GWM Rebranded as Global Mobility Technology Company to Empower Intelligent Safety Experience",
+      "source_url": "https://www.gwm-global.com/news/1155916.html"
+    },
+    {
+      "id": "model:great-wall:54c5d79d7d",
+      "summary": {
+        "en": "GWM says the overseas name POER for its Pao pickup is inspired by the Chinese character 炮, echoes “power,” and also represents Powerful, Off-road, Enjoyable, Reliable.",
+        "zh-CN": "长城称，P系列皮卡的海外名 POER 灵感来自汉字“炮”，读音呼应 power，也对应 Powerful、Off-road、Enjoyable、Reliable。",
+        "zh-TW": "長城表示，P系列皮卡的海外名稱 POER 靈感來自漢字「炮」，讀音呼應 power，也對應 Powerful、Off-road、Enjoyable、Reliable。",
+        "ja": "長城によると、Pシリーズピックアップの海外名POERは漢字「炮（Pao）」に着想を得て「power」を連想させ、Powerful・Off-road・Enjoyable・Reliableも表します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "zh-CN",
+      "source_title": "Auto China 2020: GWM Rebranded as Global Mobility Technology Company to Empower Intelligent Safety Experience",
+      "source_url": "https://www.gwm-global.com/news/1155916.html"
+    },
+    {
+      "id": "model:great-wall:chitu",
+      "summary": {
+        "en": "GWM’s English release glosses Chitu as “Red Hare” (赤兔); it gives no further naming rationale.",
+        "zh-CN": "长城英文稿将 Chitu 释为“Red Hare”（赤兔），未说明进一步的命名缘由。",
+        "zh-TW": "長城英文稿將 Chitu 釋為「Red Hare」（赤兔），未說明進一步的命名緣由。",
+        "ja": "長城の英語発表では、Chituは「赤兎（Red Hare）」を指す中国語名と説明されています。命名理由の詳細はありません。"
+      },
+      "source_language": "en",
+      "source_title": "With “5+5” Best Team in History, GWM “Super Carrier” Shines at Auto Shanghai 2021",
+      "source_url": "https://www.gwm-global.com/news/3401339.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:6bebd83ff6",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota says the Chinese-market name REIZ comes from German and means “charm.”",
+        "zh-CN": "丰田称，中国市场名称 REIZ 源自德语，意为“魅力”。",
+        "zh-TW": "豐田表示，中國市場名稱 REIZ 源自德語，意為「魅力」。",
+        "ja": "トヨタによると、中国市場向けの「REIZ」はドイツ語に由来し、「魅力」を意味します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "丰田全线主力车型闪亮登场 超强阵容出击广州车展",
+      "source_url": "https://www.toyota.com.cn/mediacenter/show.php?newsid=197"
+    },
+    {
+      "id": "model:toyota:ba35c1b4bd",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Daihatsu says Terios is coined from an ancient Greek word meaning “making wishes come true.”",
+        "zh-CN": "大发称，Terios 是根据一个古希腊词创制的名称，意为“让愿望成真”。",
+        "zh-TW": "大發表示，Terios 是根據一個古希臘詞創製的名稱，意為「讓願望成真」。",
+        "ja": "ダイハツによると、Teriosは「願いをかなえる」という意味の古代ギリシャ語をもとに作られた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf"
+    },
+    {
+      "id": "model:toyota:crown-sport",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota explains only “Crown”: it means a royal crown in English; the source does not explain “Sport.”",
+        "zh-CN": "丰田只解释了名称中的“Crown”：它在英语中意为“王冠”；该资料未解释“Sport”。",
+        "zh-TW": "豐田只解釋了名稱中的「Crown」：它在英語中意為「王冠」；該資料未解釋「Sport」。",
+        "ja": "トヨタの資料が説明するのは「Crown」の部分のみで、英語で「王冠」を意味します。「Sport」の由来は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html"
+    },
+    {
+      "id": "model:toyota:crown-kluger",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota separately explains “Crown” as a royal crown and “Kluger” in the earlier Kluger L/V as German for “clever”; it does not explain the combined name.",
+        "zh-CN": "丰田分别将“Crown”释为英语“王冠”、将旧款 Kluger L/V 中的“Kluger”释为德语“聪明”；资料未解释组合名的由来。",
+        "zh-TW": "豐田分別將「Crown」釋為英語「王冠」、將舊款 Kluger L/V 中的「Kluger」釋為德語「聰明」；資料未解釋組合名稱的由來。",
+        "ja": "トヨタは「Crown」を英語で王冠、「Kluger L/V」の「Kluger」をドイツ語で賢いと説明していますが、複合名の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html"
+    },
+    {
+      "id": "model:toyota:sportcross",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota explains only “Crown”: it means a royal crown in English; the source does not explain “SportCross.”",
+        "zh-CN": "丰田只解释了名称中的“Crown”：它在英语中意为“王冠”；该资料未解释“SportCross”。",
+        "zh-TW": "豐田只解釋了名稱中的「Crown」：它在英語中意為「王冠」；該資料未解釋「SportCross」。",
+        "ja": "トヨタの資料が説明するのは「Crown」の部分のみで、英語で「王冠」を意味します。「SportCross」の由来は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html"
+    },
+    {
+      "id": "model:toyota:tacoma",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota Canada says Tacoma derives from a Native word for “snowy mountain,” chosen for its associations with outdoor strength and power.",
+        "zh-CN": "丰田加拿大称，Tacoma 源自原住民语言中意为“雪山”的词，传达户外力量感。",
+        "zh-TW": "豐田加拿大稱，Tacoma 源自原住民族語中意為「雪山」的詞，傳達戶外力量感。",
+        "ja": "トヨタ・カナダによると、Tacomaは「雪山」を意味する先住民の語に由来し、アウトドアの力強さをイメージして名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "Frequently Asked Questions — What do the different Toyota vehicle names mean?",
+      "source_url": "https://www.toyota.ca/en/frequently-asked-questions/"
+    },
+    {
+      "id": "model:toyota:sienna",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota Canada says Sienna derives from the Italian city of Siena.",
+        "zh-CN": "丰田加拿大称，Sienna 得名于意大利城市锡耶纳（Siena）。",
+        "zh-TW": "豐田加拿大稱，Sienna 得名於義大利城市錫耶納（Siena）。",
+        "ja": "トヨタ・カナダによると、Siennaはイタリアの都市Sienaに由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Frequently Asked Questions — What do the different Toyota vehicle names mean?",
+      "source_url": "https://www.toyota.ca/en/frequently-asked-questions/"
+    },
+    {
+      "id": "model:toyota:eeb271a4b3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota Canada says Venza blends “venture” and the Italian city name Monza, evoking adventure, outdoor leisure, and driving performance.",
+        "zh-CN": "丰田加拿大称，Venza 由 venture 与意大利城市 Monza 组合而成，寓意冒险、户外休闲与驾驶表现。",
+        "zh-TW": "豐田加拿大稱，Venza 由 venture 與義大利城市 Monza 組合而成，寓意冒險、戶外休閒與駕駛表現。",
+        "ja": "トヨタ・カナダによると、Venzaはventureとイタリアの都市Monzaを組み合わせた名称で、冒険心やアウトドアレジャー、走行性能を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "Frequently Asked Questions — What do the different Toyota vehicle names mean?",
+      "source_url": "https://www.toyota.ca/en/frequently-asked-questions/"
+    },
+    {
+      "id": "model:toyota:previa",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota UK says Previa derives from Italian “previdenza,” meaning providence or foresight.",
+        "zh-CN": "丰田英国称，Previa 源自意大利语 previdenza，意为“远见”或“先见之明”。",
+        "zh-TW": "豐田英國稱，Previa 源自義大利語 previdenza，意為「遠見」或「先見之明」。",
+        "ja": "トヨタUKによると、Previaはイタリア語「previdenza」（先見、先見の明）に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Toyota Previa history – revolutionary people carrier",
+      "source_url": "https://mag.toyota.co.uk/history-of-the-toyota-previa/comment-page-1/"
+    }
+  ]
+}

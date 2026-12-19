@@ -1,0 +1,51 @@
+{
+  "models": [
+    {
+      "id": "model:coway:kunlun",
+      "explained_name_form": "昆仑",
+      "summary": {
+        "en": "Kaiyi’s launch release links the name “Kunlun” to the mountain’s symbolism of exploration, resilience and ambition.",
+        "zh-CN": "凯翼官方发布稿将车型名“昆仑”与昆仑山象征的探索、坚毅与进取精神相联系。",
+        "zh-TW": "凱翼官方發布稿將車名「昆侖」與崑崙山象徵的探索、堅毅與進取精神相連結。",
+        "ja": "Kaiyi公式の発表では、車名「昆仑」は、崑崙山が象徴する探求心・不屈さ・進取の精神と結び付けられています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "“江山万里 大国之翼”，凯翼昆仑上市发布会闪耀开启！",
+      "source_url": "https://www.kaiyihome.com/perspective/all/content_1637850305502720002.jhtml"
+    },
+    {
+      "id": "model:coway:pro",
+      "explained_name_form": "Pro",
+      "summary": {
+        "en": "Kaiyi says “Pro” distinguishes this version’s product positioning and target audience from the base Xuanjie.",
+        "zh-CN": "凯翼官方说明，“Pro”用于体现该车在产品定位和目标人群上与炫界的区别。",
+        "zh-TW": "凱翼官方說明，「Pro」用來體現該車在產品定位與目標族群上和炫界的差異。",
+        "ja": "Kaiyi公式は「Pro」について、ベースモデルの炫界とは商品上の位置付けや想定する顧客層が異なることを示すと説明しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "7.49万抢鲜，凯翼炫界Pro燃擎来袭",
+      "source_url": "https://www.kaiyihome.com/perspective/all/content_2370.jhtml"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:coway:23cb5652e3",
+    "model:coway:c3",
+    "model:coway:c3r",
+    "model:coway:c3r-ev",
+    "model:coway:coway-e5",
+    "model:coway:coway-e7",
+    "model:coway:coway-ev",
+    "model:coway:coway-l8",
+    "model:coway:coway-v7",
+    "model:coway:cx3",
+    "model:coway:e3",
+    "model:coway:pro-ev",
+    "model:coway:v3",
+    "model:coway:x3",
+    "model:coway:x5",
+    "model:coway:xuandu"
+  ],
+  "review_note": "2026-10-19：以当前 dist/vehicle-names-database.json 的 Coway/Kaiyi 车型及全部 data/name_origins*.json（含 models、reviewed_model_ids）重新求差，精确核查 18 款此前未审车型。仅在凯翼官方渠道找到两条满足车型名释义口径的资料：官方昆仑上市稿将车型名“昆仑”与昆仑山象征的探索、坚毅、进取精神联系起来；官方炫界Pro预售稿明确说明“之所以命名Pro”，是因其产品定位和目标人群与炫界不同。其余 16 款均标记已审而未添加释义。官方资料还解释了“炫界”名称的字义（https://www.kaiyihome.com/perspective/all/content_1630.jhtml），但本轮未把该底款名称释义重复套到炫界Pro EV；也未把“Pro”释名扩大到该电动车，因为官方页面只将理由明确表述在炫界Pro预售稿中。昆仑L8虽含有已解释的“昆仑”词形，但现有官方材料只直接解释凯翼昆仑，未找到将释义明确应用于L8具体车型的命名资料，因此不外推。其他官方近似材料只宣布名称、介绍车型或设计，并未说明车型名由来：凯翼曾说明品牌名“COWIN”由Co+Win组成，但这是品牌词源而非车型词源（https://www.kaiyihome.com/perspective/news/content_686.jhtml）；C3R官方资料讲贝壳式仿生设计而非字母R的含义（https://www.kaiyihome.com/perspective/news/content_715.jhtml）；X3官方公告只称其定名“凯翼X3”，未解释X3（https://www.kaiyihome.com/perspective/news/content_709.jhtml）。官方产品目录和车型页可核对拾月、轩度/轩度EV、昆仑L8、江豚E5/E7等实际车型名称，但没有提供这些具体名称的词源（https://www.kaiyihome.com/；https://www.kaiyihome.com/model/xuandu；https://www.kaiyihome.com/model/jte5）。未将产品特点、设计理念、普通词义、车型代码猜测、品牌名含义或第三方报道当作正向释义。"
+}

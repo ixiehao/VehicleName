@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:buick:buick-l7",
+      "summary": {
+        "en": "Buick says “L” denotes Luxury DNA, while “7” denotes a full-size sedan.",
+        "zh-CN": "别克官方说明，L 代表 Luxury（豪华基因），7 代表大型轿车规格。",
+        "zh-TW": "別克官方說明，L 代表 Luxury（豪華基因），7 代表大型轎車規格。",
+        "ja": "ビュイック公式によると、LはLuxury（豪華のDNA）、7はフルサイズセダンの車格を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "别克至境首款新能源智能豪华轿车，命名“至境L7”",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2025/jul/0717-buick.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

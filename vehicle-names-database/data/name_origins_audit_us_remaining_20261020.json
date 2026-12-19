@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:cadillac:optiq",
+      "summary": {
+        "en": "Cadillac says “IQ” is its EV designation; this explains the suffix, not the full name “Optiq.”",
+        "zh-CN": "凯迪拉克说明，“IQ”是其电动车命名标识；这里只解释后缀，不代表“Optiq”全名释义。",
+        "zh-TW": "凱迪拉克說明，「IQ」是其電動車命名標識；此處僅解釋後綴，不代表「Optiq」全名釋義。",
+        "ja": "キャデラックによると「IQ」はEVの命名記号です。ここでは接尾部のみを説明し、「Optiq」全体の由来を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Cadillac Announces ESCALADE IQ: The first all-electric Escalade",
+      "source_url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2023/may/0522-escalade.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:cadillac:vistiq",
+      "summary": {
+        "en": "Cadillac says “IQ” is its EV designation; this explains the suffix, not the full name “Vistiq.”",
+        "zh-CN": "凯迪拉克说明，“IQ”是其电动车命名标识；这里只解释后缀，不代表“Vistiq”全名释义。",
+        "zh-TW": "凱迪拉克說明，「IQ」是其電動車命名標識；此處僅解釋後綴，不代表「Vistiq」全名釋義。",
+        "ja": "キャデラックによると「IQ」はEVの命名記号です。ここでは接尾部のみを説明し、「Vistiq」全体の由来を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Cadillac Announces ESCALADE IQ: The first all-electric Escalade",
+      "source_url": "https://news.cadillac.com/newsroom.detail.html/Pages/news/us/en/2023/may/0522-escalade.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

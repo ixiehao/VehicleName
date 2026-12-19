@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:ferrari:ferrari-f8",
+      "explained_name_form": "F8",
+      "summary": {
+        "en": "Ferrari says the F8 Tributo name celebrates its V8 engine; this note covers only the shared “F8” element.",
+        "zh-CN": "法拉利官方称，F8 Tributo 之名致敬其 V8 发动机；此处只注释共用的“F8”部分。",
+        "zh-TW": "法拉利官方指出，F8 Tributo 之名致敬其 V8 引擎；此處僅註釋共用的「F8」部分。",
+        "ja": "フェラーリ公式によると、F8 Tributoの名称はV8エンジンへの賛辞です。ここでは共通する「F8」の部分のみを注記します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ferrari F8 Tributo unveiled in Geneva",
+      "source_url": "https://www.ferrari.com/en-LS/magazine/articles/ferrari-f8-tributo-geneva-motorshow-unveil"
+    }
+  ]
+}

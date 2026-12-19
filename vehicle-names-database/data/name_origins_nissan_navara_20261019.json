@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:nissan:navara",
+      "summary": {
+        "en": "Nissan says the Navara name was inspired by Navarre in northern Spain.",
+        "zh-CN": "日产称，Navara 之名取意于西班牙北部的 Navarra 地名。",
+        "zh-TW": "日產稱，Navara 之名取意於西班牙北部的 Navarra 地名。",
+        "ja": "日産によると、Navaraの名はスペイン北部のナバラ地方に着想を得ています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Nissan Navara Trek-1°: high-spec limited edition of award-winning pick-up makes world debut",
+      "source_url": "https://europe.nissannews.com/en-GB/releases/nissan-navara-trek-1-high-spec-limited-edition-of-award-winning-pick-up-makes-world-debut?origin=channel-68d784614c45f00f2e94a0d2f717a119"
+    }
+  ]
+}

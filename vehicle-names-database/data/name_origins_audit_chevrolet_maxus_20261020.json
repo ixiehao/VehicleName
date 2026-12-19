@@ -1,0 +1,256 @@
+{
+  "models": [
+    {
+      "id": "model:maxus:d60",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not D60.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释D60。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 D60。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、D60は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:d90",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not D90.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释D90。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 D90。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、D90は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:d90-pro",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not D90 Pro.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释D90 Pro。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 D90 Pro。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、D90 Proは説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:g10",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G10.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G10。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G10。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G10は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:g20",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G20.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G20。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G20。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G20は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:g50",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G50.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G50。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G50。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G50は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:g70",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G70.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G70。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G70。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G70は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:g90",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G90.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G90。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G90。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G90は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-eg10",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not EG10.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释EG10。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 EG10。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、EG10は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-g20",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not G20 RV.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释G20房车。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 G20 房車。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、G20 RVは説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-rg10",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not RG10.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释RG10。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 RG10。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、RG10は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:t60",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not T60.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释T60。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 T60。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、T60は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:t70",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not T70.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释T70。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 T70。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、T70は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:t90",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not T90.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释T90。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 T90。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、T90は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:t90ev",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not T90EV.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释T90EV。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 T90EV。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、T90EVは説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:territory",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not Territory.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释Territory。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 Territory。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、Territoryは説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:v80",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not V80.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释V80。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 V80。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、V80は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    },
+    {
+      "id": "model:maxus:v90",
+      "canonical_name_column": "en",
+      "explained_name_form": "MAXUS",
+      "summary": {
+        "en": "SAIC defines “MAXUS” as “MAX” + “US”: MAX evokes vastness and the ocean; US stands for every user. This explains only the shared brand prefix, not V90.",
+        "zh-CN": "上汽官方将“MAXUS”解释为“MAX”与“US”的结合：MAX寓意无限、广阔的海洋形象与精神，US代表每位用户。这里只解释品牌前缀，不解释V90。",
+        "zh-TW": "上汽官方將「MAXUS」解釋為「MAX」與「US」的結合：MAX 寓意無限、廣闊的海洋形象與精神，US 代表每位用戶。此處僅解釋品牌前綴，不解釋 V90。",
+        "ja": "上汽は「MAXUS」を「MAX」＋「US」と説明しています。MAXは無限や広大な海のイメージ、USは一人ひとりのユーザーを表します。ここではブランド接頭部のみを説明し、V90は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "售价9.38万元-16.78万元，MAXUS全民定制中型SUV D60上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2019/52017.shtml"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:hongqi:938cfd29c9",
+      "summary": {
+        "en": "FAW frames Guoyao as leading the way and expressing the dignity of a great nation.",
+        "zh-CN": "一汽以“国耀领航、显大国形象之庄严”诠释“国耀”。",
+        "zh-TW": "一汽以「國耀領航、顯大國形象之莊嚴」詮釋「國耀」。",
+        "ja": "一汽は「国耀」を、先導し大国の威厳を示す名として表現しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "红旗金葵花国雅重磅上市 中国首款超豪华行政轿车耀目广州车展",
+      "source_url": "https://www.faw.com.cn/fawcn/373694/373706/5807521/index.html"
+    },
+    {
+      "id": "model:hongqi:71aac80b32",
+      "summary": {
+        "en": "FAW frames Guoli through the ideas of harmony and the dignity of a great state ceremony.",
+        "zh-CN": "一汽以“礼和天下、见大国盛礼之崇高”诠释“国礼”。",
+        "zh-TW": "一汽以「禮和天下、見大國盛禮之崇高」詮釋「國禮」。",
+        "ja": "一汽は「国礼」に、礼による調和と国家儀礼の威厳を込めています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "红旗金葵花国雅重磅上市 中国首款超豪华行政轿车耀目广州车展",
+      "source_url": "https://www.faw.com.cn/fawcn/373694/373706/5807521/index.html"
+    },
+    {
+      "id": "model:hongqi:guoli",
+      "summary": {
+        "en": "FAW frames Guoli through the ideas of harmony and the dignity of a great state ceremony.",
+        "zh-CN": "一汽以“礼和天下、见大国盛礼之崇高”诠释“国礼”。",
+        "zh-TW": "一汽以「禮和天下、見大國盛禮之崇高」詮釋「國禮」。",
+        "ja": "一汽は「国礼」に、礼による調和と国家儀礼の威厳を込めています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "红旗金葵花国雅重磅上市 中国首款超豪华行政轿车耀目广州车展",
+      "source_url": "https://www.faw.com.cn/fawcn/373694/373706/5807521/index.html"
+    },
+    {
+      "id": "model:hongqi:1d8921f9c1",
+      "summary": {
+        "en": "FAW evokes elegance and Chinese cultural refinement in its official description of Guoya.",
+        "zh-CN": "一汽以“宏雅隽逸、绘大国雅韵之华彩”诠释“国雅”。",
+        "zh-TW": "一汽以「宏雅雋逸、繪大國雅韻之華彩」詮釋「國雅」。",
+        "ja": "一汽は「国雅」を、気品と中国文化の優雅さを表す名として紹介しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "红旗金葵花国雅重磅上市 中国首款超豪华行政轿车耀目广州车展",
+      "source_url": "https://www.faw.com.cn/fawcn/373694/373706/5807521/index.html"
+    },
+    {
+      "id": "model:hongqi:4bf910ef6f",
+      "summary": {
+        "en": "FAW describes Guoyue as welcoming guests with the composure and bearing of a great nation.",
+        "zh-CN": "一汽以“礼遇宾客、享大国风范之从容”诠释“国悦”。",
+        "zh-TW": "一汽以「禮遇賓客、享大國風範之從容」詮釋「國悅」。",
+        "ja": "一汽は「国悦」を、賓客を礼遇する大国のゆとりを表す名として紹介しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "红旗金葵花国雅重磅上市 中国首款超豪华行政轿车耀目广州车展",
+      "source_url": "https://www.faw.com.cn/fawcn/373694/373706/5807521/index.html"
+    },
+    {
+      "id": "model:forthing:forthing-s7",
+      "summary": {
+        "en": "Dongfeng Forthing says the Xinghai series name evokes the universe and distant horizons; it does not explain the model suffix.",
+        "zh-CN": "东风风行称“星海”寓意宇宙与远方；资料未解释车型后缀。",
+        "zh-TW": "東風風行稱「星海」寓意宇宙與遠方；資料未解釋車型後綴。",
+        "ja": "東風風行によると「星海」シリーズ名は宇宙と遠方を表します。車名の末尾記号は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "火箭升空奔赴“星海”，东风风行以极致探索定义未来出行",
+      "source_url": "https://www.fxauto.com.cn/index.php/news/newsinto?id=1149"
+    },
+    {
+      "id": "model:forthing:forthing-t5",
+      "summary": {
+        "en": "Dongfeng Forthing says the Xinghai series name evokes the universe and distant horizons; it does not explain the model suffix.",
+        "zh-CN": "东风风行称“星海”寓意宇宙与远方；资料未解释车型后缀。",
+        "zh-TW": "東風風行稱「星海」寓意宇宙與遠方；資料未解釋車型後綴。",
+        "ja": "東風風行によると「星海」シリーズ名は宇宙と遠方を表します。車名の末尾記号は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "火箭升空奔赴“星海”，东风风行以极致探索定义未来出行",
+      "source_url": "https://www.fxauto.com.cn/index.php/news/newsinto?id=1149"
+    },
+    {
+      "id": "model:forthing:forthing-v9",
+      "summary": {
+        "en": "Dongfeng Forthing says the Xinghai series name evokes the universe and distant horizons; it does not explain the model suffix.",
+        "zh-CN": "东风风行称“星海”寓意宇宙与远方；资料未解释车型后缀。",
+        "zh-TW": "東風風行稱「星海」寓意宇宙與遠方；資料未解釋車型後綴。",
+        "ja": "東風風行によると「星海」シリーズ名は宇宙と遠方を表します。車名の末尾記号は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "火箭升空奔赴“星海”，东风风行以极致探索定义未来出行",
+      "source_url": "https://www.fxauto.com.cn/index.php/news/newsinto?id=1149"
+    },
+    {
+      "id": "model:forthing:forthing-x5",
+      "summary": {
+        "en": "Dongfeng Forthing says the Xinghai series name evokes the universe and distant horizons; it does not explain the model suffix.",
+        "zh-CN": "东风风行称“星海”寓意宇宙与远方；资料未解释车型后缀。",
+        "zh-TW": "東風風行稱「星海」寓意宇宙與遠方；資料未解釋車型後綴。",
+        "ja": "東風風行によると「星海」シリーズ名は宇宙と遠方を表します。車名の末尾記号は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "火箭升空奔赴“星海”，东风风行以极致探索定义未来出行",
+      "source_url": "https://www.fxauto.com.cn/index.php/news/newsinto?id=1149"
+    }
+  ]
+}

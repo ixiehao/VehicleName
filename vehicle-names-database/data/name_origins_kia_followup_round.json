@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:kia:k3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia’s official history says the K in its K-series refers to Kia, Korea, Kratos, and Kinetic; the number marks the class, with K3 for the small-car segment.",
+        "zh-CN": "起亚官方史称，K 系列的 K 关联 Kia、Korea、Kratos（力量）与 Kinetic（动感）；数字表示级别，K3 对应小型车级别。",
+        "zh-TW": "起亞官方史稱，K 系列的 K 關聯 Kia、Korea、Kratos（力量）與 Kinetic（動感）；數字表示級距，K3 對應小型車級距。",
+        "ja": "Kiaの公式史によると、KシリーズのKはKia、Korea、Kratos（力）、Kinetic（躍動）に由来し、数字はクラスを示します。K3は小型クラスです。"
+      },
+      "source_language": "ko",
+      "source_title": "기아 80년 (Kia 80 Years)",
+      "source_url": "https://worldwide.kia.com/ko/brand/our-brand/heritage/pdf/Kia_80_Years.pdf"
+    },
+    {
+      "id": "model:kia:kia-k9",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia’s official history says the K in its K-series refers to Kia, Korea, Kratos, and Kinetic; the number marks the class, with K9 for the large-sedan segment.",
+        "zh-CN": "起亚官方史称，K 系列的 K 关联 Kia、Korea、Kratos（力量）与 Kinetic（动感）；数字表示级别，K9 对应大型轿车级别。",
+        "zh-TW": "起亞官方史稱，K 系列的 K 關聯 Kia、Korea、Kratos（力量）與 Kinetic（動感）；數字表示級距，K9 對應大型房車級距。",
+        "ja": "Kiaの公式史によると、KシリーズのKはKia、Korea、Kratos（力）、Kinetic（躍動）に由来し、数字はクラスを示します。K9は大型セダンクラスです。"
+      },
+      "source_language": "ko",
+      "source_title": "기아 80년 (Kia 80 Years)",
+      "source_url": "https://worldwide.kia.com/ko/brand/our-brand/heritage/pdf/Kia_80_Years.pdf"
+    },
+    {
+      "id": "model:kia:pride",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says Pride was chosen in its 1986 public naming contest: 665 entrants proposed it, and the company says the name means pride and self-respect.",
+        "zh-CN": "起亚官方史称，Pride 由 1986 年公开征名选出：16.5 万余名参与者中有 665 人提出此名，寓意自豪与自尊。",
+        "zh-TW": "起亞官方史稱，Pride 由 1986 年公開徵名選出：16.5 萬餘名參與者中有 665 人提出此名，寓意自豪與自尊。",
+        "ja": "Kiaの公式史によると、Prideは1986年の公募で選ばれ、応募者のうち665人が提案しました。Kiaは「誇り、自尊心」を表すと説明しています。"
+      },
+      "source_language": "ko",
+      "source_title": "기아 80년 (Kia 80 Years)",
+      "source_url": "https://worldwide.kia.com/ko/brand/our-brand/heritage/pdf/Kia_80_Years.pdf"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:honda:s-series",
+      "summary": {
+        "en": "Honda says the “S” in models such as the S600 represents its sports spirit; the source does not explain the series’ displacement numbers.",
+        "zh-CN": "本田说明，S600等车型名称中的“S”代表运动精神；该资料未解释系列中的排量数字。",
+        "zh-TW": "本田說明，S600等車款名稱中的「S」代表運動精神；該資料未解釋系列中的排氣量數字。",
+        "ja": "HondaはS600などの車名にある「S」がスポーツ精神を表すと説明している。資料はシリーズ名の排気量数字には触れていない。"
+      },
+      "source_language": "en",
+      "source_title": "Honda Presents World Premiere of Honda S+ Shift, Next-generation e:HEV Technology",
+      "source_url": "https://global.honda/en/newsroom/news/2024/4241218beng.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

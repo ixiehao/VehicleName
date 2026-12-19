@@ -1,0 +1,148 @@
+{
+  "models": [
+    {
+      "id": "model:aston-martin:lagonda",
+      "summary": {
+        "en": "Aston Martin says the Lagonda name comes from Lagonda Creek, which ran through founder Wilbur Gunn’s hometown of Springfield, Ohio.",
+        "zh-CN": "阿斯顿·马丁称，Lagonda 之名源自创始人威尔伯·冈恩家乡俄亥俄州斯普林菲尔德的 Lagonda Creek。",
+        "zh-TW": "Aston Martin 稱，Lagonda 之名源自創辦人威爾伯·岡恩家鄉俄亥俄州斯普林菲爾德的 Lagonda Creek。",
+        "ja": "Aston Martinによると、Lagondaの名は創業者ウィルバー・ガンの故郷、オハイオ州スプリングフィールドを流れるLagonda Creekに由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Lagonda Vision Concept – A New Kind of Luxury Mobility",
+      "source_url": "https://www.astonmartin.com/en-gb/our-world/news/2018/3/6/lagonda-vision-concept-a-new-kind-of-luxury-mobility",
+      "canonical_name_column": "en",
+      "explained_name_form": "Lagonda"
+    },
+    {
+      "id": "model:lada:largus",
+      "summary": {
+        "en": "The official LADA brochure says Largus means “generous” in Latin, reflecting the vehicle’s broad range of uses.",
+        "zh-CN": "LADA 官方宣传册称，Largus 在拉丁语中意为“慷慨、宽裕”，体现车辆用途广泛。",
+        "zh-TW": "LADA 官方型錄稱，Largus 在拉丁語中意為「慷慨、寬裕」，體現車輛用途廣泛。",
+        "ja": "LADAの公式カタログによると、Largusはラテン語で「豊かな」を意味し、車の幅広い用途を表しています。"
+      },
+      "source_language": "ru",
+      "source_title": "LADA Largus brochure",
+      "source_url": "https://static.lada.ru/files/brochures/models_pdf/Largus_universal-brochures.pdf",
+      "canonical_name_column": "en",
+      "explained_name_form": "Largus"
+    },
+    {
+      "id": "model:morgan:plus-four",
+      "summary": {
+        "en": "Morgan says the historical Plus 4 name referred to its increased power over the 4-4, Morgan’s first four-wheeled car; the current model continues that nameplate as Plus Four.",
+        "zh-CN": "摩根称，历史上的 Plus 4 之名指其动力高于摩根首款四轮车 4-4；现款 Plus Four 延续了这一车系名称。",
+        "zh-TW": "Morgan 稱，歷史上的 Plus 4 之名指其動力高於 Morgan 首款四輪車 4-4；現款 Plus Four 延續了這個車系名稱。",
+        "ja": "Morganによると、旧Plus 4の名は、同社初の四輪車4-4より出力が高いことに由来し、現行のPlus Fourはその車名を受け継いでいます。"
+      },
+      "source_language": "en",
+      "source_title": "New Morgan Plus Four press release — Plus Four, a legacy",
+      "source_url": "https://media.morgan-motor.com/wp-content/uploads/2024/04/New-Morgan-Plus-Four-press-release-EMBARGO-10am-BST-Wednesday-10th-April.pdf",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Plus Four",
+      "explained_name_form": "Plus 4"
+    },
+    {
+      "id": "model:perodua:ativa",
+      "summary": {
+        "en": "Perodua says Ativa is Portuguese for “active,” reflecting the active urban lifestyles the company had in mind.",
+        "zh-CN": "Perodua 称，Ativa 在葡萄牙语中意为“活跃”，呼应其面向城市活跃生活方式的设想。",
+        "zh-TW": "Perodua 稱，Ativa 在葡萄牙語中意為「活躍」，呼應其面向城市活躍生活方式的構想。",
+        "ja": "Peroduaによると、Ativaはポルトガル語で「活発な」を意味し、同社が想定した都市でのアクティブな暮らしを表しています。"
+      },
+      "source_language": "en",
+      "source_title": "Perodua Ativa launched, final prices lower than estimated",
+      "source_url": "https://www.perodua.com.my/articles/perodua-ativa-launched-final-prices-lower-than-estimated",
+      "canonical_name_column": "en",
+      "explained_name_form": "Ativa"
+    },
+    {
+      "id": "model:ssangyong:actyon",
+      "summary": {
+        "en": "KGM says the first-generation ACTYON combines “Action” and “Young,” expressing youth, individuality, change, and challenge.",
+        "zh-CN": "KGM 称，第一代 ACTYON 由“Action”和“Young”组合而成，表达青春、个性、变化与挑战。",
+        "zh-TW": "KGM 稱，第一代 ACTYON 由「Action」和「Young」組合而成，表達青春、個性、變化與挑戰。",
+        "ja": "KGMによると、初代ACTYONは「Action」と「Young」を組み合わせた名称で、若さ、個性、変化、挑戦を表します。"
+      },
+      "source_language": "ko",
+      "source_title": "액티언 출시 행사 ‘Transformation Day’ 현장!",
+      "source_url": "https://allways.kg-mobility.com/kgm-%EC%95%A1%ED%8B%B0%EC%96%B8%EC%B6%9C%EC%8B%9C%ED%96%89%EC%82%AC/",
+      "canonical_name_column": "en",
+      "explained_name_form": "Actyon"
+    },
+    {
+      "id": "model:ssangyong:chairman",
+      "summary": {
+        "en": "KGM’s official blog says “Chairman” means a chairperson or company president and that the name conveys dignity and authority.",
+        "zh-CN": "KGM 官方博客说明，Chairman 意为“主席、会长”，并称这一名称传达尊贵与权威感。",
+        "zh-TW": "KGM 官方部落格說明，Chairman 意為「主席、會長」，並稱這個名稱傳達尊貴與權威感。",
+        "ja": "KGMの公式ブログによると、Chairmanは「議長・会長」を意味し、品格と権威を表しています。"
+      },
+      "source_language": "ko",
+      "source_title": "첫 인상, 그 느낌적인 느낌! 쌍용자동차 이름의 비밀 2",
+      "source_url": "https://allways.kg-mobility.com/%EC%B2%AB-%EC%9D%B8%EC%83%81-%EA%B7%B8-%EB%8A%90%EB%82%8C%EC%A0%81%EC%9D%B8-%EB%8A%90%EB%82%8C-%EC%8C%8D%EC%9A%A9%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%9D%B4%EB%A6%84%EC%9D%98-%EB%B9%84%EB%B0%80-2/",
+      "canonical_name_column": "en",
+      "explained_name_form": "Chairman"
+    },
+    {
+      "id": "model:ssangyong:rodius",
+      "summary": {
+        "en": "KGM’s official blog says Rodius combines “ROAD” and “JEUS,” expressing a vehicle that spans passenger-car, SUV, and minivan roles.",
+        "zh-CN": "KGM 官方博客称，Rodius 由“ROAD”和“JEUS”组合而成，寓意兼具轿车、SUV 与 MPV 功能。",
+        "zh-TW": "KGM 官方部落格稱，Rodius 由「ROAD」和「JEUS」組合而成，寓意兼具轎車、SUV 與 MPV 功能。",
+        "ja": "KGMの公式ブログによると、Rodiusは「ROAD」と「JEUS」を組み合わせた名称で、乗用車、SUV、ミニバンを兼ねる車を表しています。"
+      },
+      "source_language": "ko",
+      "source_title": "첫 인상, 그 느낌적인 느낌! 쌍용자동차 이름의 비밀 2",
+      "source_url": "https://allways.kg-mobility.com/%EC%B2%AB-%EC%9D%B8%EC%83%81-%EA%B7%B8-%EB%8A%90%EB%82%8C%EC%A0%81%EC%9D%B8-%EB%8A%90%EB%82%8C-%EC%8C%8D%EC%9A%A9%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%9D%B4%EB%A6%84%EC%9D%98-%EB%B9%84%EB%B0%80-2/",
+      "canonical_name_column": "en",
+      "explained_name_form": "Rodius"
+    },
+    {
+      "id": "model:ssangyong:tivoli",
+      "summary": {
+        "en": "KGM’s official blog connects the Tivoli name with the Italian city and Copenhagen’s Tivoli Gardens, saying the model was intended to evoke inspiration and enjoyment.",
+        "zh-CN": "KGM 官方博客将 Tivoli 之名与意大利城市及哥本哈根的 Tivoli 游乐园联系起来，并称车型旨在传达灵感与乐趣。",
+        "zh-TW": "KGM 官方部落格將 Tivoli 之名與義大利城市及哥本哈根的 Tivoli 遊樂園聯繫起來，並稱車款旨在傳達靈感與樂趣。",
+        "ja": "KGMの公式ブログはTivoliの名をイタリアの都市とコペンハーゲンのチボリ公園に結び付け、ひらめきと楽しさを届ける意図を説明しています。"
+      },
+      "source_language": "ko",
+      "source_title": "첫 인상, 그 느낌적인 느낌! 쌍용자동차 이름의 비밀 2",
+      "source_url": "https://allways.kg-mobility.com/%EC%B2%AB-%EC%9D%B8%EC%83%81-%EA%B7%B8-%EB%8A%90%EB%82%8C%EC%A0%81%EC%9D%B8-%EB%8A%90%EB%82%8C-%EC%8C%8D%EC%9A%A9%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%9D%B4%EB%A6%84%EC%9D%98-%EB%B9%84%EB%B0%80-2/",
+      "canonical_name_column": "en",
+      "explained_name_form": "Tivoli"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:alpina:b3",
+    "model:alpina:b5",
+    "model:alpina:b8",
+    "model:alpina:xb7",
+    "model:aston-martin:one-77",
+    "model:aston-martin:taraf",
+    "model:borgward:bx3",
+    "model:borgward:bx5",
+    "model:borgward:bx7",
+    "model:daihatsu:ayla",
+    "model:daihatsu:luxio",
+    "model:daihatsu:materia",
+    "model:daihatsu:xenia",
+    "model:iveco:baodi",
+    "model:iveco:deyi",
+    "model:iveco:ousheng",
+    "model:lada:granta",
+    "model:lada:niva",
+    "model:lada:vesta",
+    "model:morgan:3-wheeler",
+    "model:morgan:plus-six",
+    "model:perodua:axia",
+    "model:perodua:bezza",
+    "model:perodua:myvi",
+    "model:ssangyong:123084448d",
+    "model:ssangyong:5664c8706f",
+    "model:ssangyong:rexton-w",
+    "model:yutong:cl6"
+  ],
+  "review_note": "2026-10-19：以当前 dist/vehicle-names-database.json 的 models.list 为主车型清单，先筛出这十个品牌，再排除已有 name_origin 的 ID 及全部现存 data/name_origins*.json 中 models、reviewed_model_ids 已覆盖的 ID，得到 36 个精确未审车型。本文件对其中 8 款写入厂商/品牌官方页面直接解释的名称释义，另 28 款逐项列入 reviewed_model_ids，二者并集与该差集完全相等。正向来源：阿斯顿·马丁官方 Lagonda 品牌史说明 Lagonda 源自创始人家乡的 Lagonda Creek（https://www.astonmartin.com/en-gb/our-world/news/2018/3/6/lagonda-vision-concept-a-new-kind-of-luxury-mobility）；LADA 官方 Largus 宣传册说明该名在拉丁语中意为“慷慨、宽裕”（https://static.lada.ru/files/brochures/models_pdf/Largus_universal-brochures.pdf）；Perodua 官方 Ativa 发布稿说明 Ativa 在葡萄牙语中意为“活跃”（https://www.perodua.com.my/articles/perodua-ativa-launched-final-prices-lower-than-estimated）；Morgan 官方 Plus Four 发布资料说明旧称 Plus 4 因动力高于 4-4 而得名，并确认现款 Plus Four 延续该名称（https://media.morgan-motor.com/wp-content/uploads/2024/04/New-Morgan-Plus-Four-press-release-EMBARGO-10am-BST-Wednesday-10th-April.pdf）；KGM 官方博客直接解释第一代 Actyon 由 Action 与 Young 组合，并说明 Chairman、Rodius、Tivoli 名称的含义/命名意象（https://allways.kg-mobility.com/kgm-%EC%95%A1%ED%8B%B0%EC%96%B8%EC%B6%9C%EC%8B%9C%ED%96%89%EC%82%AC/；https://allways.kg-mobility.com/%EC%B2%AB-%EC%9D%B8%EC%83%81-%EA%B7%B8-%EB%8A%90%EB%82%8C%EC%A0%81%EC%9D%B8-%EB%8A%90%EB%82%8C-%EC%8C%8D%EC%9A%A9%EC%9E%90%EB%8F%99%EC%B0%A8-%EC%9D%B4%EB%A6%84%EC%9D%98-%EB%B9%84%EB%B0%80-2/）。其余目标名称只在官方车型页、发布稿、企业史料或车型手册中查到车型身份、产品信息、代码、配置或历史，没有找到直接命名解释：Alpina（BMW Group/PressClub 车型资料：https://www.press.bmwgroup.com/global/article/detail/T0454624EN/bmw-alpina；https://www.press.bmwgroup.com/usa/article/detail/T0308635EN_US/the-new-2021-bmw-alpina-xb7%3B-first-class-adventures-at-warp-speed?language=en_US）；Daihatsu（AYLA、LUXIO、Materia 官方发布稿及车型资料：https://www.daihatsu.com/news/2023/20230310-6.html；https://www.daihatsu.com/news/2009/09022701.html；https://www.daihatsu.com/news/2006/06090401.html）；Aston Martin One-77 官方档案仅确认限量 77 辆而未说明命名原因，Taraf 官方资料仅介绍车型（https://www.astonmartin.com/en-gb/models/past-models/one-77；https://www.astonmartin.com/en-gb/our-world/news/2018/7/26/lagonda-taraf）；Borgward 官方 BX7 产品页与品牌史介绍车型和车系而未解释 BX3/BX5/BX7（https://borgward.com.cn/model_view_BX7new.shtml；https://borgward.com.cn/brandHistory.shtml）；Iveco 官方资料确认中国 Daily/Power Daily 系列及产品信息，但未释 Baodi、Deyi、Ousheng（https://www.iveco.com/global/Press/PressReleases/2008/Iveco-at-Autochina-08；https://www.iveco.com/china/discover-iveco/brand）；LADA 年报与车型资料记载 Granta、Niva、Vesta 的车型/命名竞赛信息，但未给本批这些名称的由来（https://www.lada.ru/images/annuals/annual_2010.pdf；https://www.lada.ru/en）；Morgan 官方资料介绍 3 Wheeler 与 Plus Six 产品及发动机，没有说明这些名称为何选用（https://morgan-motor.com/models/past-models/；https://morgan-motor.com/our-story/frequently-asked-questions/）；Perodua 官方车型页和历程资料列示 Axia、Bezza、Myvi，但未解释车名（https://www.perodua.com.my/our-models/choose-model；https://www.perodua.com.my/corporate-branding/milestones）；Yutong 官方 CL6 资料只介绍车型与使用场景，未释 CL6 代码（https://wts.yutong.com/wts/goNoticePage.do?page.curPage=2&type=INNER_NOTICE）。未把车型配置、产量、限量数量、普通词义、名称联想或字母数字代码自行推作释名。"
+}

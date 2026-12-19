@@ -1,0 +1,56 @@
+{
+  "models": [
+    {
+      "id": "model:kia:soul",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says Soul reflects the design’s vitality and echoes Seoul, its Korean home city.",
+        "zh-CN": "起亚称，Soul 一方面寓意设计充满生命力，另一方面与其总部所在地 Seoul 谐音。",
+        "zh-TW": "起亞表示，Soul 一方面寓意設計充滿生命力，另一方面與其總部所在地 Seoul 諧音。",
+        "ja": "Kiaによると、Soulはデザインに生命感を与える意図と、本社所在地Seoulとの同音を掛けています。"
+      },
+      "source_language": "en",
+      "source_title": "Kia revealed the all-new “Soul” concept car",
+      "source_url": "https://www.kia.sk/en/article/kia-revealed-the-all-new-soul-concept-car"
+    },
+    {
+      "id": "model:kia:carens",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia explains Carens as a blend of “Car” and “Renaissance,” expressing a revival.",
+        "zh-CN": "起亚将 Carens 解释为 Car（汽车）与 Renaissance（复兴）的组合，寓意焕新。",
+        "zh-TW": "起亞將 Carens 解釋為 Car（汽車）與 Renaissance（復興）的組合，寓意煥新。",
+        "ja": "KiaはCarensを「Car」と「Renaissance」を組み合わせた造語とし、再生を表すと説明しています。"
+      },
+      "source_language": "ru",
+      "source_title": "Новая модель Kia получит название Carens",
+      "source_url": "https://www.kia.ru/press/news/360/"
+    },
+    {
+      "id": "model:kia:rio",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia South Africa says Rio draws on the Spanish and Portuguese word for “river,” evoking flowing body lines.",
+        "zh-CN": "起亚南非称，Rio 取自西班牙语和葡萄牙语“河流”一词，呼应车身线条的流动感。",
+        "zh-TW": "起亞南非表示，Rio 取自西班牙語與葡萄牙語「河流」一詞，呼應車身線條的流動感。",
+        "ja": "Kia南アフリカによると、Rioはスペイン語・ポルトガル語で「川」を表す語にちなみ、流れるようなボディラインを示しています。"
+      },
+      "source_language": "en",
+      "source_title": "How does Kia name its vehicles",
+      "source_url": "https://www.kia.co.za/blog/how-does-kia-name-its-vehicles"
+    },
+    {
+      "id": "model:kia:opirus",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia Motors Ukraine says Opirus is named after the ancient city of Ophir, famed for gold and sandalwood.",
+        "zh-CN": "起亚乌克兰称，Opirus 得名于古城 Ophir；该地以黄金和檀香木闻名。",
+        "zh-TW": "起亞烏克蘭表示，Opirus 得名於古城 Ophir；該地以黃金與檀香木聞名。",
+        "ja": "Kia Motors Ukraineによると、Opirusは金と白檀で知られた古代都市Ophirにちなむ名称です。"
+      },
+      "source_language": "ru",
+      "source_title": "Описание — Opirus — Автомобили — «Киа Моторс Украина»",
+      "source_url": "https://kia.com.ua/cars/opirus/"
+    }
+  ]
+}

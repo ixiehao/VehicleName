@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:citroen:e-mehari",
+      "summary": {
+        "en": "Citroën calls E-MEHARI a playful nod to the 1968 Méhari and its electric successor; this explains only the MEHARI part of the displayed name.",
+        "zh-CN": "雪铁龙称，E-MEHARI 是对 1968 年 Méhari 的俏皮致意，也是其纯电后继车型；此释义仅对应显示名称中的“MEHARI”部分。",
+        "zh-TW": "雪鐵龍稱，E-MEHARI 是對 1968 年 Méhari 的俏皮致意，也是其純電後繼車款；此釋義僅對應顯示名稱中的「MEHARI」部分。",
+        "ja": "シトロエンは、E-MEHARIを1968年のMéhariへの遊び心あるオマージュであり、その電動の後継車と説明しています。これは表示名の「MEHARI」部分のみを説明します。"
+      },
+      "source_language": "fr",
+      "source_title": "CITROËN CÉLÈBRE LES 50 ANS DE MÉHARI AVEC UNE ART CART E-MEHARI CRÉÉE PAR JEAN-CHARLES DE CASTELBAJAC",
+      "source_url": "https://www.media.stellantis.com/fr-fr/citroen/press/citroen-celebre-les-50-ans-de-mehari-avec-une-art-cart-e-mehari-creee-par-jean-charles-de-castelbajac",
+      "canonical_name_column": "en",
+      "explained_name_form": "MEHARI"
+    }
+  ]
+}

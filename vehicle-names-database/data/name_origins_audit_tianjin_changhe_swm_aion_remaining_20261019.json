@@ -1,0 +1,103 @@
+{
+  "models": [
+    {
+      "id": "model:aion:lx",
+      "summary": {
+        "en": "GAC AION says its AION family mark combines “AI” and “ON,” symbolizing love and intelligence arriving together. This explains the AION prefix only, not LX.",
+        "zh-CN": "广汽埃安官方称，AION 由 AI 与 ON 结合而来，寓意爱与智能同时到来；此处只解释 AION 前缀，不解释 LX。",
+        "zh-TW": "廣汽埃安官方表示，AION 由 AI 與 ON 結合而來，寓意愛與智能同時到來；此處只解釋 AION 前綴，不解釋 LX。",
+        "ja": "広汽埃安は、AIONをAIとONの組み合わせとし、「愛」と「知能」がともに訪れることを表すと説明しています。ここではAIONの接頭部のみを説明し、LXの由来には触れていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "AION",
+      "source_title": "广汽埃安官网：AION全系车型标识全面焕新",
+      "source_url": "https://www.aion.com.cn/show/about_us"
+    },
+    {
+      "id": "model:aion:s",
+      "summary": {
+        "en": "GAC AION says its AION family mark combines “AI” and “ON,” symbolizing love and intelligence arriving together. This explains the AION prefix only, not S.",
+        "zh-CN": "广汽埃安官方称，AION 由 AI 与 ON 结合而来，寓意爱与智能同时到来；此处只解释 AION 前缀，不解释 S。",
+        "zh-TW": "廣汽埃安官方表示，AION 由 AI 與 ON 結合而來，寓意愛與智能同時到來；此處只解釋 AION 前綴，不解釋 S。",
+        "ja": "広汽埃安は、AIONをAIとONの組み合わせとし、「愛」と「知能」がともに訪れることを表すと説明しています。ここではAIONの接頭部のみを説明し、Sの由来には触れていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "AION",
+      "source_title": "广汽埃安官网：AION全系车型标识全面焕新",
+      "source_url": "https://www.aion.com.cn/show/about_us"
+    },
+    {
+      "id": "model:aion:v",
+      "summary": {
+        "en": "GAC AION says its AION family mark combines “AI” and “ON,” symbolizing love and intelligence arriving together. This explains the AION prefix only, not V.",
+        "zh-CN": "广汽埃安官方称，AION 由 AI 与 ON 结合而来，寓意爱与智能同时到来；此处只解释 AION 前缀，不解释 V。",
+        "zh-TW": "廣汽埃安官方表示，AION 由 AI 與 ON 結合而來，寓意愛與智能同時到來；此處只解釋 AION 前綴，不解釋 V。",
+        "ja": "広汽埃安は、AIONをAIとONの組み合わせとし、「愛」と「知能」がともに訪れることを表すと説明しています。ここではAIONの接頭部のみを説明し、Vの由来には触れていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "AION",
+      "source_title": "广汽埃安官网：AION全系车型标识全面焕新",
+      "source_url": "https://www.aion.com.cn/show/about_us"
+    },
+    {
+      "id": "model:aion:y",
+      "summary": {
+        "en": "GAC AION says its AION family mark combines “AI” and “ON,” symbolizing love and intelligence arriving together. This explains the AION prefix only, not Y.",
+        "zh-CN": "广汽埃安官方称，AION 由 AI 与 ON 结合而来，寓意爱与智能同时到来；此处只解释 AION 前缀，不解释 Y。",
+        "zh-TW": "廣汽埃安官方表示，AION 由 AI 與 ON 結合而來，寓意愛與智能同時到來；此處只解釋 AION 前綴，不解釋 Y。",
+        "ja": "広汽埃安は、AIONをAIとONの組み合わせとし、「愛」と「知能」がともに訪れることを表すと説明しています。ここではAIONの接頭部のみを説明し、Yの由来には触れていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "AION",
+      "source_title": "广汽埃安官网：AION全系车型标识全面焕新",
+      "source_url": "https://www.aion.com.cn/show/about_us"
+    },
+    {
+      "id": "model:swm:swm-2",
+      "summary": {
+        "en": "SWM's official naming announcement says the model “Iron Man” was named to evoke modern heroism and youthful passion; it does not state a Marvel tie-in.",
+        "zh-CN": "斯威官方命名稿称，车型“钢铁侠”以英雄之名呈现现代英雄主义与年轻激情；官方未说明与漫威角色有关。",
+        "zh-TW": "斯威官方命名稿表示，車型「鋼鐵俠」以英雄之名呈現現代英雄主義與年輕熱情；官方未說明與漫威角色有關。",
+        "ja": "SWMの公式発表では、「アイアンマン」という車名に現代のヒロイズムと若者の情熱を込めたと説明されています。マーベル作品との関係は示されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "钢铁侠",
+      "source_title": "以“钢铁侠”之名，热血请战！",
+      "source_url": "https://swmmotors.com.cn/news/detail-1264.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:aion:hyper-gt",
+    "model:aion:hyper-ssr",
+    "model:changhe:beidouxing",
+    "model:changhe:beidouxing-x5",
+    "model:changhe:furida",
+    "model:changhe:m50s",
+    "model:changhe:m70",
+    "model:changhe:q25",
+    "model:changhe:q35",
+    "model:changhe:q7",
+    "model:swm:g01",
+    "model:swm:swm",
+    "model:swm:swm-edi",
+    "model:swm:swm-g05",
+    "model:swm:x2",
+    "model:swm:x3",
+    "model:swm:x7",
+    "model:tianjin-faw:jiabao-v70-ii",
+    "model:tianjin-faw:senya-m80",
+    "model:tianjin-faw:senya-r7",
+    "model:tianjin-faw:senya-r9",
+    "model:tianjin-faw:senya-s80",
+    "model:tianjin-faw:weizhi-v2",
+    "model:tianjin-faw:weizhi-v5",
+    "model:tianjin-faw:xiali",
+    "model:tianjin-faw:xiali-n7"
+  ],
+  "review_note": "逐项复核 Aion 6、昌河 8、SWM 8、天津一汽 9 条主车型记录。埃安官网品牌大事记在 2021-04-16 说明 AION 标识由 AI 与 ON 结合，寓意“爱与智能同时到来”；只用于 AION LX/S/V/Y 的 AION 前缀，不把 LX/S/V/Y 字母扩写，也不套用于另列的 Hyper GT/SSR。SWM 官方 2021-04-14 命名公告称新车“冠以英雄之名——斯威钢铁侠”，并描述其承载现代英雄主义、点燃年轻激情，因此只释“钢铁侠”，不推断漫威授权或关系。官方车型页及新闻稿能确认昌河、天津一汽其余车型名称，但没有找到厂商发布的具体命名解释。检索中发现第三方转载/采访材料对“福瑞达”“夏利”有解释说法，但它们不是厂商官方发布页面，故不采为官方释义。其他数字、字母代码以及产品描述均不推测。"
+}

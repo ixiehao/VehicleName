@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:aito:m5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "AITO says the “I” in its name stands for Intelligence.",
+        "zh-CN": "AITO 官方说明，其名称中的“I”代表 Intelligence（智能）。",
+        "zh-TW": "AITO 官方表示，其名稱中的「I」代表 Intelligence（智能）。",
+        "ja": "AITO公式によると、名称中の「I」はIntelligence（知性）を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "AITO 汽车首页",
+      "source_url": "https://aito.auto/"
+    },
+    {
+      "id": "model:aito:m7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "AITO says the “I” in its name stands for Intelligence.",
+        "zh-CN": "AITO 官方说明，其名称中的“I”代表 Intelligence（智能）。",
+        "zh-TW": "AITO 官方表示，其名稱中的「I」代表 Intelligence（智能）。",
+        "ja": "AITO公式によると、名称中の「I」はIntelligence（知性）を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "AITO 汽车首页",
+      "source_url": "https://aito.auto/"
+    },
+    {
+      "id": "model:aito:m9",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "AITO says the “I” in its name stands for Intelligence.",
+        "zh-CN": "AITO 官方说明，其名称中的“I”代表 Intelligence（智能）。",
+        "zh-TW": "AITO 官方表示，其名稱中的「I」代表 Intelligence（智能）。",
+        "ja": "AITO公式によると、名称中の「I」はIntelligence（知性）を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "AITO 汽车首页",
+      "source_url": "https://aito.auto/"
+    },
+    {
+      "id": "model:xiaomi:su7",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Xiaomi says SU stands for Speed Ultra, and 7 follows its usual domestic model-positioning convention.",
+        "zh-CN": "小米官方称，SU 是 Speed Ultra 的缩写；数字 7 按国内车型定位的通常认知确定。",
+        "zh-TW": "小米官方表示，SU 是 Speed Ultra 的縮寫；數字 7 按照國內車型定位的通常認知確定。",
+        "ja": "Xiaomi公式によると、SUはSpeed Ultraの略で、7は中国国内で一般的な車格の位置づけに沿って選ばれました。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "小米汽车答网友100问（上集）",
+      "source_url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=44031752"
+    },
+    {
+      "id": "model:xiaomi:su7-ultra",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Xiaomi says SU stands for Speed Ultra, and 7 follows its usual domestic model-positioning convention.",
+        "zh-CN": "小米官方称，SU 是 Speed Ultra 的缩写；数字 7 按国内车型定位的通常认知确定。",
+        "zh-TW": "小米官方表示，SU 是 Speed Ultra 的縮寫；數字 7 按照國內車型定位的通常認知確定。",
+        "ja": "Xiaomi公式によると、SUはSpeed Ultraの略で、7は中国国内で一般的な車格の位置づけに沿って選ばれました。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "小米汽车答网友100问（上集）",
+      "source_url": "https://web.vip.miui.com/page/info/mio/mio/detail?postId=44031752"
+    }
+  ]
+}

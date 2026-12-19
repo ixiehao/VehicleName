@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:mazda:premacy",
+      "summary": {
+        "en": "Mazda says Premacy derives from “supremacy,” meaning “the highest” or “supreme,” and was chosen as a name shared worldwide.",
+        "zh-CN": "马自达称，Premacy 源自意为“至上、至高”的英文 supremacy，并作为全球统一车名。",
+        "zh-TW": "馬自達表示，Premacy 源自意為「至上、至高」的英文 supremacy，並作為全球統一車名。",
+        "ja": "マツダによると、プレマシー（PREMACY）は「至上・至高」を意味する英語「supremacy」に由来し、世界共通の車名として採用されました。"
+      },
+      "source_language": "ja",
+      "source_title": "乗用車の新発想、「プレマシー」を発売",
+      "source_url": "https://newsroom.mazda.com/ja/publicity/release/1999/9904/990426.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:flair",
+      "summary": {
+        "en": "Mazda says the name Flair comes from an English word meaning talent, inspiration, or style.",
+        "zh-CN": "马自达称，Flair 源自英语，意为“才能、灵感、时尚”。",
+        "zh-TW": "馬自達表示，Flair 源自英語，意為「才能、靈感、時尚」。",
+        "ja": "マツダによると、Flair（フレア）は「才能・ひらめき・お洒落」を意味する英語に由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "新型「マツダ フレア」、「マツダ フレア カスタムスタイル」を発売",
+      "source_url": "https://newsroom.mazda.com/ja/publicity/release/2012/201210/121025a.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

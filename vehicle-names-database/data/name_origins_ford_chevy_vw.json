@@ -1,0 +1,186 @@
+{
+  "models": [
+    {
+      "id": "model:ford:model-a",
+      "summary": {
+        "en": "Henry Ford said the car was so new and different that the company would wipe the slate clean and start again with “Model A.”",
+        "zh-CN": "福特档案记载，亨利·福特称这款车全新而不同，因此要“重新开始”，以 Model A 为名。",
+        "zh-TW": "福特檔案記載，亨利·福特稱這款車全新而不同，因此要「重新開始」，以 Model A 為名。",
+        "ja": "フォードの記録によると、ヘンリー・フォードはこの新型車を機に「白紙に戻してやり直す」とし、Model Aと名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "The 1928 Ford Model A",
+      "source_url": "https://corporate.ford.com/articles/history/the-1928-ford-model-a.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:arteon",
+      "summary": {
+        "en": "VW says Arteon derives from the Latin word artem (“art”), reflecting the model’s design emphasis.",
+        "zh-CN": "大众称 Arteon 源自拉丁语 artem（“艺术”），呼应车型对设计的重视。",
+        "zh-TW": "福斯表示 Arteon 源自拉丁語 artem（「藝術」），呼應車款對設計的重視。",
+        "ja": "VWによると、Arteonはラテン語のartem（「芸術」）に由来し、デザイン重視の姿勢を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:atlas",
+      "summary": {
+        "en": "VW named Atlas after the Greek Titan who held up the sky, fitting its first seven-passenger SUV.",
+        "zh-CN": "大众以擎天的希腊泰坦神 Atlas 命名，寓意契合其首款七座 SUV。",
+        "zh-TW": "福斯以擎天的希臘泰坦神 Atlas 命名，寓意呼應其首款七人座 SUV。",
+        "ja": "VWは、天空を支えたギリシャ神話の巨神Atlasにちなみ、初の7人乗りSUVに名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:beetle",
+      "summary": {
+        "en": "The Type 1 was nicknamed Käfer in German; its English translation, “Beetle,” became the model’s official name by the late 1940s.",
+        "zh-CN": "Type 1 在德国被昵称为 Käfer；其英文译名 Beetle 于 20 世纪 40 年代末成为正式车型名。",
+        "zh-TW": "Type 1 在德國被暱稱為 Käfer；其英譯 Beetle 於 20 世紀 40 年代末成為正式車名。",
+        "ja": "Type 1はドイツでKäferと呼ばれ、その英訳Beetleが1940年代後半までに正式な車名になりました。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:volkswagen-cc",
+      "summary": {
+        "en": "VW says CC, originally “Passat CC,” can be understood as “comfort coupe.”",
+        "zh-CN": "大众称 CC（最初名为 Passat CC）可理解为 comfort coupe（舒适型轿跑）。",
+        "zh-TW": "福斯表示 CC（最初名為 Passat CC）可理解為 comfort coupe（舒適型轎跑）。",
+        "ja": "VWによると、当初Passat CCと呼ばれたCCは「comfort coupe（快適なクーペ）」と解釈できます。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:eos",
+      "summary": {
+        "en": "Volkswagen says Eos is named after the Greek goddess of dawn.",
+        "zh-CN": "大众称 Eos 得名于希腊黎明女神。",
+        "zh-TW": "福斯表示 Eos 得名於希臘黎明女神。",
+        "ja": "フォルクスワーゲンによると、Eosはギリシャ神話の暁の女神にちなむ名前です。"
+      },
+      "source_language": "en",
+      "source_title": "Eos (2006–2015)",
+      "source_url": "https://www.volkswagen-newsroom.com/en/eos-20062015-19689",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:golf",
+      "summary": {
+        "en": "VW notes Golf is German for the Gulf Stream, not a wind; it adds that a manager’s horse appears to have been the real inspiration.",
+        "zh-CN": "大众说明 Golf 在德语中指墨西哥湾流，并非一种风；官方补充，名称真正的灵感似乎来自一位经理的马。",
+        "zh-TW": "福斯說明 Golf 在德語中指墨西哥灣流，並非一種風；官方補充，名稱真正的靈感似乎來自一位經理的馬。",
+        "ja": "VWによると、Golfはドイツ語でメキシコ湾流を指し、風の名ではありません。実際の着想は幹部の馬だったようだとも説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:jetta",
+      "summary": {
+        "en": "VW says Jetta comes from the German name for the jet stream.",
+        "zh-CN": "大众称 Jetta 源自德语中“急流”的名称。",
+        "zh-TW": "福斯表示 Jetta 源自德語中「急流」的名稱。",
+        "ja": "VWによると、Jettaはジェット気流を表すドイツ語に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:phaeton",
+      "summary": {
+        "en": "VW says Phaeton evokes the Greek myth of the sun god’s chariot and the historic open carriage associated with powerful, luxurious cars.",
+        "zh-CN": "大众称 Phaeton 呼应太阳神战车的希腊神话，也借用了曾与强劲豪华汽车相联系的敞篷马车之名。",
+        "zh-TW": "福斯表示 Phaeton 呼應太陽神戰車的希臘神話，也借用了曾與強勁豪華汽車相連的敞篷馬車之名。",
+        "ja": "VWによると、Phaetonは太陽神の戦車をめぐるギリシャ神話と、かつて高性能車にも用いられたオープン馬車の名を想起させます。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:scirocco",
+      "summary": {
+        "en": "VW named Scirocco after the hot, powerful sirocco wind that blows from the Sahara across the Mediterranean.",
+        "zh-CN": "大众以西罗科风（从撒哈拉吹向地中海的炎热强风）为 Scirocco 命名。",
+        "zh-TW": "福斯以西羅科風（從撒哈拉吹向地中海的炎熱強風）為 Scirocco 命名。",
+        "ja": "VWは、サハラから地中海へ吹く高温で強いシロッコ風にちなみ、Sciroccoと名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "Scirocco",
+      "source_url": "https://www.volkswagen-newsroom.com/en/scirocco-3615",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:amarok",
+      "summary": {
+        "en": "VW says Amarok means an animal like the wolf in Inuit, and links both it and Lupo to Wolfsburg, the “wolf’s castle.”",
+        "zh-CN": "大众称 Amarok 在因纽特语中指类似狼的动物，并将它与 Lupo 一同联系到大众总部所在地 Wolfsburg。",
+        "zh-TW": "福斯表示 Amarok 在因紐特語中指類似狼的動物，並將它與 Lupo 一同連結到福斯總部所在地 Wolfsburg。",
+        "ja": "VWによると、Amarokはイヌイット語で狼に似た動物を意味し、Lupoとともに本拠地ヴォルフスブルクにちなんでいます。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:up",
+      "summary": {
+        "en": "VW styles the name with an exclamation mark; it also notes that “up” is the middle of the predecessor name “Lupo.”",
+        "zh-CN": "大众将车型名正式写作 up!；官方也指出，“up”恰是前代车型名 Lupo 的中间部分。",
+        "zh-TW": "福斯將車名正式寫作 up!；官方也指出，「up」恰是前代車名 Lupo 的中間部分。",
+        "ja": "VWは車名をup!と表記し、前身モデルLupoの中央にも「up」が含まれると説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:id3",
+      "summary": {
+        "en": "VW says ID. stands for intelligent design, identity and visionary technologies; the 3 marks the compact class and the third major chapter after Beetle and Golf.",
+        "zh-CN": "大众称 ID. 代表智能设计、身份认同与前瞻科技；数字 3 指紧凑级，也象征继 Beetle、Golf 后品牌发展的第三个重要篇章。",
+        "zh-TW": "福斯表示 ID. 代表智慧設計、身分認同與前瞻科技；數字 3 指緊湊級，也象徵繼 Beetle、Golf 後品牌發展的第三個重要篇章。",
+        "ja": "VWによると、ID.はintelligent design、identity、visionary technologiesを表します。3はコンパクト級と、Beetle・Golfに続くブランドの第3章を示します。"
+      },
+      "source_language": "en",
+      "source_title": "First member of the ID. family is called ID.3",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/first-member-of-the-id-family-is-called-id3-4955",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:id-buzz",
+      "summary": {
+        "en": "VW coined I.D. BUZZ: I.D. stands for Identity, Idea, Individual, Intelligent and Iconic Design; BUZZ plays on “bus” and quiet electric drive.",
+        "zh-CN": "大众为概念车创造了 I.D. BUZZ：I.D. 代表身份、理念、个体、智能与标志性设计，BUZZ 双关 bus（巴士）和电驱的轻柔嗡鸣。",
+        "zh-TW": "福斯為概念車創造了 I.D. BUZZ：I.D. 代表身分、理念、個體、智慧與標誌性設計，BUZZ 雙關 bus（巴士）和電驅的輕柔嗡鳴。",
+        "ja": "VWはI.D. BUZZを造語として考案。I.D.はIdentity、Idea、Individual、Intelligent、Iconic Designを表し、BUZZはbusと静かな電動駆動音を掛けています。"
+      },
+      "source_language": "en",
+      "source_title": "I.D. BUZZ – world premiere",
+      "source_url": "https://www.volkswagen-newsroom.com/en/id-buzz-world-premiere-2669",
+      "canonical_name_column": "en"
+    }
+  ]
+}

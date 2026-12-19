@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:ferrari:328",
+      "summary": {
+        "en": "Ferrari says 328 refers to the car’s 3.2-litre displacement and eight cylinders.",
+        "zh-CN": "法拉利说明，328 指这款车的 3.2 升排量和 8 个气缸。",
+        "zh-TW": "法拉利說明，328 指這款車的 3.2 升排氣量和 8 個汽缸。",
+        "ja": "フェラーリによると、328の数字は総排気量3.2リッターと8気筒を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "328, Last Act: The final development of the series",
+      "source_url": "https://www.ferrari.com/en-ZM/history/moments/1985/328-last-act/more",
+      "canonical_name_column": "en"
+    }
+  ]
+}

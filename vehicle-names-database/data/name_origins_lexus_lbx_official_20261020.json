@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:lexus:lbx",
+      "summary": {
+        "en": "Lexus says LBX stands for “Lexus Breakthrough Crossover.”",
+        "zh-CN": "雷克萨斯官方说明，LBX 是 Lexus Breakthrough Crossover（雷克萨斯突破型跨界车）的缩写。",
+        "zh-TW": "凌志官方說明，LBX 是 Lexus Breakthrough Crossover（凌志突破型跨界車）的縮寫。",
+        "ja": "レクサス公式によると、LBXはLexus Breakthrough Crossoverの略です。"
+      },
+      "source_language": "en",
+      "source_title": "The Lexus LBX Self-Charging Hybrid",
+      "source_url": "https://www.lexus.eu/new-cars/lbx",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:pagani:huayra",
+      "summary": {
+        "en": "Pagani says Huayra was named after Huayra, an ancient god of wind.",
+        "zh-CN": "帕加尼称，Huayra 之名取自古代风神 Huayra。",
+        "zh-TW": "帕加尼稱，Huayra 之名取自古代風神 Huayra。",
+        "ja": "Paganiによると、Huayraの名は古代の風の神に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Pagani celebrates successful week in Monterey",
+      "source_url": "https://www.pagani.com/it/news/pagani-celebrates-successful-week-in-monterey/"
+    },
+    {
+      "id": "model:pagani:zonda",
+      "summary": {
+        "en": "Pagani named Zonda after a wind that blows from the Andes to Argentina's Pampas.",
+        "zh-CN": "帕加尼以 Zonda 命名该车，取自从安第斯山脉吹向阿根廷潘帕斯草原的风。",
+        "zh-TW": "帕加尼以 Zonda 命名該車，取自從安地斯山脈吹向阿根廷潘帕斯草原的風。",
+        "ja": "Paganiは、アンデス山脈からアルゼンチンのパンパへ吹く風にちなんでZondaと名付けました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Pagani 25th Anniversary — Event Insight",
+      "source_url": "https://www.pagani.com/app/uploads/2023/06/Pagani-25th-Anniversary_Event_Insight_ENG.pdf"
+    },
+    {
+      "id": "model:pagani:utopia",
+      "summary": {
+        "en": "Pagani chose Utopia for the car's ideal: a place people dream of.",
+        "zh-CN": "帕加尼选择 Utopia，寓意人们向往的理想之地。",
+        "zh-TW": "帕加尼選擇 Utopia，寓意人們嚮往的理想之地。",
+        "ja": "Paganiは、人々が夢見る理想郷という意味を込めてUtopiaと名付けました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Pagani 25th Anniversary — Event Insight",
+      "source_url": "https://www.pagani.com/app/uploads/2023/06/Pagani-25th-Anniversary_Event_Insight_ENG.pdf"
+    }
+  ]
+}

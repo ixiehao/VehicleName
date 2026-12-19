@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:byd:destroyer-05",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "驱逐舰05",
+      "explained_name_form": "驱逐舰",
+      "summary": {
+        "en": "BYD’s annual report says the Ocean series uses marine-life and fleet names, and lists Destroyer 05 in its Fleet series. This explains only “Destroyer,” not “05.”",
+        "zh-CN": "比亚迪年报说明海洋系列按“海洋生物”和“军舰”命名，并将“驱逐舰05”列入军舰系列。此处仅说明“驱逐舰”，不解释“05”。",
+        "zh-TW": "比亞迪年報說明海洋系列以「海洋生物」及「軍艦」命名，並將「驅逐艦05」列入軍艦系列。此處僅說明「驅逐艦」，不解釋「05」。",
+        "ja": "BYDの年次報告書は、Oceanシリーズを海洋生物と艦艇にちなみ命名し、「Destroyer 05」を艦艇シリーズに分類しています。ここでは「Destroyer」のみを説明し、「05」は説明しません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司2022年年度报告全文",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF"
+    },
+    {
+      "id": "model:byd:dolphin",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "海豚",
+      "explained_name_form": "海豚",
+      "summary": {
+        "en": "BYD’s annual report explicitly places Dolphin in its Marine Life series, under the Ocean series naming rule. This describes the naming category, not any additional suffix.",
+        "zh-CN": "比亚迪年报明确将“海豚”列入海洋系列的海洋生物系列。此处说明其命名类别，不涉及其他后缀。",
+        "zh-TW": "比亞迪年報明確將「海豚」列入海洋系列的海洋生物系列。此處說明其命名類別，不涉及其他後綴。",
+        "ja": "BYDの年次報告書は、「Dolphin」をOceanシリーズ内の海洋生物シリーズに明確に分類しています。説明は命名カテゴリーに限り、追加の接尾表記には触れません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司2022年年度报告全文",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF"
+    },
+    {
+      "id": "model:byd:frigate-07",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "护卫舰07",
+      "explained_name_form": "护卫舰",
+      "summary": {
+        "en": "BYD’s annual report says the Ocean series uses marine-life and fleet names, and lists Frigate 07 in its Fleet series. This explains only “Frigate,” not “07.”",
+        "zh-CN": "比亚迪年报说明海洋系列按“海洋生物”和“军舰”命名，并将“护卫舰07”列入军舰系列。此处仅说明“护卫舰”，不解释“07”。",
+        "zh-TW": "比亞迪年報說明海洋系列以「海洋生物」及「軍艦」命名，並將「護衛艦07」列入軍艦系列。此處僅說明「護衛艦」，不解釋「07」。",
+        "ja": "BYDの年次報告書は、Oceanシリーズを海洋生物と艦艇にちなみ命名し、「Frigate 07」を艦艇シリーズに分類しています。ここでは「Frigate」のみを説明し、「07」は説明しません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司2022年年度报告全文",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF"
+    },
+    {
+      "id": "model:byd:seagull",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "海鸥",
+      "explained_name_form": "海鸥",
+      "summary": {
+        "en": "BYD’s annual report explicitly places Sea Gull in its Marine Life series, under the Ocean series naming rule. This describes the naming category only.",
+        "zh-CN": "比亚迪年报明确将“海鸥”列入海洋系列的海洋生物系列。此处仅说明其命名类别。",
+        "zh-TW": "比亞迪年報明確將「海鷗」列入海洋系列的海洋生物系列。此處僅說明其命名類別。",
+        "ja": "BYDの年次報告書は、「Sea Gull」をOceanシリーズ内の海洋生物シリーズに明確に分類しています。ここでは命名カテゴリーのみを説明します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司2023年半年度报告全文",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-08-28/1217681924.PDF"
+    },
+    {
+      "id": "model:byd:seal",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "海豹",
+      "explained_name_form": "海豹",
+      "summary": {
+        "en": "BYD’s annual report explicitly identifies Seal as part of the Ocean series’ Marine Life series. This describes the naming category only.",
+        "zh-CN": "比亚迪年报明确将“海豹”列入海洋系列的海洋生物系列。此处仅说明其命名类别。",
+        "zh-TW": "比亞迪年報明確將「海豹」列入海洋系列的海洋生物系列。此處僅說明其命名類別。",
+        "ja": "BYDの年次報告書は、「Seal」をOceanシリーズ内の海洋生物シリーズに明確に分類しています。ここでは命名カテゴリーのみを説明します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司2022年年度报告全文",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:byd:06gt",
+    "model:byd:07-ev",
+    "model:byd:476da0fa0d",
+    "model:byd:byd-08",
+    "model:byd:byd-c6",
+    "model:byd:byd-d1",
+    "model:byd:byd-e1",
+    "model:byd:byd-e3",
+    "model:byd:byd-e7",
+    "model:byd:byd-e9",
+    "model:byd:byd-f6",
+    "model:byd:byd-g3",
+    "model:byd:byd-g6",
+    "model:byd:byd-m9",
+    "model:byd:byd-s2",
+    "model:byd:byd-s8",
+    "model:byd:denza-d9",
+    "model:byd:denza-x",
+    "model:byd:destroyer-05",
+    "model:byd:dolphin",
+    "model:byd:e2",
+    "model:byd:e5",
+    "model:byd:e6",
+    "model:byd:f0",
+    "model:byd:f3",
+    "model:byd:f3r",
+    "model:byd:frigate-07",
+    "model:byd:g3r",
+    "model:byd:g5",
+    "model:byd:l3",
+    "model:byd:m6",
+    "model:byd:s6",
+    "model:byd:s7",
+    "model:byd:seagull",
+    "model:byd:seal",
+    "model:byd:seal-06",
+    "model:byd:sealion-07",
+    "model:byd:sirui",
+    "model:byd:suru"
+  ],
+  "review_note": "2026-10-20复核：原始筛查为 BYD 中无 name_origin 且未列入既有 reviewed_model_ids 的 39 款；逐项复核后保留 5 款有官方明确命名规则/子系列归属的车型释义，reviewed_model_ids 仍完整覆盖全部 39 款。BYD 2022 年年报明确说明王朝系列按朝代命名、海洋系列按海洋生物及军舰命名，并明确把海豚、海豹归入海洋生物系列、把驱逐舰05和护卫舰07归入军舰系列（https://static.cninfo.com.cn/finalpage/2023-03-29/1216246589.PDF）。BYD 2023 年半年度报告在“海洋生物”系列段落明确列出海豚、海豹、海鸥；据此保留海鸥（https://static.cninfo.com.cn/finalpage/2023-08-28/1217681924.PDF）。严格排除 5 个原候选后续车型：海豹06GT、海豹07 EV、海豹08、海豹06、海狮07。逐项检查的 BYD 一手页面分别为海豹06GT（https://www.byd.com/cn/ocean-home/models/haibao/26-haibao-06-GT）、海豹07EV（https://www.byd.com/cn/ocean-home/models/haibao/haibao-07-EV）、海豹08官方稿（https://www.byd.com/cn/detail630）、海豹06DM-i产品页（https://prod2.byd.com/cn/ocean-home/models/haibao/haibao-06-dm-i）及海豹06EV产品页（https://prod.byd.com/cn/ocean-home/models/haibao/haibao-06-ev）、海狮07/Sealion 7官方稿（https://www.byd.com/eu/news-list/byd-introduces-sporty-byd-sealion-7-to-european-market.html）。这些来源至多确认其为海洋网/Ocean Series车型或描述海洋美学，没有明确将这些具体车型归入“海洋生物”或“军舰”子系列，也未直接解释名称词形；仅凭同有“海豹/海狮”字样或属于海洋网，不足以推定命名规则适用。其余 29 款旧字母/数字车系、D1、腾势D9/X、思锐、速锐、福莱尔等在 BYD/腾势一手车型资料、年报和官网新闻中也未找到明确名称释义或适用命名规则；产品定位、合作背景、设计理念、媒体解释及字母数字猜测均不采纳。腾势官方命名资料核对链接：https://www.denza.com/cn/denza-voice/detail12.html；https://www.denza.com/cn/denza-voice/detail38.html。"
+}

@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "id": "model:alfa-romeo:4c",
+      "summary": {
+        "en": "Alfa Romeo says “4C” continues its classic C-series names and refers to the four-cylinder engine.",
+        "zh-CN": "阿尔法·罗密欧官方称，4C 延续品牌 C 系列命名传统，并对应四缸发动机。",
+        "zh-TW": "愛快羅密歐官方稱，4C 延續品牌 C 系列命名傳統，並對應四缸引擎。",
+        "ja": "アルファロメオ公式によると、「4C」は伝統的なCシリーズの命名を受け継ぎ、4気筒エンジンを示しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "World premiere: All-new 2015 Alfa Romeo 4C Spider",
+      "source_url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/world-premiere-all-new-2015-alfa-romeo-4c-spider"
+    },
+    {
+      "id": "model:alfa-romeo:33-stradale",
+      "summary": {
+        "en": "Alfa Romeo explains that “Stradale” means road or street, reflecting the car’s road-legal design.",
+        "zh-CN": "阿尔法·罗密欧官方说明，“Stradale”意为道路／街道，呼应这款车可合法上路。",
+        "zh-TW": "愛快羅密歐官方說明，「Stradale」意為道路／街道，呼應這款車可合法上路。",
+        "ja": "アルファロメオ公式によると、「Stradale」は道路・公道を意味し、公道走行を前提とした車であることにちなみます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Alfa Romeo Triumphs at the Motor Klassik Awards 2019 in Germany",
+      "source_url": "https://www.media.stellantis.com/uk-en/heritage-hub-italy/press/alfa-romeo-triumphs-at-the-motor-klassik-awards-2019-in-germany"
+    },
+    {
+      "id": "model:alfa-romeo:8c",
+      "summary": {
+        "en": "Alfa Romeo says “8C” recalled its eight-cylinder cars; “Competizione” pays tribute to the 6C 2500 Competizione.",
+        "zh-CN": "阿尔法·罗密欧官方说明，“8C”承接品牌八缸车型的称号；“Competizione”则致敬 6C 2500 Competizione。",
+        "zh-TW": "愛快羅密歐官方說明，「8C」承接品牌八缸車型的稱號；「Competizione」則致敬 6C 2500 Competizione。",
+        "ja": "アルファロメオ公式によると、「8C」はかつての8気筒車の称号で、「Competizione」は6C 2500 Competizioneへのオマージュです。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "World preview: The Alfa Romeo 8c Competizione",
+      "source_url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/world-preview-the-alfa-romeo-8c-competizione-a-sports-car-that-delivers-authentic-emotions"
+    },
+    {
+      "id": "model:alfa-romeo:alfetta",
+      "summary": {
+        "en": "Alfa Romeo says the 1972 Alfetta name refers to its 1951 single-seater, sharing the De Dion rear suspension.",
+        "zh-CN": "阿尔法·罗密欧官方称，1972 年 Alfetta 之名承接 1951 年同名单座赛车，两者都采用 De Dion 后悬架。",
+        "zh-TW": "愛快羅密歐官方稱，1972 年 Alfetta 之名承接 1951 年同名單座賽車，兩者都採用 De Dion 後懸吊。",
+        "ja": "アルファロメオ公式によると、1972年のAlfettaは、同じDe Dion式リアサスペンションを採用した1951年の単座レーシングカーの名を受け継いでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Stellantis Heritage department stars at Padua Auto e Moto d’epoca",
+      "source_url": "https://www.media.stellantis.com/em-en/heritage-hub-italy/press/the-stellantis-heritage-department-stars-at-padua-auto-e-moto-d-epoca-motor-show"
+    },
+    {
+      "id": "model:alfa-romeo:giulietta",
+      "summary": {
+        "en": "Alfa Romeo says the name honors the earlier Giulietta, a landmark model in the brand’s history.",
+        "zh-CN": "阿尔法·罗密欧官方称，Giulietta 之名向品牌历史上的经典前代车型致敬。",
+        "zh-TW": "愛快羅密歐官方稱，Giulietta 之名向品牌歷史上的經典前代車型致敬。",
+        "ja": "アルファロメオ公式によると、Giuliettaの名はブランドの歴史を築いた旧モデルへの敬意を表しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Alfa Romeo Giulietta: World Preview",
+      "source_url": "https://www.media.stellantis.com/uk-en/alfa-romeo/press/alfa-romeo-giulietta-world-preview"
+    },
+    {
+      "id": "model:alfa-romeo:gtv",
+      "summary": {
+        "en": "Alfa Romeo expands GTV as “Gran Turismo Veloce.”",
+        "zh-CN": "阿尔法·罗密欧官方将 GTV 展开为 “Gran Turismo Veloce”（高速 GT）。",
+        "zh-TW": "愛快羅密歐官方將 GTV 展開為「Gran Turismo Veloce」（高速 GT）。",
+        "ja": "アルファロメオ公式によると、GTVは「Gran Turismo Veloce」の略称です。"
+      },
+      "source_language": "it",
+      "canonical_name_column": "en",
+      "source_title": "Alfa Romeo turns 90: The great Alfa Romeos",
+      "source_url": "https://www.media.stellantis.com/it-it/alfa-romeo/press/alfa-romeo-compie-90-anni-le-grandi-alfa"
+    },
+    {
+      "id": "model:alfa-romeo:junior",
+      "summary": {
+        "en": "Alfa Romeo says the current Junior revives the 1966 GT 1300 Junior name, originally aimed at younger customers.",
+        "zh-CN": "阿尔法·罗密欧官方称，新款 Junior 之名承袭 1966 年 GT 1300 Junior；当年车型面向年轻消费者。",
+        "zh-TW": "愛快羅密歐官方稱，新款 Junior 之名承襲 1966 年 GT 1300 Junior；當年車型面向年輕消費者。",
+        "ja": "アルファロメオ公式によると、現行Juniorは1966年のGT 1300 Juniorの名を受け継いでいます。当時は若い顧客を意識したモデルでした。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Alfa Romeo: Milano name is not okay? Junior then!",
+      "source_url": "https://www.media.stellantis.com/uk-en/alfa-romeo/press/alfa-romeo-milano-name-is-not-okay-junior-then"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:vios",
+      "summary": {
+        "en": "Toyota says VIOS is coined from Latin “vio,” meaning “to go” or “travel.”",
+        "zh-CN": "丰田称，VIOS 是取自拉丁语 “vio”（行走、旅行）的造词。",
+        "zh-TW": "Toyota 表示，VIOS 是取自拉丁語 “vio”（行走、旅行）的造詞。",
+        "ja": "トヨタによると、VIOSは「行く・旅する」を意味するラテン語「vio」から作られた造語です。"
+      },
+      "source_language": "ja",
+      "source_title": "天津トヨタ、新型車ＶＩＯＳ\"威馳\"の生産を開始",
+      "source_url": "https://global.toyota/jp/detail/1976115",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:toyota-fs",
+      "summary": {
+        "en": "The “Vios” part comes from Latin “vio,” meaning “to go” or “travel”; Toyota does not explain “FS.”",
+        "zh-CN": "“Vios” 源自拉丁语 “vio”（行走、旅行）；丰田未解释 “FS”。",
+        "zh-TW": "「Vios」源自拉丁語 “vio”（行走、旅行）；Toyota 未解釋「FS」。",
+        "ja": "「Vios」は「行く・旅する」を意味するラテン語「vio」に由来します。Toyotaは「FS」を説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "天津トヨタ、新型車ＶＩＯＳ\"威馳\"の生産を開始",
+      "source_url": "https://global.toyota/jp/detail/1976115",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:yarisl-zhixiang",
+      "summary": {
+        "en": "Toyota says Yaris borrows its name from Charis, the Greek goddess associated with dignity and elegance.",
+        "zh-CN": "丰田称，Yaris 的名称借自希腊神话中的美惠女神 Charis，象征尊贵与优雅。",
+        "zh-TW": "Toyota 表示，Yaris 的名稱借自希臘神話中的美惠女神 Charis，象徵尊貴與優雅。",
+        "ja": "トヨタによると、Yarisは気品と優雅さを象徴するギリシャ神話の女神Charisにちなみます。"
+      },
+      "source_language": "ja",
+      "source_title": "TOYOTA、新型車ヤリスを世界初公開",
+      "source_url": "https://global.toyota/jp/newsroom/toyota/29933689.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:yarisl-zhixuan",
+      "summary": {
+        "en": "Toyota says Yaris borrows its name from Charis, the Greek goddess associated with dignity and elegance.",
+        "zh-CN": "丰田称，Yaris 的名称借自希腊神话中的美惠女神 Charis，象征尊贵与优雅。",
+        "zh-TW": "Toyota 表示，Yaris 的名稱借自希臘神話中的美惠女神 Charis，象徵尊貴與優雅。",
+        "ja": "トヨタによると、Yarisは気品と優雅さを象徴するギリシャ神話の女神Charisにちなみます。"
+      },
+      "source_language": "ja",
+      "source_title": "TOYOTA、新型車ヤリスを世界初公開",
+      "source_url": "https://global.toyota/jp/newsroom/toyota/29933689.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:gr-yaris",
+      "summary": {
+        "en": "Toyota says Yaris borrows its name from Charis, the Greek goddess associated with dignity and elegance; this explains “Yaris,” not “GR.”",
+        "zh-CN": "丰田称，Yaris 借名于象征尊贵与优雅的希腊女神 Charis；这解释的是 “Yaris”，不是 “GR”。",
+        "zh-TW": "Toyota 表示，Yaris 借名自象徵尊貴與優雅的希臘女神 Charis；此處解釋的是「Yaris」，不是「GR」。",
+        "ja": "トヨタによると、Yarisは気品と優雅さを象徴する女神Charisにちなみます。説明されているのは「Yaris」で、「GR」ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "TOYOTA、新型車ヤリスを世界初公開",
+      "source_url": "https://global.toyota/jp/newsroom/toyota/29933689.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:corolla-huaguan",
+      "summary": {
+        "en": "Toyota says “corolla” is the ring of petals around a flower’s center, chosen to evoke an elegant, eye-catching car; “EX” is not explained.",
+        "zh-CN": "丰田称，corolla 指花朵中央周围的一圈花瓣，寓意优美醒目；“EX” 未作解释。",
+        "zh-TW": "Toyota 表示，corolla 指花朵中央周圍的一圈花瓣，寓意優美醒目；「EX」未作解釋。",
+        "ja": "トヨタによると、corollaは花の中心を囲む花びらの輪を指し、美しく目を引く車をイメージしています。「EX」の説明はありません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:toyota-e",
+      "summary": {
+        "en": "Toyota says “corolla” is the ring of petals around a flower’s center, chosen to evoke an elegant, eye-catching car; “Hybrid E+” is not explained.",
+        "zh-CN": "丰田称，corolla 指花朵中央周围的一圈花瓣，寓意优美醒目；“Hybrid E+” 未作解释。",
+        "zh-TW": "Toyota 表示，corolla 指花朵中央周圍的一圈花瓣，寓意優美醒目；「Hybrid E+」未作解釋。",
+        "ja": "トヨタによると、corollaは花の中心を囲む花びらの輪を指し、美しく目を引く車をイメージしています。「Hybrid E+」の説明はありません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:rav4-e",
+      "summary": {
+        "en": "Toyota defines RAV4 as “Recreational Active Vehicle with 4-wheel drive”; it does not explain “Hybrid E+.”",
+        "zh-CN": "丰田将 RAV4 解释为 “Recreational Active Vehicle with 4-wheel drive”（休闲型四轮驱动车）；未解释 “Hybrid E+”。",
+        "zh-TW": "Toyota 將 RAV4 解釋為 “Recreational Active Vehicle with 4-wheel drive”（休閒型四輪驅動車）；未解釋「Hybrid E+」。",
+        "ja": "トヨタによると、RAV4は「Recreational Active Vehicle with 4-wheel drive」の略です。「Hybrid E+」の説明はありません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:inspire",
+      "summary": {
+        "en": "Honda described Inspire as a sedan intended to “inspire” and uplift its occupants.",
+        "zh-CN": "本田将 Inspire 描述为一款旨在让乘员受到鼓舞、精神振奋的轿车。",
+        "zh-TW": "Honda 將 Inspire 描述為一款旨在讓乘員受到鼓舞、精神振奮的轎車。",
+        "ja": "ホンダは、乗る人を「インスパイア（昂揚）」させるセダンを目指したと説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "INSPIRE 2007.12 / 開発にあたって",
+      "source_url": "https://www.honda.co.jp/factbook/auto/INSPIRE/200712/01.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:today",
+      "summary": {
+        "en": "Honda says the scooter’s name was inspired by the phrase “Let’s go somewhere today.”",
+        "zh-CN": "本田称，这款踏板车的名称来自 “Let’s go somewhere today”（今天去某个地方吧）这句话。",
+        "zh-TW": "Honda 表示，這款速克達的名稱來自 “Let’s go somewhere today”（今天去某個地方吧）這句話。",
+        "ja": "ホンダによると、スクーター「Today」は「今日はどこかへ出かけよう」という親しみやすい表現にちなみます。"
+      },
+      "source_language": "en",
+      "source_title": "New Scooter \"Today\" on Sale for ¥94,800",
+      "source_url": "https://global.honda/en/newsroom/news/2002/2020722-today-eng.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:nissan:titan",
+      "summary": {
+        "en": "Nissan chose Titan to reflect the pickup’s massive size and power.",
+        "zh-CN": "日产选择 Titan 这个名称，意在体现皮卡庞大的体格与强劲动力。",
+        "zh-TW": "日產選用 Titan 這個名稱，意在展現皮卡龐大的體格與強勁動力。",
+        "ja": "日産は、ピックアップの大きな車体と力強さを表すために「Titan」と名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "2004 Nissan Titan King Cab Press Kit",
+      "source_url": "https://usa.nissannews.com/en-US/releases/release-f3aa23c76a45466381c76a5657a39ab0-2004-nissan-titan-king-cab-press-kit",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:nissan:magnite",
+      "summary": {
+        "en": "Nissan says Magnite blends “magnetic” and “ignite”: attraction, plus the start of a new era.",
+        "zh-CN": "日产称，Magnite 由 “magnetic”（吸引力）和 “ignite”（点燃）组合而成，寓意吸引顾客、开启新时代。",
+        "zh-TW": "日產表示，Magnite 由 “magnetic”（吸引力）與 “ignite”（點燃）組合而成，寓意吸引顧客、開啟新時代。",
+        "ja": "日産によると、Magniteは「magnetic」と「ignite」を組み合わせた名称で、人を引きつけ、新時代を切り開く意味を込めています。"
+      },
+      "source_language": "en",
+      "source_title": "Nissan unveils all-new SUV, the Nissan Magnite, built for urban adventures",
+      "source_url": "https://global.nissannews.com/en/releases/all-new-suv-nissan-magnite?origin=channel-e4aa4529117ca1fc3d23c36b360b203d",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:nissan:c811ab570a",
+      "summary": {
+        "en": "Sylphy is coined from the English “sylph,” a spirit of air or wind in European elemental lore; “EV” is not explained.",
+        "zh-CN": "Sylphy 是日产根据英语 “sylph”（西方元素传说中的空气或风之精灵）创造的名称；“EV” 未作解释。",
+        "zh-TW": "Sylphy 是日產根據英語 “sylph”（西方元素傳說中的空氣或風之精靈）創造的名稱；「EV」未作解釋。",
+        "ja": "シルフィは、四大精霊の一つである風（空気）の精を表す英語「sylph」から作られた造語です。「EV」の説明はありません。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:carol",
+      "summary": {
+        "en": "Mazda says the Carol was named after a carol—a joyful song.",
+        "zh-CN": "马自达称，Carol 取自 carol，意为欢快的颂歌。",
+        "zh-TW": "Mazda 表示，Carol 取自 carol，意為歡快的頌歌。",
+        "ja": "マツダによると、Carolは「喜びの歌」を意味する英語のcarolにちなみます。"
+      },
+      "source_language": "en",
+      "source_title": "Mazda: the Mazda Carol 360 | Great Cars of Mazda",
+      "source_url": "https://www2.mazda.com/en/stories/craftmanship/greatcar/p3.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:bt-50",
+      "summary": {
+        "en": "Mazda says BT honors its B-Series Truck heritage; 50 places the one-ton pickup between smaller and larger payload classes.",
+        "zh-CN": "马自达称，BT 承自 B-Series Truck 皮卡传统；50 表示这款一吨级皮卡定位于更小与更大载重级别之间。",
+        "zh-TW": "Mazda 表示，BT 承襲 B-Series Truck 皮卡傳統；50 代表這款一噸級皮卡定位於較小與較大載重級別之間。",
+        "ja": "マツダによると、BTは「B-Series Truck」の伝統を受け継ぐもの、50は1トン積み車が小型車と大型車の中間に位置することを表します。"
+      },
+      "source_language": "ja",
+      "source_title": "マツダ、2006年バンコク国際モーターショーにマツダの新型ピックアップトラック「マツダBT-50」を出品",
+      "source_url": "https://newsroom.mazda.com/ja/publicity/release/2006/200603/060309.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

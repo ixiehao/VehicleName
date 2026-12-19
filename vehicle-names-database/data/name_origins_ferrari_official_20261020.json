@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "id": "model:ferrari:488",
+      "explained_name_form": "488",
+      "summary": {
+        "en": "Ferrari says “488” denotes unit displacement; the cited page explains the 488 GTB name, so this note covers only the shared number.",
+        "zh-CN": "法拉利官方资料称，“488”表示单缸排量；来源页面解释的是 488 GTB，因此此处仅说明共用的数字部分。",
+        "zh-TW": "法拉利官方資料指出，「488」表示單缸排氣量；來源頁面解釋的是 488 GTB，因此此處僅說明共用的數字部分。",
+        "ja": "フェラーリ公式は「488」が単気筒あたりの排気量を示すと説明しています。出典は488 GTBの名称を扱うため、ここでは共通する数字部分のみを注記します。"
+      },
+      "source_language": "it-CH",
+      "source_title": "Ferrari 488 GTB (2015)",
+      "source_url": "https://www.ferrari.com/it-CH/auto/ferrari-488-gtb",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:f355",
+      "explained_name_form": "F355",
+      "summary": {
+        "en": "Ferrari says F355 refers to a 3.5-litre engine and five valves per cylinder.",
+        "zh-CN": "法拉利官方说明，F355 中“35”指 3.5 升排量，“5”指每缸五气门。",
+        "zh-TW": "法拉利官方說明，F355 中的「35」指 3.5 公升排氣量，「5」指每缸五汽門。",
+        "ja": "フェラーリ公式によると、F355の「35」は3.5リッター排気量を、「5」は1気筒あたり5バルブを表します。"
+      },
+      "source_language": "ja",
+      "source_title": "すべてが名前の中に – Enzo Ferrari",
+      "source_url": "https://www.ferrari.com/ja-JP/magazine/articles/all-in-the-name-the-enzo-ferrari",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:812-superfast",
+      "explained_name_form": "Superfast",
+      "summary": {
+        "en": "Ferrari describes 812 Superfast as continuing its historic “Superfast” line; it does not explain the number 812.",
+        "zh-CN": "法拉利将 812 Superfast 视为历史上 “Superfast” 系列的延续；官方资料未说明数字 812 的由来。",
+        "zh-TW": "法拉利將 812 Superfast 視為歷史上「Superfast」系列的延續；官方資料未說明數字 812 的由來。",
+        "ja": "フェラーリは812 Superfastを、歴代「Superfast」シリーズの系譜に連なる車と説明しています。数字「812」の由来は公式資料で確認できません。"
+      },
+      "source_language": "en",
+      "source_title": "The Ultimate Expression",
+      "source_url": "https://www.ferrari.com/en-US/magazine/articles/the-ultimate-expression-superfast",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:california",
+      "explained_name_form": "California",
+      "summary": {
+        "en": "Ferrari says the 250 GT California was named for the sunny U.S. state where customers wanted to drive it open-top.",
+        "zh-CN": "法拉利官方史料称，250 GT California 以美国加州命名；当地客户希望驾驶敞篷版畅游阳光明媚的加州。",
+        "zh-TW": "法拉利官方史料指出，250 GT California 以美國加州命名；當地客戶希望駕駛敞篷版暢遊陽光明媚的加州。",
+        "ja": "フェラーリ公式史料によると、250 GT Californiaは、オープン仕様で走りたいという顧客の要望があった米国カリフォルニア州にちなんで名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "California Dreaming",
+      "source_url": "https://www.ferrari.com/en-GR/history/moments/1957/california-dreaming/more",
+      "canonical_name_column": "en"
+    }
+  ]
+}

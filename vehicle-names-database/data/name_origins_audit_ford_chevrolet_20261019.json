@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "model:ford:gt",
+      "explained_name_form": "GT",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Ford's release says the 1966 GT40 was named GT for Grand Touring; the 40 referred to its windshield height in inches. This explains the historic GT wording, not a claim that the later Ford GT includes “40”.",
+        "zh-CN": "福特的新闻稿称，1966 年 GT40 中的 GT 是 Grand Touring（豪华旅行车）的缩写；40 指挡风玻璃处的车高英寸数。这里只说明历史名称中的 GT，不代表后来的 Ford GT 名称含有“40”。",
+        "zh-TW": "福特的新聞稿稱，1966 年 GT40 中的 GT 是 Grand Touring（豪華旅行車）的縮寫；40 指擋風玻璃處的車高英吋數。此處僅說明歷史名稱中的 GT，不代表後來的 Ford GT 名稱含有「40」。",
+        "ja": "フォードの発表によると、1966年のGT40の「GT」はGrand Touringを表し、「40」はフロントガラス位置での高さ（インチ）を指します。これは歴史的な「GT」の説明であり、後年のFord GTに「40」が含まれるという意味ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Designed to Inspire Tomorrow’s Racing Drivers, Engineers and Designers – Ford’s Le Mans Victories in LEGO® Bricks",
+      "source_url": "https://media.ford.com/content/fordmedia/feu/en/news/2017/03/01/designed-to-inspire-tomorrows-racing-drivers--engineers-and-desi.html"
+    },
+    {
+      "id": "model:chevrolet:chevrolet-ss",
+      "explained_name_form": "SS",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "GM identifies Chevrolet’s SS badge as “Super Sport”; the Chevrolet SS uses the same name. This explains the initials, not the specific equipment of this model.",
+        "zh-CN": "通用汽车将雪佛兰的 SS 标识解释为“Super Sport”（超级运动）；Chevrolet SS 沿用这一名称。这里说明的是缩写，不代表该车型的具体配置。",
+        "zh-TW": "通用汽車將雪佛蘭的 SS 標識解釋為「Super Sport」（超級運動）；Chevrolet SS 沿用這一名稱。此處說明的是縮寫，不代表該車款的具體配備。",
+        "ja": "GMはChevroletの「SS」バッジを「Super Sport」と説明しています。Chevrolet SSもこの呼称を使います。ここでは略称のみを説明し、当該モデルの具体的な装備を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Blazer EV SS joins the Chevy Super Sport family",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/apr/0422-history-chevy-ss.html"
+    }
+  ]
+}

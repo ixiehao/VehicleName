@@ -1,0 +1,225 @@
+{
+  "models": [
+    {
+      "id": "model:byd:byd-l",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Tang” element refers to the Tang dynasty, not the “L” suffix.",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“唐”取自唐朝，官方未解释“L”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「唐」取自唐朝，官方未解釋「L」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「唐」は中国の唐王朝を指し、「L」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:byd-l-2",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Han” element refers to the Han dynasty, not the “L” suffix.",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“汉”取自汉朝，官方未解释“L”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「漢」取自漢朝，官方未解釋「L」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「漢」は中国の漢王朝を指し、「L」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:l-ev",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not the “L EV” suffix.",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“L EV”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「L EV」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「L EV」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:max-2",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Qin” element refers to the Qin dynasty, not “MAX.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“秦”取自秦朝，官方未解释“MAX”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「秦」取自秦朝，官方未解釋「MAX」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「秦」は中国の秦王朝を指し、「MAX」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:pro-2",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Qin” element refers to the Qin dynasty, not “Pro.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“秦”取自秦朝，官方未解释“Pro”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「秦」取自秦朝，官方未解釋「Pro」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「秦」は中国の秦王朝を指し、「Pro」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:qin-l",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Qin” element refers to the Qin dynasty, not “L.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“秦”取自秦朝，官方未解释“L”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「秦」取自秦朝，官方未解釋「L」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「秦」は中国の秦王朝を指し、「L」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:qin-plus",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Qin” element refers to the Qin dynasty, not “Plus.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“秦”取自秦朝，官方未解释“Plus”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「秦」取自秦朝，官方未解釋「Plus」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「秦」は中国の秦王朝を指し、「Plus」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-l",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “L.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“L”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「L」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「L」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-l-dmi",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not the “L DM-i” suffix.",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“L DM-i”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「L DM-i」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「L DM-i」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-max",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “Max.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“Max”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「Max」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「Max」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-nev",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “New Energy.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“新能源”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「新能源」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「新能源」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-plus",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “Plus.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“Plus”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「Plus」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「Plus」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:song-pro",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “Pro.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“Pro”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「Pro」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「Pro」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:ultra",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Song” element refers to the Song dynasty, not “Ultra.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“宋”取自宋朝，官方未解释“Ultra”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「宋」取自宋朝，官方未解釋「Ultra」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「宋」は中国の宋王朝を指し、「Ultra」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:yuan-plus",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Yuan” element refers to the Yuan dynasty, not “Plus” or the Atto 3 export name.",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“元”取自元朝，官方未解释“PLUS”，也未解释海外名 Atto 3。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「元」取自元朝，官方未解釋「PLUS」，也未解釋海外名 Atto 3。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「元」は中国の元王朝を指しますが、「PLUS」や海外名Atto 3の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:yuan-pro",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Yuan” element refers to the Yuan dynasty, not “Pro.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“元”取自元朝，官方未解释“Pro”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「元」取自元朝，官方未解釋「Pro」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「元」は中国の元王朝を指し、「Pro」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    },
+    {
+      "id": "model:byd:yuan-up",
+      "summary": {
+        "en": "BYD says it uses Chinese dynasties in product names; the “Yuan” element refers to the Yuan dynasty, not “Up.”",
+        "zh-CN": "比亚迪称以中国朝代命名产品；此车名中的“元”取自元朝，官方未解释“UP”。",
+        "zh-TW": "比亞迪表示以中國朝代命名產品；此車名中的「元」取自元朝，官方未解釋「UP」。",
+        "ja": "BYDは中国の王朝名を車名に採用しています。この車名の「元」は中国の元王朝を指し、「UP」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "比亚迪与《黑神话：悟空》达成全球战略合作，携手书写中国神话",
+      "source_url": "https://www.byd.com/cn/news/2024/detail551"
+    }
+  ]
+}

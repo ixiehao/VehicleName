@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:aston-martin:070471a06a",
+      "summary": {
+        "en": "Aston Martin describes Vulcan as its “god of fire.”",
+        "zh-CN": "阿斯顿·马丁称 Vulcan 为其“火神”。",
+        "zh-TW": "Aston Martin 稱 Vulcan 為其「火神」。",
+        "ja": "Aston MartinはVulcanを自社の「火の神」と説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Aston Martin Valkyrie",
+      "source_url": "https://media.astonmartin.com/the-aston-martin-valkyrie-am-rb-001-hypercar-takes-its-name-from-the-gods-images/?lang=eng",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:aston-martin:vanquish",
+      "summary": {
+        "en": "Aston Martin’s historian links Vanquish with “conquer” and “overwhelm.”",
+        "zh-CN": "阿斯顿·马丁历史学家将 Vanquish 与“征服、压倒”联系起来。",
+        "zh-TW": "Aston Martin 歷史學家將 Vanquish 與「征服、壓倒」聯繫起來。",
+        "ja": "Aston Martinの歴史家はVanquishを「征服する・圧倒する」という語義に結び付けています。"
+      },
+      "source_language": "en",
+      "source_title": "Vanquish at 25 – three generations of flagship performance and engineering excellence",
+      "source_url": "https://www.astonmartin.com/en/our-world/news/2026/3/25/vanquish-at-25-three-generations-of-flagship-performance-and-engineering-excellence",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:aston-martin:virage",
+      "summary": {
+        "en": "Aston Martin says Virage is French for “bend” or “corner,” a fit for its V-name lineage.",
+        "zh-CN": "阿斯顿·马丁说明，Virage 在法语中意为“弯道”，也契合其 V 系列命名。",
+        "zh-TW": "Aston Martin 說明，Virage 在法語中意為「彎道」，也契合其 V 系列命名。",
+        "ja": "Aston MartinによるとVirageはフランス語で「曲がり角」を意味し、同社のV系車名にも合う名称です。"
+      },
+      "source_language": "en",
+      "source_title": "VIRAGE",
+      "source_url": "https://www.astonmartin.com/en-gb/our-world/news/2018/7/20/virage",
+      "canonical_name_column": "en"
+    }
+  ]
+}

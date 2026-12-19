@@ -1,0 +1,101 @@
+{
+  "models": [
+    {
+      "id": "model:isuzu:117-coupe",
+      "explained_name_form": "117 Coupe",
+      "summary": {
+        "en": "Isuzu says the 117 Coupe carried its development code number into production as its name.",
+        "zh-CN": "五十铃说明，117 Coupe 直接沿用了开发代号作为车名。",
+        "zh-TW": "五十鈴說明，117 Coupe 直接沿用了開發代號作為車名。",
+        "ja": "いすゞによると、117クーペは開発コード番号をそのまま車名にしています。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：117クーペ（117COUPE）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    },
+    {
+      "id": "model:isuzu:203c3b61be",
+      "explained_name_form": "Rodeo",
+      "summary": {
+        "en": "Isuzu identifies Rodeo as the U.S. name for its Wizard and traces it to the rodeo event of riding bucking horses.",
+        "zh-CN": "五十铃说明，Rodeo 是 Wizard 在美国使用的名称，源自骑乘烈马的竞技项目 rodeo。",
+        "zh-TW": "五十鈴說明，Rodeo 是 Wizard 在美國使用的名稱，源自騎乘烈馬的競技項目 rodeo。",
+        "ja": "いすゞによると、Rodeoは日本名ウィザードの米国名で、暴れ馬に乗る競技に由来します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：ロデオ（RODEO）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    },
+    {
+      "id": "model:isuzu:aska",
+      "explained_name_form": "ASKA",
+      "summary": {
+        "en": "Isuzu says the name evokes Japan’s Asuka period; ASKA was coined instead of ASUKA to be easier for people in Japan and abroad to pronounce.",
+        "zh-CN": "五十铃称，ASKA 取意于飞鸟时代；为方便日本及海外人士读音，将拼写定为 ASKA，而非 ASUKA。",
+        "zh-TW": "五十鈴表示，ASKA 取意於飛鳥時代；為方便日本及海外人士發音，將拼法定為 ASKA，而非 ASUKA。",
+        "ja": "いすゞによると、飛鳥時代にちなみ、海外でも読みやすいよう「ASUKA」ではなく「ASKA」と造語しました。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：アスカ（ASKA）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    },
+    {
+      "id": "model:isuzu:elf",
+      "explained_name_form": "ELF",
+      "summary": {
+        "en": "Isuzu says ELF means a small fairy or mischievous figure, evoking the truck’s agility and maneuverability.",
+        "zh-CN": "五十铃说明，ELF 意为“小精灵、淘气鬼”，借此表达车辆灵活、机动性强。",
+        "zh-TW": "五十鈴說明，ELF 意為「小精靈、淘氣鬼」，藉此表達車輛靈活、機動性強。",
+        "ja": "いすゞによると、ELFは「小さな妖精、いたずら者」の意で、小回りの利く機動性を表します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：エルフ（ELF）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    },
+    {
+      "id": "model:isuzu:gemini",
+      "explained_name_form": "Gemini",
+      "summary": {
+        "en": "Isuzu traces Gemini to the Twins constellation; the name also expressed a hope that the Isuzu–GM joint-developed global car would connect the company and customers through trust.",
+        "zh-CN": "五十铃说明，Gemini 源自双子座；名称也寄托了这款与 GM 合作开发的全球车型以信任连接企业与客户的愿望。",
+        "zh-TW": "五十鈴說明，Gemini 源自雙子座；名稱也寄託了這款與 GM 合作開發的全球車型以信任連結企業與客戶的願望。",
+        "ja": "いすゞによると、Geminiは双子座に由来し、GMとの共同開発車が信頼でいすゞと顧客を結ぶ願いも込められています。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：ジェミニ（GEMINI）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    },
+    {
+      "id": "model:isuzu:trooper",
+      "explained_name_form": "Trooper",
+      "summary": {
+        "en": "Isuzu lists Trooper as an overseas name for the Japanese Big Horn and gives its senses as cavalry, cavalry horse, or mounted police officer.",
+        "zh-CN": "五十铃说明，Trooper 是日本车型 Big Horn 的海外名称，含义包括骑兵、军马或骑警。",
+        "zh-TW": "五十鈴說明，Trooper 是日本車型 Big Horn 的海外名稱，含義包括騎兵、軍馬或騎警。",
+        "ja": "いすゞによると、Trooperは日本名ビッグホーンの海外名で、騎兵・騎馬・騎馬警官を意味します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "お車全般について よくあるご質問：トゥルーパー（TROOPER）",
+      "source_url": "https://www.isuzu.co.jp/faq/car/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:isuzu:805d752b28",
+    "model:isuzu:impulse",
+    "model:isuzu:isuzu-ev",
+    "model:isuzu:isuzu-ev-2",
+    "model:isuzu:mu-x",
+    "model:isuzu:re-max",
+    "model:isuzu:t17",
+    "model:isuzu:t28",
+    "model:isuzu:t30",
+    "model:isuzu:taga"
+  ],
+  "review_note": "2026-10-19：以当前 dist/vehicle-names-database.json 中 brand=Isuzu 的车型以及全部 data/name_origins*.json sidecar 的 models、reviewed_model_ids 精确求差；本批覆盖此前未审的 16 个 Isuzu ID，其中 6 款有可访问的官方直接释义，另 10 款仅标记已审。可访问的五十铃官方 FAQ 明确解释 117 Coupe（沿用开发代号）、Rodeo（美国名及 rodeo 竞技）、ASKA（飞鸟时代意象及拼写考虑）、ELF（小精灵/淘气者）、Gemini（双子座及与 GM 合作开发的寓意）和 Trooper（海外名及词义），来源均为 https://www.isuzu.co.jp/faq/car/。未将 Impulse 与日文名 Piazza 的释义互换；未把名称中 T17/T28/T30、EV 等代号自行拆解；未把江西五十铃关于瑞迈的宣传双关、翼放与 ELF 的产品关系或品牌名含义推作车型词源。官方越南页面将 mu-X 2023 宣传为“Multi-Utility for every Experience”（https://isuzu-vietnam.com/news/pickup-suv/news/isuzu-vietnam-launches-the-new-d-max-and-mu-x-2023-upgraded-version-more-modern-about-the-appearance-with-many-new-features/），但没有明确说明该短语是车名释义；搜索索引中的五十铃官方 Fact Book 曾显示 MU-X 释义，但其当前链接 https://www.isuzu.co.jp/company/investor/fact/pdf/ISUZU_fact_07.pdf 返回 404，因此未将不可访问的材料作为本次正向释义证据，mu-X 暂记为已审未收录。未采用媒体、经销商、百科内容或对名称构成的猜测。"
+}

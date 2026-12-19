@@ -1,0 +1,88 @@
+{
+  "models": [
+    {
+      "id": "model:voyah:dream",
+      "explained_name_form": "梦想家",
+      "summary": {
+        "en": "Dongfeng says “梦想家” refers both to people who build the Chinese Dream and to a warm, mobile third space.",
+        "zh-CN": "东风官方称，“梦想家”既指构建中国梦的时代中坚，也寓意温暖的移动第三空间。",
+        "zh-TW": "東風官方稱，「夢想家」既指構建中國夢的時代中堅，也寓意溫暖的移動第三空間。",
+        "ja": "東風の公式説明では、中国語名「梦想家」は中国の夢を築く時代の中核層と、温かな移動式の第三の空間を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "岚图第二款车 定名“岚图梦想家”",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20211122_1505.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:im:l6",
+      "explained_name_form": "智己",
+      "summary": {
+        "en": "IM says the Chinese brand prefix “智己” draws on a phrase from the I Ching and expresses becoming a wiser self. This does not explain L6.",
+        "zh-CN": "智己官方资料称，名称前缀“智己”源自《周易》“知周乎万物，而道济天下”，寓意成为更智慧的自己；不解释L6后缀。",
+        "zh-TW": "智己官方資料稱，名稱前綴「智己」源自《周易》「知周乎萬物，而道濟天下」，寓意成為更智慧的自己；不解釋L6後綴。",
+        "ja": "智己の公式資料によると、中国語名の接頭部分「智己」は『易経』の句に由来し、「より賢い自分になる」という意味です。L6の部分は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "L7M2简易用户手册",
+      "source_url": "https://im-cdn.immotors.com/capp/h5/cms/1749782957698im0lw4sg1t.pdf",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:im:l7",
+      "explained_name_form": "智己",
+      "summary": {
+        "en": "IM says the Chinese brand prefix “智己” draws on a phrase from the I Ching and expresses becoming a wiser self. This does not explain L7.",
+        "zh-CN": "智己官方资料称，名称前缀“智己”源自《周易》“知周乎万物，而道济天下”，寓意成为更智慧的自己；不解释L7后缀。",
+        "zh-TW": "智己官方資料稱，名稱前綴「智己」源自《周易》「知周乎萬物，而道濟天下」，寓意成為更智慧的自己；不解釋L7後綴。",
+        "ja": "智己の公式資料によると、中国語名の接頭部分「智己」は『易経』の句に由来し、「より賢い自分になる」という意味です。L7の部分は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "L7M2简易用户手册",
+      "source_url": "https://im-cdn.immotors.com/capp/h5/cms/1749782957698im0lw4sg1t.pdf",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:im:ls6",
+      "explained_name_form": "智己",
+      "summary": {
+        "en": "IM says the Chinese brand prefix “智己” draws on a phrase from the I Ching and expresses becoming a wiser self. This does not explain LS6.",
+        "zh-CN": "智己官方资料称，名称前缀“智己”源自《周易》“知周乎万物，而道济天下”，寓意成为更智慧的自己；不解释LS6后缀。",
+        "zh-TW": "智己官方資料稱，名稱前綴「智己」源自《周易》「知周乎萬物，而道濟天下」，寓意成為更智慧的自己；不解釋LS6後綴。",
+        "ja": "智己の公式資料によると、中国語名の接頭部分「智己」は『易経』の句に由来し、「より賢い自分になる」という意味です。LS6の部分は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "L7M2简易用户手册",
+      "source_url": "https://im-cdn.immotors.com/capp/h5/cms/1749782957698im0lw4sg1t.pdf",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:im:ls7",
+      "explained_name_form": "智己",
+      "summary": {
+        "en": "IM says the Chinese brand prefix “智己” draws on a phrase from the I Ching and expresses becoming a wiser self. This does not explain LS7.",
+        "zh-CN": "智己官方资料称，名称前缀“智己”源自《周易》“知周乎万物，而道济天下”，寓意成为更智慧的自己；不解释LS7后缀。",
+        "zh-TW": "智己官方資料稱，名稱前綴「智己」源自《周易》「知周乎萬物，而道濟天下」，寓意成為更智慧的自己；不解釋LS7後綴。",
+        "ja": "智己の公式資料によると、中国語名の接頭部分「智己」は『易経』の句に由来し、「より賢い自分になる」という意味です。LS7の部分は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "L7M2简易用户手册",
+      "source_url": "https://im-cdn.immotors.com/capp/h5/cms/1749782957698im0lw4sg1t.pdf",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:yutong:t7",
+      "explained_name_form": "T7",
+      "summary": {
+        "en": "Yutong says T7 echoes the Chinese phrase “提气” (“raise morale”), expressing its aim to bolster China’s coach industry.",
+        "zh-CN": "宇通官方称，T7谐音“提气”，寓意为中国民族客车工业提气。",
+        "zh-TW": "宇通官方稱，T7 諧音「提氣」，寓意為中國民族客車工業提氣。",
+        "ja": "宇通公式はT7を中国語の「提气（士気を高める）」の語呂合わせと説明し、中国のバス産業を鼓舞する思いを込めています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣耀开年！宇通再度斩获三项行业重磅大奖",
+      "source_url": "https://www.yutong.com.cn/news/new/1749623733179518976.shtml",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

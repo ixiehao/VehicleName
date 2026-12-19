@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:apv",
+      "summary": {
+        "en": "Suzuki expands APV as “All Purpose Vehicle.”",
+        "zh-CN": "铃木官方资料将 APV 展开为 “All Purpose Vehicle”（多用途车）。",
+        "zh-TW": "鈴木官方資料將 APV 展開為 “All Purpose Vehicle”（多用途車）。",
+        "ja": "スズキの公式資料は APV を “All Purpose Vehicle” と説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Suzuki Starts Export of All Purpose Vehicle “APV” from Indonesia",
+      "source_url": "https://www.globalsuzuki.com/globalnews/2005/0419.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:vitara-brezza",
+      "summary": {
+        "en": "Maruti Suzuki says “Brezza” is Italian for “fresh breeze”; it does not explain “Vitara.”",
+        "zh-CN": "马鲁蒂铃木称 Brezza 是意大利语“清新微风”；该资料未解释 Vitara。",
+        "zh-TW": "馬魯蒂鈴木稱 Brezza 是義大利語「清新微風」；該資料未解釋 Vitara。",
+        "ja": "マルチ・スズキは「Brezza」をイタリア語で「新鮮なそよ風」と説明しています。「Vitara」の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Sketch of Maruti Suzuki Vitara Brezza",
+      "source_url": "https://www.marutisuzuki.com/corporate/media/press-releases/2016/january/sketch-of-maruti-suzuki-vitara",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:s-presso",
+      "summary": {
+        "en": "Maruti Suzuki says S-Presso was inspired by espresso; it does not explain the “S.”",
+        "zh-CN": "马鲁蒂铃木称 S-Presso 的灵感来自 espresso（浓缩咖啡），但未说明字母 S 的含义。",
+        "zh-TW": "馬魯蒂鈴木稱 S-Presso 的靈感來自 espresso（濃縮咖啡），但未說明字母 S 的含義。",
+        "ja": "マルチ・スズキは S-Presso がエスプレッソに着想を得たと説明していますが、「S」の意味は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "S-Presso: An Epitome of Youthfulness",
+      "source_url": "https://www.marutisuzuki.com/arenaworld/articles/s-presso-an-epitome-of-youthfulness",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:liana-a6",
+      "summary": {
+        "en": "Suzuki says “Liana” stands for “Life In A New Age”; the source does not explain “A6.”",
+        "zh-CN": "铃木称 Liana 代表 “Life In A New Age”（新时代生活）；官方资料未解释后缀 A6。",
+        "zh-TW": "鈴木稱 Liana 代表 “Life In A New Age”（新時代生活）；官方資料未解釋後綴 A6。",
+        "ja": "スズキは「Liana」を “Life In A New Age” の略と説明しています。この資料は「A6」の由来を説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "New Suzuki Liana Sedan Press Release",
+      "source_url": "https://www.globalsuzuki.com/globalnews/2002/0305_press2.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:suzuki:sx4-shangyue",
+      "summary": {
+        "en": "Suzuki explains “SX4” as “Sport X-over 4wheel (4season)”; it does not explain “Shangyue.”",
+        "zh-CN": "铃木将 SX4 解释为 “Sport X-over 4wheel (4season)” 的组合名称；官方资料未解释“尚悦”。",
+        "zh-TW": "鈴木將 SX4 解釋為 “Sport X-over 4wheel (4season)” 的組合名稱；官方資料未解釋「尚悅」。",
+        "ja": "スズキは「SX4」を “Sport X-over 4wheel (4season)” を組み合わせた名称と説明しています。「尚悦（Shangyue）」の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

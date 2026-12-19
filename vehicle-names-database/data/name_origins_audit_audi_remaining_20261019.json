@@ -1,0 +1,33 @@
+{
+  "models": [
+    {
+      "id": "model:audi:r8",
+      "canonical_name_column": "en",
+      "canonical_name_form": "R8",
+      "explained_name_form": "R8",
+      "summary": {
+        "en": "Audi says R8 began as an internal project number and later became the production model’s name; the source does not expand “R.”",
+        "zh-CN": "奥迪官方称，R8 起初是内部项目编号，后来沿用为量产车型名；资料未说明字母“R”的含义。",
+        "zh-TW": "奧迪官方表示，R8 起初是內部專案編號，後來沿用為量產車款名稱；資料未說明字母「R」的含義。",
+        "ja": "アウディ公式によると、R8は当初社内プロジェクト番号で、その後市販車の名称になりました。「R」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "50th victory for an Audi R8",
+      "source_url": "https://www.audi.com/en/press-releases/50th-victory-for-an-audi-r8-8674"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:audi:r8",
+    "model:audi:100",
+    "model:audi:80",
+    "model:audi:coupe",
+    "model:audi:audi-s1",
+    "model:audi:audi-s3",
+    "model:audi:audi-s4",
+    "model:audi:audi-s5",
+    "model:audi:audi-s6",
+    "model:audi:audi-s7",
+    "model:audi:audi-s8"
+  ],
+  "review_note": "2026-10-19：按当前车型数据及全部名称释义 sidecar 的差集，逐项复核 Audi 的 11 款未覆盖车型。奥迪官方历史稿直接说明 R8 最初是内部项目编号，之后沿用为正式车型名；只记录这一点，不延伸解释字母 R。另核查奥迪官方 80/100 车型史、S 系列和 Coupe 资料：这些资料记录车型沿革或性能定位，但未明确解释具体名称的词源；尤其没有把 S 擅自展开成某个英文词。故其余 10 款只记为已审、无释义。"
+}

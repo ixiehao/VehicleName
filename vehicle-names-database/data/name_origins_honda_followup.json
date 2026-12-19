@@ -1,0 +1,407 @@
+{
+  "models": [
+    {
+      "id": "model:honda:breeze",
+      "summary": {
+        "en": "Honda explains the China-market name 皓影 through sunlight and shadow, highlighting their interplay.",
+        "zh-CN": "本田以阳光与光影交错解释中国市场名“皓影”，突出明暗相映的意象。",
+        "zh-TW": "本田以陽光與光影交錯解釋中國市場名「皓影」，突顯明暗相映的意象。",
+        "ja": "Hondaは中国市場名「皓影」を、陽光と光影の交錯を表す名として説明している。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "预售价18万元起，广汽本田全新SUV皓影BREEZE本色登场！",
+      "source_url": "https://www.honda.com.cn/news/20190925.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:elysion",
+      "summary": {
+        "en": "ELYSION refers to Elysium, the paradise in Homer's Odyssey; Honda wished passengers an elegant, enjoyable time aboard.",
+        "zh-CN": "ELYSION取自《奥德赛》中的极乐之地，寄托让乘员在车内享受优雅惬意时光的愿望。",
+        "zh-TW": "ELYSION取自《奧德賽》中的極樂之地，寄託讓乘員在車內享受優雅愜意時光的願望。",
+        "ja": "ELYSIONは『オデュッセイア』に登場する楽園。乗る人に上質で楽しい時間を過ごしてほしいという願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "ELYSION（エリシオン）の名前の由来と開発コンセプト",
+      "source_url": "https://www.honda.co.jp/factbook/auto/ELYSION/200405/02.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:ridgeline",
+      "summary": {
+        "en": "Honda chose Ridgeline to convey the truck's adventurous character and capability.",
+        "zh-CN": "本田选用 Ridgeline，意在体现这款皮卡的冒险气质与能力。",
+        "zh-TW": "本田選用 Ridgeline，意在體現這款皮卡的冒險氣質與能力。",
+        "ja": "Ridgelineは、トラックの冒険心と走破性を表す名称として選ばれた。"
+      },
+      "source_language": "en",
+      "source_title": "Honda Names All-New 4-Door 4WD Truck 'Ridgeline'",
+      "source_url": "https://global.honda/en/newsroom/worldnews/2004/4041102_b.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:zr-v",
+      "summary": {
+        "en": "Honda says the Z represents a new image for the SUV.",
+        "zh-CN": "本田表示，ZR-V中的Z象征SUV的新形象。",
+        "zh-TW": "本田表示，ZR-V中的Z象徵SUV的新形象。",
+        "ja": "Hondaは、ZR-Vの「Z」にSUVの新しいイメージを込めたと説明している。"
+      },
+      "source_language": "ja",
+      "source_title": "ZR-Vの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/zr-v/faq/qa001/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:prelude",
+      "summary": {
+        "en": "Prelude means an introductory piece or prelude; Honda links the name to carrying driving joy into the electrified era.",
+        "zh-CN": "Prelude意为“前奏”；本田借此表达将驾驶乐趣带入电动化时代的愿景。",
+        "zh-TW": "Prelude意為「前奏」；本田藉此表達將駕駛樂趣帶入電動化時代的願景。",
+        "ja": "Preludeは「前奏曲」。電動化時代にも走る喜びを受け継ぐ思いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "PRELUDEの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/prelude/faq/qa051/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:s2000",
+      "summary": {
+        "en": "Honda says the S in S2000 represents its sports spirit; the source does not explain “2000.”",
+        "zh-CN": "本田说明S2000中的“S”代表运动精神；该资料没有解释“2000”。",
+        "zh-TW": "本田說明S2000中的「S」代表運動精神；該資料沒有解釋「2000」。",
+        "ja": "HondaはS2000の「S」にスポーツの精神を込めたと説明。資料は「2000」の由来には触れていない。"
+      },
+      "source_language": "en",
+      "source_title": "Honda Presents World Premiere of Honda S+ Shift, Next-generation e:HEV Technology",
+      "source_url": "https://global.honda/en/newsroom/news/2024/4241218beng.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:cr-z",
+      "summary": {
+        "en": "CR-Z expands to “Compact Renaissance Zero,” expressing Honda's challenge to create a new compact car from zero.",
+        "zh-CN": "CR-Z是“Compact Renaissance Zero”的缩写，表达从零创造新型紧凑车的挑战。",
+        "zh-TW": "CR-Z是「Compact Renaissance Zero」的縮寫，表達從零創造新型緊湊車的挑戰。",
+        "ja": "CR-Zは「Compact Renaissance Zero」の略。ゼロから新しいコンパクトカーを創造する挑戦を表す。"
+      },
+      "source_language": "ja",
+      "source_title": "CR-Z 開発ストーリー・ネーミング",
+      "source_url": "https://www.honda.co.jp/factbook/auto/CR-Z/201002/P_05-06.pdf",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:element",
+      "summary": {
+        "en": "Element means a fundamental constituent of the world; Honda likened it to earth, water, air and fire.",
+        "zh-CN": "Element意为构成世界的基本要素；本田以土、水、空气与火作比。",
+        "zh-TW": "Element意為構成世界的基本要素；本田以土、水、空氣與火作比。",
+        "ja": "Elementは「世界を構成する基本要素」の意味。土・水・空気・火になぞらえた。"
+      },
+      "source_language": "ja",
+      "source_title": "ELEMENT 開発ストーリー",
+      "source_url": "https://www.honda.co.jp/factbook/auto/element/200304/ELEMENT2003.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:crider",
+      "summary": {
+        "en": "Honda explains the China-market name 凌派 as a wish to surpass peers with distinctive style.",
+        "zh-CN": "本田解释中国市场名“凌派”：凌有超越之意，派体现风格与气度。",
+        "zh-TW": "本田解釋中國市場名「凌派」：凌有超越之意，派體現風格與氣度。",
+        "ja": "Hondaは中国市場名「凌派」に、同輩を超える風格を込めたと説明している。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "广汽本田凌派（CRIDER）全球首发上市",
+      "source_url": "https://www.honda.com.cn/news/20130626.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:spirior",
+      "summary": {
+        "en": "SPIRIOR is a coined blend of “SPIRIT” and “SUPERIOR,” suggesting an accomplished person with inner drive.",
+        "zh-CN": "SPIRIOR由SPIRIT（精神）与SUPERIOR（优胜者）组合而成，寓意有内涵、有追求。",
+        "zh-TW": "SPIRIOR由SPIRIT（精神）與SUPERIOR（優勝者）組合而成，寓意有內涵、有追求。",
+        "ja": "SPIRIORはSPIRIT（精神）とSUPERIOR（優れた人）を組み合わせた造語。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "创领新市场 东风Honda思铂睿超凡诞生",
+      "source_url": "https://www.honda.com.cn/news/20090727.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:s660",
+      "summary": {
+        "en": "Honda says the S in S660 stands for Sports and connects the car to the S-series sports-car heritage; 660 is not explained.",
+        "zh-CN": "本田说明S660中的“S”代表Sports，并承接S系列跑车基因；资料没有解释660。",
+        "zh-TW": "本田說明S660中的「S」代表Sports，並承接S系列跑車基因；資料沒有解釋660。",
+        "ja": "S660の「S」はSportsの頭文字で、Sシリーズのスポーツカーの系譜を受け継ぐ。「660」の由来は説明されていない。"
+      },
+      "source_language": "ja",
+      "source_title": "Honda Magazine: S660開発者インタビュー",
+      "source_url": "https://www.honda.co.jp/magazine/article/2020Win009/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:life",
+      "summary": {
+        "en": "Honda chose Life with the wish to make people's lives richer and more enjoyable.",
+        "zh-CN": "本田以让人们的生活更加丰富、愉快的愿望命名Life。",
+        "zh-TW": "本田以讓人們的生活更加豐富、愉快的願望命名Life。",
+        "ja": "人々の暮らしをより豊かに、楽しくしたいという願いを込めて「Life」と命名。"
+      },
+      "source_language": "ja",
+      "source_title": "LIFEの名前に込めた想い",
+      "source_url": "https://www.honda.co.jp/factbook/auto/LIFE/200811/01.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:vigor",
+      "summary": {
+        "en": "Vigor means vitality, energy or force; Honda hoped the car would bring a more energetic motoring life.",
+        "zh-CN": "Vigor意为活力、精力或力量；本田希望它带来更有朝气的汽车生活。",
+        "zh-TW": "Vigor意為活力、精力或力量；本田希望它帶來更有朝氣的汽車生活。",
+        "ja": "Vigorは「活力・精力・力強さ」の意味。より活気あるカーライフへの願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "VIGORのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/VIGOR/19810922/bg81-002.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:beat",
+      "summary": {
+        "en": "Beat evokes a strong musical rhythm and heartbeat, expressing the excitement of wind and driving.",
+        "zh-CN": "Beat让人联想到强劲的音乐节拍与心跳，表达迎风驾驶的兴奋感。",
+        "zh-TW": "Beat讓人聯想到強勁的音樂節拍與心跳，表達迎風駕駛的興奮感。",
+        "ja": "Beatは音楽の強いリズムや鼓動を表す。風を感じる走りの高揚感を込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "BEATのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/BEAT/19910515/be91-001.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:concerto",
+      "summary": {
+        "en": "Concerto is a musical term; Honda used it to express the wish for a rich, harmonious car life.",
+        "zh-CN": "Concerto是音乐术语“协奏曲”；本田借此表达丰富和谐的汽车生活愿景。",
+        "zh-TW": "Concerto是音樂術語「協奏曲」；本田藉此表達豐富和諧的汽車生活願景。",
+        "ja": "Concertoは音楽用語の「協奏曲」。豊かなカーライフを奏でる願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "CONCERTOのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/CONCERTO/19880615/co88-003.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:ascot",
+      "summary": {
+        "en": "Ascot takes its name from the English town known for the Ascot horse race, chosen for its refined, bright image.",
+        "zh-CN": "Ascot取自英国以赛马闻名的阿斯科特，选名看中其优雅明朗的形象。",
+        "zh-TW": "Ascot取自英國以賽馬聞名的阿斯科特，選名看中其優雅明朗的形象。",
+        "ja": "Ascotは競馬で知られる英国の地名。洗練され明るいイメージから名付けた。"
+      },
+      "source_language": "ja",
+      "source_title": "ASCOTのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/ACCORD/19890913/as489-005.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:rafaga",
+      "summary": {
+        "en": "Rafaga means a strong gust in Spanish; Honda chose it to suggest a fresh wind for the sedan class.",
+        "zh-CN": "Rafaga在西班牙语中意为强劲阵风；本田借此寓意为轿车市场带来新风。",
+        "zh-TW": "Rafaga在西班牙語中意為強勁陣風；本田藉此寓意為轎車市場帶來新風。",
+        "ja": "Rafagaはスペイン語で強い突風の意味。セダンに新風を吹き込む願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "RAFAGAのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/ASCOT/19931014/as293-002.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:logo",
+      "summary": {
+        "en": "Logo means a word; Honda also connects it to the Greek logos, meaning word, meaning or reason, as a way for owners to express themselves.",
+        "zh-CN": "Logo意为“词语”；本田也联系到希腊语logos（言语、意义、理性），寄托车主借车表达自我的愿望。",
+        "zh-TW": "Logo意為「詞語」；本田也連結到希臘語logos（言語、意義、理性），寄託車主藉車表達自我的願望。",
+        "ja": "Logoは「言葉」の意味。ギリシャ語logos（言葉・意味・理性）にも通じ、車を通じた自己表現を願った。"
+      },
+      "source_language": "ja",
+      "source_title": "LOGOのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/LOGO/19961003/lo96-002.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:stream",
+      "summary": {
+        "en": "Stream means a current or flow; Honda also uses it to evoke a new trend in seven-seat vehicles.",
+        "zh-CN": "Stream意为水流、潮流；本田也借此表达七座车的新趋势。",
+        "zh-TW": "Stream意為水流、潮流；本田也藉此表達七人座車的新趨勢。",
+        "ja": "Streamは「流れ」の意味。7人乗りの新しいトレンドを表す名でもある。"
+      },
+      "source_language": "ja",
+      "source_title": "STREAMの名前の由来",
+      "source_url": "https://www.honda.co.jp/factbook/auto/stream/200010/02.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:mobilio",
+      "summary": {
+        "en": "Mobilio is a coined name based on mobility and mobile, expressing Honda's proposal for a new mobility lifestyle.",
+        "zh-CN": "Mobilio由mobility、mobile等词构成，表达本田提出全新移动生活方式的想法。",
+        "zh-TW": "Mobilio由mobility、mobile等詞構成，表達本田提出全新移動生活方式的想法。",
+        "ja": "Mobilioはmobilityやmobileをもとにした造語。新しいモビリティライフを提案する思いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "MOBILIOのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/mobilio/200112/02.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:s-mx",
+      "summary": {
+        "en": "Honda defines S-MX as S = Street, M = Mover and X = an unknown, appealing possibility.",
+        "zh-CN": "本田解释S-MX：S代表Street，M代表Mover，X代表未知而迷人的可能性。",
+        "zh-TW": "本田解釋S-MX：S代表Street，M代表Mover，X代表未知而迷人的可能性。",
+        "ja": "HondaによるとSはStreet、MはMover、Xは未知の魅力を表す。"
+      },
+      "source_language": "ja",
+      "source_title": "S-MXのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/S-MX/19961118/sm96-002.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:clarity",
+      "summary": {
+        "en": "Clarity means clearness; Honda chose it to express a clear solution to future challenges.",
+        "zh-CN": "Clarity意为清晰；本田以此表达为未来课题寻找清晰解决方案的愿望。",
+        "zh-TW": "Clarity意為清晰；本田藉此表達為未來課題尋找清晰解決方案的願望。",
+        "ja": "Clarityは「明快さ・透明さ」の意味。将来の課題に対する明快な解決策を表す。"
+      },
+      "source_language": "ja",
+      "source_title": "FCX CLARITYのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/FCX-CLARITY/200807/06.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:vamos",
+      "summary": {
+        "en": "Vamos means “let's go” in Spanish, expressing Honda's wish for users to enjoy going out in the car.",
+        "zh-CN": "Vamos在西班牙语中意为“走吧”，表达本田希望用户乐于驾车出行的心意。",
+        "zh-TW": "Vamos在西班牙語中意為「走吧」，表達本田希望用戶樂於駕車出行的心意。",
+        "ja": "Vamosはスペイン語で「さあ行こう」の意味。クルマで出かける楽しさへの願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "VAMOSのネーミングについて",
+      "source_url": "https://www.honda.co.jp/factbook/auto/vamos/199906/001.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:avancier",
+      "summary": {
+        "en": "Honda says Avancier derives from French and means “to advance.”",
+        "zh-CN": "本田称Avancier源自法语，意为“前进”。",
+        "zh-TW": "本田稱Avancier源自法語，意為「前進」。",
+        "ja": "HondaはAvancierがフランス語に由来し、「前進」を意味すると説明している。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "广汽本田冠道AVANCIER全球首发",
+      "source_url": "https://www.honda.com.cn/news/20161029.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:zhixing",
+      "summary": {
+        "en": "Honda explains the China-market name 型格 through 型 (style and individuality) and 格 (taste and character).",
+        "zh-CN": "本田解释中国市场名“型格”：“型”指个性与型格，“格”指格调与品位。",
+        "zh-TW": "本田解釋中國市場名「型格」：「型」指個性與型格，「格」指格調與品味。",
+        "ja": "Hondaは中国市場名「型格」の「型」を個性、「格」を品格やセンスとして説明している。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "全新Honda型格（INTEGRA）正式亮相",
+      "source_url": "https://www.honda.com.cn/news/20210928_1.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:e-np1-1",
+      "summary": {
+        "en": "For the e:N series used by e:NP1, Honda says e means energize/electric and N means New/Next; the NP1 suffix is not explained here.",
+        "zh-CN": "本田说明e:NP1所属e:N系列中，e代表energize/electric，N代表New/Next；资料未解释NP1后缀。",
+        "zh-TW": "本田說明e:NP1所屬e:N系列中，e代表energize/electric，N代表New/Next；資料未解釋NP1後綴。",
+        "ja": "e:NP1が属するe:Nシリーズについて、eはenergize/electric、NはNew/Nextを表す。NP1部分の説明はない。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "Honda中国发布全新纯电动车品牌“e:N” “e:N”系列五款全新车型全球首发",
+      "source_url": "https://www.honda.com.cn/news/20211013.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:e-ns1",
+      "summary": {
+        "en": "For the e:N series used by e:NS1, Honda says e means energize/electric and N means New/Next; the NS1 suffix is not explained here.",
+        "zh-CN": "本田说明e:NS1所属e:N系列中，e代表energize/electric，N代表New/Next；资料未解释NS1后缀。",
+        "zh-TW": "本田說明e:NS1所屬e:N系列中，e代表energize/electric，N代表New/Next；資料未解釋NS1後綴。",
+        "ja": "e:NS1が属するe:Nシリーズについて、eはenergize/electric、NはNew/Nextを表す。NS1部分の説明はない。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "Honda中国发布全新纯电动车品牌“e:N” “e:N”系列五款全新车型全球首发",
+      "source_url": "https://www.honda.com.cn/news/20211013.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:br-v",
+      "summary": {
+        "en": "Honda states that BR-V stands for “Bold Runabout Vehicle.”",
+        "zh-CN": "本田明确说明，BR-V是“Bold Runabout Vehicle”的缩写。",
+        "zh-TW": "本田明確說明，BR-V是「Bold Runabout Vehicle」的縮寫。",
+        "ja": "HondaはBR-Vが「Bold Runabout Vehicle」の略だと説明している。"
+      },
+      "source_language": "en",
+      "source_title": "All-New Honda BR-V Prototype to Make World Premiere at Gaikindo Indonesian International Auto Show",
+      "source_url": "https://global.honda/en/newsroom/news/2015/4150630eng.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:wr-v",
+      "summary": {
+        "en": "Honda says WR-V stands for “Winsome Runabout Vehicle”; “winsome” conveys a cheerful, appealing character.",
+        "zh-CN": "本田说明WR-V是“Winsome Runabout Vehicle”的缩写；winsome意为讨人喜欢、令人愉快。",
+        "zh-TW": "本田說明WR-V是「Winsome Runabout Vehicle」的縮寫；winsome意為討人喜愛、令人愉快。",
+        "ja": "WR-Vは「Winsome Runabout Vehicle」の略。winsomeには愛らしく人を楽しませる意味がある。"
+      },
+      "source_language": "en",
+      "source_title": "Honda Announces All-New WR-V SUV for India",
+      "source_url": "https://global.honda/en/newsroom/news/2023/4231221eng-wr-v.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:e-np2-2",
+      "summary": {
+        "en": "Honda says the P in e:NP stands for “Prime”; this explains that letter only, not the NP2 number.",
+        "zh-CN": "本田说明e:NP中的P代表Prime；资料只解释该字母，没有解释NP2中的数字。",
+        "zh-TW": "本田說明e:NP中的P代表Prime；資料只解釋該字母，沒有解釋NP2中的數字。",
+        "ja": "Hondaはe:NPの「P」がPrimeを表すと説明。数字の由来は説明されていない。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "Honda e:N品牌第二弹车型e:NP2、e:NS2广州车展首发亮相",
+      "source_url": "https://www.honda.com.cn/news/20231117_1.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:honda:e-ns2",
+      "summary": {
+        "en": "Honda says the S in e:NS stands for “Spirit”; this explains that letter only, not the NS2 number.",
+        "zh-CN": "本田说明e:NS中的S代表Spirit；资料只解释该字母，没有解释NS2中的数字。",
+        "zh-TW": "本田說明e:NS中的S代表Spirit；資料只解釋該字母，沒有解釋NS2中的數字。",
+        "ja": "Hondaはe:NSの「S」がSpiritを表すと説明。数字の由来は説明されていない。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "Honda e:N品牌第二弹车型e:NP2、e:NS2广州车展首发亮相",
+      "source_url": "https://www.honda.com.cn/news/20231117_1.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

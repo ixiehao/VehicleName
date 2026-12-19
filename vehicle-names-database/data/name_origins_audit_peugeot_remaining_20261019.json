@@ -1,0 +1,45 @@
+{
+  "models": [
+    {
+      "id": "model:peugeot:traveller",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Traveller",
+      "explained_name_form": "Traveller",
+      "summary": {
+        "en": "Peugeot says the name Traveller expresses a modern vision of travel and open spaces.",
+        "zh-CN": "标致官方称，Traveller 这个名字表达了对旅行与开阔空间的现代想象。",
+        "zh-TW": "標緻官方表示，Traveller 這個名字呈現了對旅行與開闊空間的現代想像。",
+        "ja": "プジョー公式によると、Travellerという名称は、旅と開放的な空間に対する現代的な考え方を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "PEUGEOT Traveller press kit",
+      "source_url": "https://www.media.stellantis.com/uploads/em/model-document/peugeot_traveller_infopresse_en-615a74bc6df40.pdf"
+    },
+    {
+      "id": "model:peugeot:e-traveller",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Traveller",
+      "explained_name_form": "Traveller",
+      "summary": {
+        "en": "Peugeot says the name Traveller expresses a modern vision of travel and open spaces.",
+        "zh-CN": "标致官方称，Traveller 这个名字表达了对旅行与开阔空间的现代想象。",
+        "zh-TW": "標緻官方表示，Traveller 這個名字呈現了對旅行與開闊空間的現代想像。",
+        "ja": "プジョー公式によると、Travellerという名称は、旅と開放的な空間に対する現代的な考え方を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "PEUGEOT Traveller press kit",
+      "source_url": "https://www.media.stellantis.com/uploads/em/model-document/peugeot_traveller_infopresse_en-615a74bc6df40.pdf"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:peugeot:e-expert",
+    "model:peugeot:e-partner",
+    "model:peugeot:e-traveller",
+    "model:peugeot:expert",
+    "model:peugeot:ion",
+    "model:peugeot:landtrek",
+    "model:peugeot:partner",
+    "model:peugeot:traveller"
+  ],
+  "review_note": "2026-10-19：按当前主车型与全部既有名称释义 sidecar 精确求差，逐项复核 8 款 Peugeot 车型。Peugeot 官方 Traveller 新闻资料称，该车型被赋予独特名称 Traveller，这个名称表达了对旅行和开阔空间的现代想象；因此只解释 e-Traveller 中明确出现的 Traveller 名称部分，不推断前缀 e- 的含义：https://www.media.stellantis.com/uploads/em/model-document/peugeot_traveller_infopresse_en-615a74bc6df40.pdf 。查阅 Peugeot/Stellantis 官方资料中的 Expert/e-Expert、Partner/e-Partner、Landtrek 与 ion 信息，资料介绍其产品定位、平台、动力或车型沿革，但未找到其正式名称由来的直接说明；不把普通词义、营销文案、动力类别或平台代码误作命名释义。"
+}

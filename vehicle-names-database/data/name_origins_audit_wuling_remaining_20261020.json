@@ -1,0 +1,140 @@
+{
+  "models": [
+    {
+      "id": "model:wuling:1640018a5b",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "五菱星光",
+      "explained_name_form": "星光",
+      "summary": {
+        "en": "SGMW states that “Xing Guang” means “Starlight” in Chinese. This explains the shared “Xing Guang/星光” name only; it does not explain any suffix.",
+        "zh-CN": "上汽通用五菱明确说明“Xing Guang”意为“星光”。此释义仅对应名称中的“星光”，未解释任何后缀。",
+        "zh-TW": "上汽通用五菱明確說明「Xing Guang」意為「星光」。此釋義僅對應名稱中的「星光」，未解釋任何後綴。",
+        "ja": "上汽通用五菱は「Xing Guang」が中国語で「Starlight（星光）」を意味すると説明しています。説明対象は名称中の「星光」のみで、接尾辞の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2023/Dec/1205-wuling.html"
+    },
+    {
+      "id": "model:wuling:560",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "星光560",
+      "explained_name_form": "星光",
+      "summary": {
+        "en": "SGMW states that “Xing Guang” means “Starlight” in Chinese. This explains the shared “Xing Guang/星光” name only; the source does not explain “560.”",
+        "zh-CN": "上汽通用五菱明确说明“Xing Guang”意为“星光”。此释义仅对应名称中的“星光”，官方来源未解释“560”。",
+        "zh-TW": "上汽通用五菱明確說明「Xing Guang」意為「星光」。此釋義僅對應名稱中的「星光」，官方來源未解釋「560」。",
+        "ja": "上汽通用五菱は「Xing Guang」が中国語で「Starlight（星光）」を意味すると説明しています。説明対象は名称中の「星光」のみで、「560」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2023/Dec/1205-wuling.html"
+    },
+    {
+      "id": "model:wuling:starlight",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "星光",
+      "explained_name_form": "星光",
+      "summary": {
+        "en": "SGMW states that “Xing Guang” means “Starlight” in Chinese; this is the meaning of the model’s Chinese name, 星光.",
+        "zh-CN": "上汽通用五菱明确说明“Xing Guang”意为“星光”，即该车型中文名称“星光”的含义。",
+        "zh-TW": "上汽通用五菱明確說明「Xing Guang」意為「星光」，即此車款中文名稱「星光」的含義。",
+        "ja": "上汽通用五菱は「Xing Guang」が中国語で「Starlight（星光）」を意味すると説明しています。これは車名「星光」の意味です。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2023/Dec/1205-wuling.html"
+    },
+    {
+      "id": "model:wuling:wuling-l",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "星光L",
+      "explained_name_form": "星光",
+      "summary": {
+        "en": "SGMW states that “Xing Guang” means “Starlight” in Chinese. This explains the shared “Xing Guang/星光” name only; the source does not explain “L.”",
+        "zh-CN": "上汽通用五菱明确说明“Xing Guang”意为“星光”。此释义仅对应名称中的“星光”，官方来源未解释字母“L”。",
+        "zh-TW": "上汽通用五菱明確說明「Xing Guang」意為「星光」。此釋義僅對應名稱中的「星光」，官方來源未解釋字母「L」。",
+        "ja": "上汽通用五菱は「Xing Guang」が中国語で「Starlight（星光）」を意味すると説明しています。説明対象は名称中の「星光」のみで、「L」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2023/Dec/1205-wuling.html"
+    },
+    {
+      "id": "model:wuling:wuling-s",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "五菱星光S",
+      "explained_name_form": "星光",
+      "summary": {
+        "en": "SGMW states that “Xing Guang” means “Starlight” in Chinese. This explains the shared “Xing Guang/星光” name only; the source does not explain “S.”",
+        "zh-CN": "上汽通用五菱明确说明“Xing Guang”意为“星光”。此释义仅对应名称中的“星光”，官方来源未解释字母“S”。",
+        "zh-TW": "上汽通用五菱明確說明「Xing Guang」意為「星光」。此釋義僅對應名稱中的「星光」，官方來源未解釋字母「S」。",
+        "ja": "上汽通用五菱は「Xing Guang」が中国語で「Starlight（星光）」を意味すると説明しています。説明対象は名称中の「星光」のみで、「S」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2023/Dec/1205-wuling.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:wuling:1640018a5b",
+    "model:wuling:2668d2cc63",
+    "model:wuling:560",
+    "model:wuling:5d8901f173",
+    "model:wuling:75edb43d8e",
+    "model:wuling:84a103e4a2",
+    "model:wuling:a151a90556",
+    "model:wuling:a6ec79abbe",
+    "model:wuling:air-ev",
+    "model:wuling:b1f3118761",
+    "model:wuling:baojun-310",
+    "model:wuling:baojun-310w",
+    "model:wuling:baojun-510",
+    "model:wuling:baojun-530",
+    "model:wuling:baojun-560",
+    "model:wuling:baojun-610",
+    "model:wuling:baojun-630",
+    "model:wuling:baojun-730",
+    "model:wuling:baojun-kiwi",
+    "model:wuling:baojun-lechi",
+    "model:wuling:baojun-rc5",
+    "model:wuling:baojun-rc6",
+    "model:wuling:baojun-rm5",
+    "model:wuling:baojun-rs3",
+    "model:wuling:baojun-rs5",
+    "model:wuling:c4983f453e",
+    "model:wuling:dd6b1a72c1",
+    "model:wuling:e10",
+    "model:wuling:ev50",
+    "model:wuling:ev80",
+    "model:wuling:f7a9aff6ac",
+    "model:wuling:hongguang",
+    "model:wuling:hongguang-mini",
+    "model:wuling:hongguang-plus",
+    "model:wuling:hongguang-s3",
+    "model:wuling:hongguang-v",
+    "model:wuling:jiachen",
+    "model:wuling:nanoev",
+    "model:wuling:nebula",
+    "model:wuling:pro",
+    "model:wuling:rongguang",
+    "model:wuling:rongguang-s",
+    "model:wuling:rongguang-v",
+    "model:wuling:rongguang-xiaoka",
+    "model:wuling:rongguang-xinka",
+    "model:wuling:starlight",
+    "model:wuling:sunshine",
+    "model:wuling:victory",
+    "model:wuling:wuling-e5",
+    "model:wuling:wuling-ev",
+    "model:wuling:wuling-ev-2",
+    "model:wuling:wuling-l",
+    "model:wuling:wuling-pn",
+    "model:wuling:wuling-s",
+    "model:wuling:zhengcheng",
+    "model:wuling:zhengtu",
+    "model:wuling:zhiguang-v",
+    "model:wuling:zhiguang-xiaoka"
+  ],
+  "review_note": "2026-10-20：按当前 dist 与全部 name_origins*.json 顶层 reviewed_model_ids 重新求差，逐项审查 58 款尚无 name_origin、且未被其他 sidecar 覆盖的 Wuling 车型。仅采纳厂商官方来源明确解释的名称含义；共找到 1 条明确释义，并仅用于含同一官方解释词形“星光”的 5 款车型。对 560、L、S 等后缀不作推断。其余 53 款仅在官方车型页、上市稿及企业资料中见到车型/产品信息、定位或宣传表述，未见符合标准的车名释义，故只列入 reviewed_model_ids，不补写释义。主要来源：上汽通用五菱/GM 官方新闻中心（news.gm.com.cn），含《SAIC-GM-Wuling Adds Wuling Xing Guang PHEV to Its NEV Portfolio》，明确写明“Xing Guang means ‘Starlight’ in Chinese”。产品定位、设计灵感、字面联想、经销商/媒体说法均不作为释义证据。"
+}

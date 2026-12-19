@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:cadillac:escalade",
+      "summary": {
+        "en": "GM says Escalade refers to a siege tactic for scaling defensive walls.",
+        "zh-CN": "通用汽车称，Escalade 指借助梯具攀越城墙的围攻战术。",
+        "zh-TW": "通用汽車稱，Escalade 指藉助梯具攀越城牆的圍城戰術。",
+        "ja": "GMによると、Escaladeははしごなどで城壁をよじ登る攻城戦術を指します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Retro Rides: How the 1999 Escalade saved Cadillac’s cool",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/oct/1030-retro-rides-how-the-1999-escalade-saved-cadillac-s-cool.html"
+    }
+  ]
+}

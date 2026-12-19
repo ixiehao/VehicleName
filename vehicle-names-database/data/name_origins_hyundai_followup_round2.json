@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:venue",
+      "summary": {
+        "en": "Hyundai says Venue refers to a place people want to be seen — here, inside the vehicle.",
+        "zh-CN": "现代称，Venue 指人们想被看见的地方；在此即车内。",
+        "zh-TW": "現代表示，Venue 指人們想被看見的地方；此處即車內。",
+        "ja": "ヒョンデによると、Venueは人々が見られたい場所を指し、ここでは車内を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai announces moniker for all-new 2020 SUV: Hyundai Venue",
+      "source_url": "https://www.hyundai.com/au/en/news/safety/hyundai-announces-moniker-for-2020-suv-hyundai-venue",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:hb20",
+      "summary": {
+        "en": "Hyundai explains HB as “Hyundai Brasil” and 20 as its compact-class designation.",
+        "zh-CN": "现代解释：HB 代表 Hyundai Brasil（现代巴西），20 表示紧凑级别。",
+        "zh-TW": "現代解釋：HB 代表 Hyundai Brasil（現代巴西），20 表示緊湊級別。",
+        "ja": "ヒョンデは、HBを「Hyundai Brasil」、20をコンパクトクラスの表記と説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "HYUNDAI MOTOR COMPANY ANNUAL REPORT 2013",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw085130.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

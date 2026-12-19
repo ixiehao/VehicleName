@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:ford:transit",
+      "summary": {
+        "en": "Ford says the 1965 van could have been called V-Series; it adopted “Transit,” a name already used by a German FK van.",
+        "zh-CN": "福特称，1965 年的新厢式车原可命名为 V-Series，最终沿用了德国 FK 厢式车此前使用的 Transit 名称。",
+        "zh-TW": "福特表示，1965 年的新廂型車原可命名為 V-Series，最後沿用了德國 FK 廂型車先前使用的 Transit 名稱。",
+        "ja": "フォードによると、1965年の新型バンはV-Seriesとなる可能性もありましたが、ドイツのFKバンで使われていたTransitの名を引き継ぎました。"
+      },
+      "source_language": "en",
+      "source_title": "Ford Transit: 50 Wonderful Facts",
+      "source_url": "https://media.ford.com/content/dam/fordmedia/Europe/gb/2015/07/Transit%2050%20Wonderful%20Facts%204.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

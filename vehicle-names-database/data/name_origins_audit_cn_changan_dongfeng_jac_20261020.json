@@ -1,0 +1,60 @@
+{
+  "models": [
+    {
+      "id": "model:dongfeng:dongfeng-01",
+      "summary": {
+        "en": "Dongfeng says the NAMMI mark places “M” for “Me” inside NAMI (纳米), expressing a user-centered brand idea. This explains only the 纳米 prefix, not “01.”",
+        "zh-CN": "东风说明，品牌标识“NAMMI”将代表用户的“M”（Me）置于“NAMI”（纳米）中，体现以用户为中心的理念。这里只解释“纳米”前缀，不解释“01”。",
+        "zh-TW": "東風說明，品牌標識「NAMMI」將代表用戶的「M」（Me）置於「NAMI」（納米）之中，體現以用戶為中心的理念。此處僅解釋「納米」前綴，不解釋「01」。",
+        "ja": "東風によると、ブランドロゴ「NAMMI」はユーザーを表す「M」（Me）を「NAMI」（納米）の中に置き、ユーザー中心の理念を示します。ここでは「納米」の部分のみを説明し、「01」は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "纳米",
+      "source_title": "国民纯电专业品牌东风纳米正式发布",
+      "source_url": "https://dfgh.dfmc.com.cn/zx/jqyw/10605.htm"
+    },
+    {
+      "id": "model:dongfeng:dongfeng-06",
+      "summary": {
+        "en": "Dongfeng says the NAMMI mark places “M” for “Me” inside NAMI (纳米), expressing a user-centered brand idea. This explains only the 纳米 prefix, not “06.”",
+        "zh-CN": "东风说明，品牌标识“NAMMI”将代表用户的“M”（Me）置于“NAMI”（纳米）中，体现以用户为中心的理念。这里只解释“纳米”前缀，不解释“06”。",
+        "zh-TW": "東風說明，品牌標識「NAMMI」將代表用戶的「M」（Me）置於「NAMI」（納米）之中，體現以用戶為中心的理念。此處僅解釋「納米」前綴，不解釋「06」。",
+        "ja": "東風によると、ブランドロゴ「NAMMI」はユーザーを表す「M」（Me）を「NAMI」（納米）の中に置き、ユーザー中心の理念を示します。ここでは「納米」の部分のみを説明し、「06」は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "纳米",
+      "source_title": "国民纯电专业品牌东风纳米正式发布",
+      "source_url": "https://dfgh.dfmc.com.cn/zx/jqyw/10605.htm"
+    },
+    {
+      "id": "model:dongfeng:box",
+      "summary": {
+        "en": "Dongfeng says the NAMMI mark places “M” for “Me” inside NAMI (纳米), expressing a user-centered brand idea. This explains only the 纳米 prefix, not “BOX.”",
+        "zh-CN": "东风说明，品牌标识“NAMMI”将代表用户的“M”（Me）置于“NAMI”（纳米）中，体现以用户为中心的理念。这里只解释“纳米”前缀，不解释“BOX”。",
+        "zh-TW": "東風說明，品牌標識「NAMMI」將代表用戶的「M」（Me）置於「NAMI」（納米）之中，體現以用戶為中心的理念。此處僅解釋「納米」前綴，不解釋「BOX」。",
+        "ja": "東風によると、ブランドロゴ「NAMMI」はユーザーを表す「M」（Me）を「NAMI」（納米）の中に置き、ユーザー中心の理念を示します。ここでは「納米」の部分のみを説明し、「BOX」は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "纳米",
+      "source_title": "国民纯电专业品牌东风纳米正式发布",
+      "source_url": "https://dfgh.dfmc.com.cn/zx/jqyw/10605.htm"
+    },
+    {
+      "id": "model:dongfeng:ex1",
+      "summary": {
+        "en": "Dongfeng says the NAMMI mark places “M” for “Me” inside NAMI (纳米), expressing a user-centered brand idea. This explains only the 纳米 prefix, not “EX1.”",
+        "zh-CN": "东风说明，品牌标识“NAMMI”将代表用户的“M”（Me）置于“NAMI”（纳米）中，体现以用户为中心的理念。这里只解释“纳米”前缀，不解释“EX1”。",
+        "zh-TW": "東風說明，品牌標識「NAMMI」將代表用戶的「M」（Me）置於「NAMI」（納米）之中，體現以用戶為中心的理念。此處僅解釋「納米」前綴，不解釋「EX1」。",
+        "ja": "東風によると、ブランドロゴ「NAMMI」はユーザーを表す「M」（Me）を「NAMI」（納米）の中に置き、ユーザー中心の理念を示します。ここでは「納米」の部分のみを説明し、「EX1」は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "纳米",
+      "source_title": "国民纯电专业品牌东风纳米正式发布",
+      "source_url": "https://dfgh.dfmc.com.cn/zx/jqyw/10605.htm"
+    }
+  ]
+}

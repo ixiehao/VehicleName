@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:ford:escape",
+      "summary": {
+        "en": "Ford's naming lead proposed the stylized spelling “E-X-C-A-P-E,” but executives rejected it as a non-dictionary word; they kept Escape to evoke getting away from everyday life.",
+        "zh-CN": "福特命名负责人曾提议写作“E-X-C-A-P-E”；管理层认为这不是词典中的词，最终保留 Escape，寓意暂离日常生活。",
+        "zh-TW": "福特命名負責人曾提議寫作「E-X-C-A-P-E」；管理層認為這不是詞典中的詞，最後保留 Escape，寓意暫離日常生活。",
+        "ja": "命名担当者は「E-X-C-A-P-E」という独自表記を提案したが、経営陣は辞書にない語として採用せず、日常から離れるイメージを込めた Escape を残しました。"
+      },
+      "source_language": "en",
+      "source_title": "A Marine's Tribute: How the Ford Expedition Was Named to Honor the Corps",
+      "source_url": "https://www.fromtheroad.ford.com/us/en/articles/2025/how-the-ford-expedition-was-named-to-honor-the-corps",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ford:expedition",
+      "summary": {
+        "en": "Ford's naming lead chose Expedition to echo Explorer's “EX” opening and honor the U.S. Marines' expeditionary spirit: going anywhere and doing anything for extended periods.",
+        "zh-CN": "负责命名的福特营销经理让新车名以“EX”呼应 Explorer，并以 Expedition 致意美国海军陆战队的远征精神：长时间前往各地、完成任务。",
+        "zh-TW": "負責命名的福特行銷經理讓新車名以「EX」呼應 Explorer，並以 Expedition 致意美國海軍陸戰隊的遠征精神：長時間前往各地、完成任務。",
+        "ja": "命名担当者はExplorerに続く「EX」始まりを意識し、米海兵隊の遠征精神――長期間どこへでも行き、任務を果たす姿勢――にちなみ、Expeditionと名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "A Marine's Tribute: How the Ford Expedition Was Named to Honor the Corps",
+      "source_url": "https://www.fromtheroad.ford.com/us/en/articles/2025/how-the-ford-expedition-was-named-to-honor-the-corps",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ford:f-150-2",
+      "summary": {
+        "en": "Ford says the project was code-named “Raptor”; strong interest in both the desert-racing truck concept and the name led the codename to become the F-150 Raptor’s model name.",
+        "zh-CN": "福特表示，该项目最初以“Raptor”为代号；沙漠高速赛车风格的量产皮卡概念和这个名称都引发关注，代号最终成为 F-150 Raptor 的车型名。",
+        "zh-TW": "福特表示，該專案最初以「Raptor」為代號；沙漠高速賽車風格量產皮卡的概念與這個名稱都引發關注，代號最終成為 F-150 Raptor 的車名。",
+        "ja": "Fordによると、このプロジェクトは当初「Raptor」をコードネームとしていました。砂漠レース向けの量産ピックアップという構想と名称の両方に強い関心が集まり、そのコードネームがF-150 Raptorの車名になりました。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Ford Raptor: “monstro das trilhas” completa 15 anos",
+      "source_url": "https://www.fromtheroad.ford.com/br/pt/articles/2025/ford-raptor--_monstro-das-trilhas-completa-15-anos-",
+      "canonical_name_column": "en"
+    }
+  ]
+}

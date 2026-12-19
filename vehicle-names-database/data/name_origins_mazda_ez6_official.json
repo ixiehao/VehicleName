@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:mazda:ez-6",
+      "summary": {
+        "en": "Mazda says E stands for electric, Z points to zero emissions, and 6 reflects the sedan’s C/D-segment positioning and size.",
+        "zh-CN": "马自达称，E 代表电动，Z 指向零排放；6 体现这款轿车的 C/D 级定位与尺寸。",
+        "zh-TW": "Mazda 表示，E 代表電動，Z 指向零排放；6 則體現這款房車的 C/D 級定位與尺寸。",
+        "ja": "マツダによると、E は電動、Z はゼロエミッションを示し、6 はセダンの C/D セグメントにおける位置づけとサイズを表します。"
+      },
+      "source_language": "es-MX",
+      "source_title": "Mazda presenta dos nuevos vehículos eléctricos en Autoshow de China 2024",
+      "source_url": "https://www.mazda.mx/comunidad-mazda/newsroom/boletines-informativos/mazda-presenta-nuevos-vehiculos-electricos",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

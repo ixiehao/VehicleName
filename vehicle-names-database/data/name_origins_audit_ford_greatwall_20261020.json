@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "model:great-wall:5db9fc986d",
+      "explained_name_form": "炮",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "GWM says the overseas pickup name POER is inspired by the Chinese character 炮 (Pao), evokes POWER, and also represents Powerful, Off-road, Enjoyable, Reliable. This explains only the shared 炮 suffix, not 山海.",
+        "zh-CN": "长城说明，皮卡海外名 POER 取意中文“炮”，呼应 POWER，并对应 Powerful、Off-road、Enjoyable、Reliable；这里只解释共用后缀“炮”，不解释“山海”。",
+        "zh-TW": "長城說明，皮卡海外名 POER 取意中文「炮」，呼應 POWER，並對應 Powerful、Off-road、Enjoyable、Reliable；此處僅解釋共用後綴「炮」，不解釋「山海」。",
+        "ja": "GWMによると、海外向けピックアップ名POERは中国語の「炮（Pao）」に着想を得てPOWERを想起させ、Powerful・Off-road・Enjoyable・Reliableも表します。ここでは共通要素「炮」のみを説明し、「山海」は解釈しません。"
+      },
+      "source_language": "en",
+      "source_title": "Auto China 2020: GWM Rebranded as Global Mobility Technology Company to Empower Intelligent Safety Experience",
+      "source_url": "https://www.gwm-global.com/news/1155916.html"
+    },
+    {
+      "id": "model:great-wall:99f7f05ed6",
+      "explained_name_form": "炮",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "GWM says the overseas pickup name POER is inspired by the Chinese character 炮 (Pao), evokes POWER, and also represents Powerful, Off-road, Enjoyable, Reliable. This explains only the shared 炮 suffix, not 金刚.",
+        "zh-CN": "长城说明，皮卡海外名 POER 取意中文“炮”，呼应 POWER，并对应 Powerful、Off-road、Enjoyable、Reliable；这里只解释共用后缀“炮”，不解释“金刚”。",
+        "zh-TW": "長城說明，皮卡海外名 POER 取意中文「炮」，呼應 POWER，並對應 Powerful、Off-road、Enjoyable、Reliable；此處僅解釋共用後綴「炮」，不解釋「金剛」。",
+        "ja": "GWMによると、海外向けピックアップ名POERは中国語の「炮（Pao）」に着想を得てPOWERを想起させ、Powerful・Off-road・Enjoyable・Reliableも表します。ここでは共通要素「炮」のみを説明し、「金剛」は解釈しません。"
+      },
+      "source_language": "en",
+      "source_title": "Auto China 2020: GWM Rebranded as Global Mobility Technology Company to Empower Intelligent Safety Experience",
+      "source_url": "https://www.gwm-global.com/news/1155916.html"
+    }
+  ]
+}

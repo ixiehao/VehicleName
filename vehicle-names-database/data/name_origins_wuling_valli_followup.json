@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:wuling:baojun-valli",
+      "summary": {
+        "en": "Baojun's official launch materials render “Valli” as “向往” (“longing/aspiration”) and connect it with a richer life; they do not explain the English spelling's origin.",
+        "zh-CN": "宝骏官方将“Valli”释作“向往”，并将其与“向往多元美好生活”相联系；未说明英文拼写的词源。",
+        "zh-TW": "寶駿官方將「Valli」釋作「向往」，並將其與「嚮往多元美好生活」相聯繫；未說明英文拼寫的詞源。",
+        "ja": "宝駿の公式資料では「Valli」を中国語で「向往（憧れ・願い）」と表記し、多様で豊かな暮らしへの思いと結び付けています。英語表記の語源は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "Valli（向往）7.98-10.58万重磅上市，“Valli中国瓦罐部落向往之旅”同步起航",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2021/Jun/0611-baojun.html"
+    }
+  ]
+}

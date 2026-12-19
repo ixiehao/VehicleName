@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "id": "model:renault:4-e-tech",
+      "canonical_name_column": "en",
+      "canonical_name_form": "4 E-Tech",
+      "explained_name_form": "4",
+      "summary": {
+        "en": "Renault presents the 4 E-Tech electric as a modern revival of the iconic Renault 4, carrying forward that historic model name and heritage. Its source does not explain why the original model was numbered “4.”",
+        "zh-CN": "雷诺称，4 E-Tech electric 是经典 Renault 4 的现代电动版，延续其经典名称与传承；官方资料未说明原数字“4”的由来。",
+        "zh-TW": "雷諾稱，4 E-Tech electric 是經典 Renault 4 的現代電動版，延續其經典名稱與傳承；官方資料未說明原數字「4」的由來。",
+        "ja": "Renaultは、4 E-Tech electricを名車Renault 4の現代的な電動版として位置づけ、その名称と伝統を受け継いでいます。元の「4」の由来までは説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Teamwork – Renault 4 E-Tech electric, or how to reinvent an iconic car",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/teamwork-renault-4-e-tech-electric-or-how-to-reinvent-an-icon/"
+    },
+    {
+      "id": "model:renault:5-e-tech",
+      "canonical_name_column": "en",
+      "canonical_name_form": "5 E-Tech",
+      "explained_name_form": "5",
+      "summary": {
+        "en": "Renault describes the 5 E-Tech electric as a modern reinvention of the iconic Renault 5, keeping the historic model name. The source does not explain the original numeral “5.”",
+        "zh-CN": "雷诺称，5 E-Tech electric 是经典 Renault 5 的现代电动版，沿用其历史车型名称；官方资料未说明原数字“5”的由来。",
+        "zh-TW": "雷諾稱，5 E-Tech electric 是經典 Renault 5 的現代電動版，沿用其歷史車型名稱；官方資料未說明原數字「5」的由來。",
+        "ja": "Renaultは、5 E-Tech electricを名車Renault 5の現代的な再解釈と説明し、歴史ある車名を継承しています。元の「5」の由来までは説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Renault 5 E-Tech electric: the electric & renaulutionary pop icon",
+      "source_url": "https://media.renault.com/renault-5-e-tech-electric-the-electric-renaulutionary-pop-icon?lang=eng"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:renault:captur",
+    "model:renault:megane",
+    "model:renault:koleos",
+    "model:renault:trafic",
+    "model:renault:master",
+    "model:renault:5-e-tech",
+    "model:renault:4-e-tech",
+    "model:renault:zoe",
+    "model:renault:twizy",
+    "model:renault:kadjar",
+    "model:renault:laguna",
+    "model:renault:fluence",
+    "model:renault:duster-oroch",
+    "model:renault:renault-e",
+    "model:renault:ce421b26ee",
+    "model:renault:6acaee71fe",
+    "model:renault:qm6",
+    "model:renault:sm6"
+  ],
+  "review_note": "2026-10-19：由当前车型数据与所有既有 name_origins*.json 的已审/释义记录求差，精确复核 Renault 18 款当时未审车型；本批两条释义与全部 reviewed_model_ids 一致覆盖该集合，无重复或多余 ID。Renault 官方资料明确将 Renault 5 E-Tech electric 描述为对经典 Renault 5 的现代电动重释，并将 Renault 4 E-Tech electric 描述为经典 Renault 4 的现代复兴；因此仅记录名称沿袭关系，不声称解释原始数字 4/5 的构词来源。其他车型检索 Renault Group 与官方媒体资料，包括官方车型命名策略文章；没有找到对这些具体名称足够直接的来源。没有把对名称声音/车型定位的泛泛讨论、普通词义、后缀、品牌或数字惯例当作命名由来。主要来源：https://media.renault.com/renault-5-e-tech-electric-the-electric-renaulutionary-pop-icon?lang=eng；https://www.renaultgroup.com/en/magazine/our-group-news/teamwork-renault-4-e-tech-electric-or-how-to-reinvent-an-icon/"
+}

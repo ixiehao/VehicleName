@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "id": "model:roewe:d7",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "SAIC says Roewe’s D-family name represents “Determine the Future,” “Digital Empowerment,” “Durable Development,” and “Dream For Better Car Life.”",
+        "zh-CN": "上汽称，荣威 D 家族的 D 寓意“Determine the Future”，并代表“Digital Empowerment”“Durable Development”和“Dream For Better Car Life”。",
+        "zh-TW": "上汽表示，榮威 D 家族的 D 寓意「Determine the Future」，並代表「Digital Empowerment」「Durable Development」和「Dream For Better Car Life」。",
+        "ja": "SAICによると、RoeweのDファミリー名は「Determine the Future」「Digital Empowerment」「Durable Development」「Dream For Better Car Life」を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威开启新能源“进取之道” “D家族”首发车型荣威D7今日上市",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2023/59204.shtml"
+    },
+    {
+      "id": "model:roewe:d5x-dmh",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "SAIC says Roewe’s D-family name represents “Determine the Future,” “Digital Empowerment,” “Durable Development,” and “Dream For Better Car Life.”",
+        "zh-CN": "上汽称，荣威 D 家族的 D 寓意“Determine the Future”，并代表“Digital Empowerment”“Durable Development”和“Dream For Better Car Life”。",
+        "zh-TW": "上汽表示，榮威 D 家族的 D 寓意「Determine the Future」，並代表「Digital Empowerment」「Durable Development」和「Dream For Better Car Life」。",
+        "ja": "SAICによると、RoeweのDファミリー名は「Determine the Future」「Digital Empowerment」「Durable Development」「Dream For Better Car Life」を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威开启新能源“进取之道” “D家族”首发车型荣威D7今日上市",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2023/59204.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "SAIC says MIFA comes from “Maximum, Intelligent, Friendly, Artistic,” expressing excellence, intelligence, friendliness, and elegance.",
+        "zh-CN": "上汽称，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意极致、智慧、友好与优雅。",
+        "zh-TW": "上汽表示，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意極致、智慧、友好與優雅。",
+        "ja": "SAICによると、MIFAはMaximum、Intelligent、Friendly、Artisticに由来し、極致・知性・親しみやすさ・優雅さを表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "是时候大通纯电MPV了！全尺寸豪华智能纯电MPV上汽大通MAXUS MIFA 9震撼上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2022/57680.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-6",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "SAIC says MIFA comes from “Maximum, Intelligent, Friendly, Artistic,” expressing excellence, intelligence, friendliness, and elegance.",
+        "zh-CN": "上汽称，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意极致、智慧、友好与优雅。",
+        "zh-TW": "上汽表示，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意極致、智慧、友好與優雅。",
+        "ja": "SAICによると、MIFAはMaximum、Intelligent、Friendly、Artisticに由来し、極致・知性・親しみやすさ・優雅さを表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "是时候大通纯电MPV了！全尺寸豪华智能纯电MPV上汽大通MAXUS MIFA 9震撼上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2022/57680.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "SAIC says MIFA comes from “Maximum, Intelligent, Friendly, Artistic,” expressing excellence, intelligence, friendliness, and elegance.",
+        "zh-CN": "上汽称，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意极致、智慧、友好与优雅。",
+        "zh-TW": "上汽表示，MIFA 源自 Maximum、Intelligent、Friendly、Artistic，寓意極致、智慧、友好與優雅。",
+        "ja": "SAICによると、MIFAはMaximum、Intelligent、Friendly、Artisticに由来し、極致・知性・親しみやすさ・優雅さを表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "是时候大通纯电MPV了！全尺寸豪华智能纯电MPV上汽大通MAXUS MIFA 9震撼上市",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2022/57680.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-euniq-5",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "SAIC says EUNIQ combines “E” and “UNIQ”: E refers to its new-energy EV lineup, while UNIQ echoes “Born Unique.”",
+        "zh-CN": "上汽称，EUNIQ 由 E 和 UNIQ 组成：E 代表其新能源战略中的纯电车型，UNIQ 呼应“Born Unique（生而与众不同）”品牌理念。",
+        "zh-TW": "上汽表示，EUNIQ 由 E 和 UNIQ 組成：E 代表其新能源戰略中的純電車型，UNIQ 呼應「Born Unique（生而與眾不同）」品牌理念。",
+        "ja": "SAICによると、EUNIQは「E」と「UNIQ」の組み合わせです。Eは新エネルギー戦略の電気自動車を、UNIQは「Born Unique」というブランド理念を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "前瞻科技引领低碳出行 首款纯电动家旅MPV上汽MAXUS EUNIQ 5正式下线",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2019/52394.shtml"
+    },
+    {
+      "id": "model:maxus:maxus-euniq-6",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "SAIC says EUNIQ combines “E” and “UNIQ”: E refers to its new-energy EV lineup, while UNIQ echoes “Born Unique.”",
+        "zh-CN": "上汽称，EUNIQ 由 E 和 UNIQ 组成：E 代表其新能源战略中的纯电车型，UNIQ 呼应“Born Unique（生而与众不同）”品牌理念。",
+        "zh-TW": "上汽表示，EUNIQ 由 E 和 UNIQ 組成：E 代表其新能源戰略中的純電車型，UNIQ 呼應「Born Unique（生而與眾不同）」品牌理念。",
+        "ja": "SAICによると、EUNIQは「E」と「UNIQ」の組み合わせです。Eは新エネルギー戦略の電気自動車を、UNIQは「Born Unique」というブランド理念を表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "前瞻科技引领低碳出行 首款纯电动家旅MPV上汽MAXUS EUNIQ 5正式下线",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2019/52394.shtml"
+    }
+  ]
+}

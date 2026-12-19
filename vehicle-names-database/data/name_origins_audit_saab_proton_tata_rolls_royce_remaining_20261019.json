@@ -1,0 +1,87 @@
+{
+  "models": [
+    {
+      "id": "model:proton:saga",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Saga",
+      "explained_name_form": "Saga",
+      "summary": {
+        "en": "Proton says the Saga name came from its national-car naming contest and gives the expansion Safety, Achievement, Greatness & Ability.",
+        "zh-CN": "宝腾官方称，Saga 名称源自其国民汽车命名比赛，并给出 Safety、Achievement、Greatness、Ability 四个词的释义。",
+        "zh-TW": "寶騰官方表示，Saga 名稱源自其國民車命名比賽，並給出 Safety、Achievement、Greatness、Ability 四個詞的釋義。",
+        "ja": "プロトン公式は、Sagaの名が国民車の名称公募から生まれたとし、Safety、Achievement、Greatness、Abilityの4語を掲げています。"
+      },
+      "source_language": "en",
+      "source_title": "9 July marks the birthday of Malaysia's first car, the Proton Saga",
+      "source_url": "https://www.linkedin.com/posts/proton_protonsaga-inspiringconnections-intelligentproposition-activity-6951543014926209024-yk9H"
+    },
+    {
+      "id": "model:tata:altroz",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Altroz",
+      "explained_name_form": "Altroz",
+      "summary": {
+        "en": "Tata Motors says Altroz was inspired by the albatross, whose agility, speed, and efficiency it associates with the car.",
+        "zh-CN": "塔塔汽车称，Altroz 之名受信天翁启发，并将其敏捷、速度与效率联系到车型特质。",
+        "zh-TW": "塔塔汽車表示，Altroz 之名受信天翁啟發，並將其敏捷、速度與效率連結至車款特質。",
+        "ja": "タタ・モーターズによると、Altrozの名はアホウドリに着想を得ており、その敏捷さ・速さ・効率性を車の特性に重ねています。"
+      },
+      "source_language": "en",
+      "source_title": "Tata Motors names its upcoming Premium Urban Car as “ALTROZ”",
+      "source_url": "https://www.tatamotors.com/press-releases/tata-motors-names-its-upcoming-premium-urban-car-as-altroz/"
+    },
+    {
+      "id": "model:tata:harrier",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Harrier",
+      "explained_name_form": "Harrier",
+      "summary": {
+        "en": "At the naming announcement, Tata Motors portrayed Harrier as a powerful beast with stamina and keen instinct; this is its brand description, not a dictionary definition.",
+        "zh-CN": "塔塔发布命名时将 Harrier 描绘为兼具力量、耐力与敏锐直觉的猛兽；这是厂商给出的品牌化释义。",
+        "zh-TW": "塔塔發布命名時將 Harrier 描繪為兼具力量、耐力與敏銳直覺的猛獸；這是廠商給出的品牌化釋義。",
+        "ja": "タタは命名発表で、Harrierを力強さ・持久力・鋭い直感を備えた獣として表現しました。これはメーカーによるブランド上の説明です。"
+      },
+      "source_language": "en",
+      "source_title": "Tata Motors’ most awaited SUV christened as ‘Tata Harrier’",
+      "source_url": "https://www.tatamotors.com/press-releases/tata-motors-most-awaited-suv-christened-as-tata-harrier/"
+    },
+    {
+      "id": "model:tata:punch",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Punch",
+      "explained_name_form": "Punch",
+      "summary": {
+        "en": "Tata Motors says the name conveys an energetic vehicle able to go anywhere, and describes it as punching above its weight.",
+        "zh-CN": "塔塔汽车称，PUNCH 之名传达活力与随处驰骋的能力，并以“越级有劲”形容其定位。",
+        "zh-TW": "塔塔汽車表示，PUNCH 之名傳達活力與隨處馳騁的能力，並以「越級有勁」形容其定位。",
+        "ja": "タタ・モーターズは、PUNCHの名にどこへでも行ける活発さを込め、クラスを超える力強さを表現したと説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Tata Motors names its upcoming SUV as ‘PUNCH’",
+      "source_url": "https://www.tatamotors.com/press-releases/tata-motors-names-its-upcoming-suv-as-punch/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:proton:persona",
+    "model:proton:s70",
+    "model:proton:saga",
+    "model:proton:x50",
+    "model:proton:x70",
+    "model:rolls-royce:park-ward",
+    "model:rolls-royce:silver-cloud",
+    "model:rolls-royce:silver-seraph",
+    "model:rolls-royce:silver-shadow",
+    "model:rolls-royce:silver-spur",
+    "model:saab:9-3",
+    "model:saab:9-5",
+    "model:saab:900",
+    "model:saab:9000",
+    "model:saab:96",
+    "model:tata:altroz",
+    "model:tata:harrier",
+    "model:tata:nexon",
+    "model:tata:punch",
+    "model:tata:tiago"
+  ],
+  "review_note": "2026-10-19：按当前 VehicleName 主车型与此前全部名称来源/审核 sidecar 求差，逐项复核 Saab、Proton、Tata、Rolls-Royce 共 20 款缺口；仅 4 款找到厂商直接命名说明。Proton 官方 LinkedIn 账号称 Saga 名称来自国民汽车命名比赛，并给出 Safety、Achievement、Greatness、Ability 四个词：https://www.linkedin.com/posts/proton_protonsaga-inspiringconnections-intelligentproposition-activity-6951543014926209024-yk9H 。塔塔汽车官方命名稿称 Altroz 受信天翁启发，并将其敏捷、速度、效率与车款联系：https://www.tatamotors.com/press-releases/tata-motors-names-its-upcoming-premium-urban-car-as-altroz/ ；Harrier 命名稿给出厂商式的品牌描述（强健、耐力、直觉），故摘要明确这是品牌化释义而非词典词义：https://www.tatamotors.com/press-releases/tata-motors-most-awaited-suv-christened-as-tata-harrier/ ；Punch 发布稿称该名称寓意活力与可随处行驶，并用“punches above its weight”描述定位：https://www.tatamotors.com/press-releases/tata-motors-names-its-upcoming-suv-as-punch/ 。其余 Proton Persona、S70、X50、X70 的官方车型资料介绍产品而未解释车名；Tata Nexon、Tiago 的官方资料亦未给出直接词源。Rolls-Royce 官方 PressClub 的 Silver Cloud、Silver Shadow 及相关车型史记录产品沿革，但未解释本批 Park Ward、Silver Cloud、Silver Seraph、Silver Shadow、Silver Spur 的正式车名来源，例如：https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0445391EN/models-of-the-marque-%E2%80%93-the-1950s%3A-the-rolls-royce-silver-cloud 与 https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0446220EN/models-of-the-marque-%E2%80%93-the-1960s%3A-the-rolls-royce-silver-shadow 。Saab Automobile 已停产，故只参考 Saab Car Museum（其馆藏由地方政府、Saab Group 与 Wallenberg 基金会共同出资保留；现由 Innovatum Science Center 运营）的品牌史与车型档案：https://saabcarmuseum.se/en/museets-historia/ ；馆方资料确认 96 与 Saab 的车型沿革，但不解释 9-3、9-5、900、9000、96 的名称来源：https://saabcarmuseum.se/en/saabs-historia/ 。未以普通词义、数字联想或车型特征推断名称含义。"
+}

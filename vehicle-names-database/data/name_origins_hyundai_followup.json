@@ -1,0 +1,225 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:creta",
+      "summary": {
+        "en": "Hyundai lists Creta among its SUV names inspired by travel destinations.",
+        "zh-CN": "现代将 Creta 列入以旅游目的地为灵感命名的 SUV。",
+        "zh-TW": "現代將 Creta 列入以旅遊目的地為靈感命名的 SUV。",
+        "ja": "ヒョンデは、Cretaを旅行先にちなんだSUV名の一つに挙げています。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor reveals KONA as Hawaii inspired name for new compact SUV",
+      "source_url": "https://www.hyundai.com/au/en/news/n-performance/hyundai-motor-reveals-kona-as-hawaii-inspired-name-for-new-compact-suv.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:i10",
+      "summary": {
+        "en": "Hyundai says its “i” prefix was introduced with i30 and symbolizes intelligence and integrity.",
+        "zh-CN": "现代称，“i”字头随 i30 引入，寓意智慧与诚信。",
+        "zh-TW": "現代表示，「i」字頭隨 i30 引入，寓意智慧與誠信。",
+        "ja": "ヒョンデによると、「i」の接頭辞はi30で導入され、知性と誠実さを象徴します。"
+      },
+      "source_language": "en",
+      "source_title": "Open Road — Hyundai Motor Company Annual Report 2006",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026559.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:i20",
+      "summary": {
+        "en": "Hyundai says its “i” prefix was introduced with i30 and symbolizes intelligence and integrity.",
+        "zh-CN": "现代称，“i”字头随 i30 引入，寓意智慧与诚信。",
+        "zh-TW": "現代表示，「i」字頭隨 i30 引入，寓意智慧與誠信。",
+        "ja": "ヒョンデによると、「i」の接頭辞はi30で導入され、知性と誠実さを象徴します。"
+      },
+      "source_language": "en",
+      "source_title": "Open Road — Hyundai Motor Company Annual Report 2006",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026559.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:i30",
+      "summary": {
+        "en": "Hyundai says its “i” prefix was introduced with i30 and symbolizes intelligence and integrity.",
+        "zh-CN": "现代称，“i”字头随 i30 引入，寓意智慧与诚信。",
+        "zh-TW": "現代表示，「i」字頭隨 i30 引入，寓意智慧與誠信。",
+        "ja": "ヒョンデによると、「i」の接頭辞はi30で導入され、知性と誠実さを象徴します。"
+      },
+      "source_language": "en",
+      "source_title": "Open Road — Hyundai Motor Company Annual Report 2006",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026559.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:i40",
+      "summary": {
+        "en": "Hyundai says its “i” prefix was introduced with i30 and symbolizes intelligence and integrity.",
+        "zh-CN": "现代称，“i”字头随 i30 引入，寓意智慧与诚信。",
+        "zh-TW": "現代表示，「i」字頭隨 i30 引入，寓意智慧與誠信。",
+        "ja": "ヒョンデによると、「i」の接頭辞はi30で導入され、知性と誠実さを象徴します。"
+      },
+      "source_language": "en",
+      "source_title": "Open Road — Hyundai Motor Company Annual Report 2006",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026559.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:ioniq-v",
+      "summary": {
+        "en": "Hyundai says IONIQ combines “ion” and “unique”; this explains IONIQ only, not “V.”",
+        "zh-CN": "现代称，IONIQ 由 ion（离子）与 unique（独特）组合而成；这里只解释 IONIQ，不解释“V”。",
+        "zh-TW": "現代表示，IONIQ 由 ion（離子）與 unique（獨特）組合而成；此處只解釋 IONIQ，不解釋「V」。",
+        "ja": "ヒョンデによると、IONIQはionとuniqueを組み合わせた名称です。ここではIONIQのみを説明し、「V」の由来は扱いません。"
+      },
+      "source_language": "sv",
+      "source_title": "Så fick modellerna sina namn",
+      "source_url": "https://www.hyundai.com/se/sv/om-oss/nyheter-och-artiklar/saa-fick-modellerna-sina-namn.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:elantra-n",
+      "summary": {
+        "en": "Hyundai says the N badge refers to Namyang and Nürburgring; this explains N only.",
+        "zh-CN": "现代称，N 标识关联南阳研发中心与纽博格林赛道；这里只解释 N。",
+        "zh-TW": "現代表示，N 標識關聯南陽研發中心與紐博格林賽道；此處只解釋 N。",
+        "ja": "ヒョンデによると、Nは南陽とニュルブルクリンクに由来します。ここではNのみを説明します。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai N brand reveals all-new RM19 racing midship sports car prototype",
+      "source_url": "https://www.hyundai.com/au/en/news/n-performance/hyundai-n-brand-reveals-all-new-rm19-racing-midship-sports-car-prototype",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:mistra",
+      "summary": {
+        "en": "Hyundai says Mistra derives from the Chinese phrase “Ming Zhi Tu Yuan,” meaning “embracing the future.”",
+        "zh-CN": "现代称，Mistra 源自中文词组“Ming Zhi Tu Yuan”，意为“拥抱未来”。",
+        "zh-TW": "現代表示，Mistra 源自中文詞組「Ming Zhi Tu Yuan」，意為「擁抱未來」。",
+        "ja": "ヒョンデによると、Mistraは中国語の「Ming Zhi Tu Yuan」に由来し、「未来を抱く」という意味です。"
+      },
+      "source_language": "en",
+      "source_title": "Vehicle History 2013 MISTRA",
+      "source_url": "https://www.hyundai.com/worldwide/en/footer/corporate/vehicle-history/2010/mistra",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:nexo",
+      "summary": {
+        "en": "Hyundai says NEXO refers to a “water spirit.”",
+        "zh-CN": "现代称，NEXO 指“水之精灵”。",
+        "zh-TW": "現代表示，NEXO 指「水之精靈」。",
+        "ja": "ヒョンデによると、NEXOは「水の精霊」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Inspired by Nature, Caring for the Earth",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/company/sustainability/about-sustainability/hmc-2022-sustainability-report-en-v7.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:staria",
+      "summary": {
+        "en": "Hyundai says STARIA combines “star” and “ria,” reflecting its future-oriented values and streamlined design.",
+        "zh-CN": "现代称，STARIA 由“star”与“ria”组合而成，呼应面向未来的理念与流线设计。",
+        "zh-TW": "現代表示，STARIA 由「star」與「ria」組合而成，呼應面向未來的理念與流線設計。",
+        "ja": "ヒョンデによると、STARIAは「star」と「ria」を組み合わせ、未来志向の価値観と流麗なデザインを表します。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor Offers First Peek at STARIA, New MPV with Premium and Futuristic Design",
+      "source_url": "https://www.hyundai.com/worldwide/en/newsroom/detail/hyundai-motor-offers-first-peek-at-staria%2C-new-mpv-with-premium-and-futuristic-design-0000000546",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:76de9823c7",
+      "summary": {
+        "en": "Hyundai lists Veracruz among its SUV names inspired by travel destinations.",
+        "zh-CN": "现代将 Veracruz 列入以旅游目的地为灵感命名的 SUV。",
+        "zh-TW": "現代將 Veracruz 列入以旅遊目的地為靈感命名的 SUV。",
+        "ja": "ヒョンデは、Veracruzを旅行先にちなんだSUV名の一つに挙げています。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor reveals KONA as Hawaii inspired name for new compact SUV",
+      "source_url": "https://www.hyundai.com/au/en/news/n-performance/hyundai-motor-reveals-kona-as-hawaii-inspired-name-for-new-compact-suv.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:veloster",
+      "summary": {
+        "en": "Hyundai says Veloster combines “velocity” and “roadster.”",
+        "zh-CN": "现代称，Veloster 由“velocity”（速度）与“roadster”（敞篷跑车）组合而成。",
+        "zh-TW": "現代表示，Veloster 由「velocity」（速度）與「roadster」（敞篷跑車）組合而成。",
+        "ja": "ヒョンデによると、Velosterは「velocity」と「roadster」を組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Open Road — Hyundai Motor Company Annual Report 2006",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026559.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:tiburon",
+      "summary": {
+        "en": "Hyundai says Tiburon means “shark” in Spanish.",
+        "zh-CN": "现代称，Tiburon 在西班牙语中意为“鲨鱼”。",
+        "zh-TW": "現代表示，Tiburon 在西班牙語中意為「鯊魚」。",
+        "ja": "ヒョンデによると、Tiburonはスペイン語で「サメ」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor Company Annual Report 2003",
+      "source_url": "https://www.hyundai.com/content/dam/hyundai/ww/en/images/about-hyundai/ir/financial-statements/annual-report/hw026556.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:grand-santa-fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the New Mexico city; the source does not explain “Grand.”",
+        "zh-CN": "现代称，Santa Fe 之名取自新墨西哥州圣菲市；官方资料未解释“Grand”。",
+        "zh-TW": "現代表示，Santa Fe 之名取自新墨西哥州聖塔菲市；官方資料未解釋「Grand」。",
+        "ja": "ヒョンデによると、Santa Feはニューメキシコ州の都市名に由来します。「Grand」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor UK",
+      "source_url": "https://www.hyundai.com/uk/en/hyundai-brand/innovation-progress/heritage.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:e062062012",
+      "summary": {
+        "en": "Hyundai named Kona after the coastal Kona district in Hawaii; this explains Kona only.",
+        "zh-CN": "现代以夏威夷的科纳海岸地区命名 Kona；这里只解释 Kona。",
+        "zh-TW": "現代以夏威夷的科納海岸地區命名 Kona；此處只解釋 Kona。",
+        "ja": "ヒョンデはKonaをハワイの沿岸地域コナにちなんで命名しました。ここではKonaのみを説明します。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor reveals KONA as Hawaii inspired name for new compact SUV",
+      "source_url": "https://www.hyundai.com/au/en/news/n-performance/hyundai-motor-reveals-kona-as-hawaii-inspired-name-for-new-compact-suv.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:encino",
+      "summary": {
+        "en": "Hyundai named Kona after Hawaii’s coastal Kona district; its source does not explain “Encino.”",
+        "zh-CN": "现代以夏威夷的科纳海岸地区命名 Kona；官方资料未解释“Encino”。",
+        "zh-TW": "現代以夏威夷的科納海岸地區命名 Kona；官方資料未解釋「Encino」。",
+        "ja": "ヒョンデはKonaをハワイの沿岸地域コナにちなんで命名しました。「Encino」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Hyundai Motor reveals KONA as Hawaii inspired name for new compact SUV",
+      "source_url": "https://www.hyundai.com/au/en/news/n-performance/hyundai-motor-reveals-kona-as-hawaii-inspired-name-for-new-compact-suv.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hyundai:e5df07cd04",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the New Mexico city; the source does not explain “Classic.”",
+        "zh-CN": "现代称，Santa Fe 之名取自新墨西哥州圣菲市；官方资料未解释“Classic”。",
+        "zh-TW": "現代表示，Santa Fe 之名取自新墨西哥州聖塔菲市；官方資料未解釋「Classic」。",
+        "ja": "ヒョンデによると、Santa Feはニューメキシコ州の都市名に由来します。「Classic」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor UK",
+      "source_url": "https://www.hyundai.com/uk/en/hyundai-brand/innovation-progress/heritage.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

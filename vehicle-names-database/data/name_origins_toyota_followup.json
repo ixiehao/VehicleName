@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:4runner",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota links “4Runner” to four-wheel-drive versatility and to “pre-runners,” scout trucks used by desert racers.",
+        "zh-CN": "丰田将 “4Runner” 与四驱多用途特性，以及沙漠赛车手赛前勘路用的 “pre-runner” 皮卡联系起来。",
+        "zh-TW": "豐田將 “4Runner” 與四驅多用途特性，以及沙漠賽車手賽前勘路用的 “pre-runner” 皮卡聯繫起來。",
+        "ja": "トヨタは「4Runner」を、四輪駆動の多用途性と、砂漠レース前にコースを下見する「プレランナー」に結び付けて説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Navigating the Great Outdoors: Celebrating Forty Years of the Toyota 4Runner",
+      "source_url": "https://pressroom.toyota.com/navigating-the-great-outdoors-celebrating-forty-years-of-the-toyota-4runner/"
+    },
+    {
+      "id": "model:toyota:c-hr-ev",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota says C-HR takes its initials from both “Compact High Rider” and “Cross Hatch Run-about.”",
+        "zh-CN": "丰田说明，C-HR 取自 “Compact High Rider” 与 “Cross Hatch Run-about” 两组词的首字母。",
+        "zh-TW": "豐田說明，C-HR 取自 “Compact High Rider” 與 “Cross Hatch Run-about” 兩組詞的首字母。",
+        "ja": "トヨタによると、C-HRは「Compact High Rider」と「Cross Hatch Run-about」両方の頭文字です。"
+      },
+      "source_language": "ja",
+      "source_title": "C-HRの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/2185.html"
+    },
+    {
+      "id": "model:toyota:gr86",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota traces the “86” part of GR86 to the AE86 Corolla Levin and Sprinter Trueno. The source does not expand “GR.”",
+        "zh-CN": "丰田将 GR86 中的“86”追溯至 AE86 卡罗拉 Levin／Sprinter Trueno；该资料未解释“GR”。",
+        "zh-TW": "豐田將 GR86 中的「86」追溯至 AE86 Corolla Levin／Sprinter Trueno；該資料未解釋「GR」。",
+        "ja": "トヨタはGR86の「86」を、AE86型カローラレビン／スプリンタートレノに結び付けています。資料は「GR」の意味までは説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html"
+    },
+    {
+      "id": "model:toyota:levin",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota’s official name-origin list explains “Levin” in Corolla Levin as an English word for lightning.",
+        "zh-CN": "丰田官方释名表说明，Corolla Levin 中的 “Levin” 对应英语“闪电”。",
+        "zh-TW": "豐田官方釋名表說明，Corolla Levin 中的 “Levin” 對應英語「閃電」。",
+        "ja": "トヨタ公式の車名由来一覧では、カローラレビンの「レビン」は英語で「稲妻」の意味と説明されています。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html"
+    },
+    {
+      "id": "model:toyota:bz3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota says its bZ series name means “beyond Zero”; the source does not assign a meaning to the number 3.",
+        "zh-CN": "丰田说明，bZ 系列名意为 “Beyond Zero”（超越零排放）；官方资料未解释数字 3。",
+        "zh-TW": "豐田說明，bZ 系列名稱意為 “Beyond Zero”（超越零排放）；官方資料未解釋數字 3。",
+        "ja": "トヨタによると、bZシリーズ名は「Beyond Zero」の略です。数字の「3」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Toyota Announces bZ3, Second Model in bZ Series",
+      "source_url": "https://global.toyota/en/newsroom/toyota/38131700.html"
+    },
+    {
+      "id": "model:toyota:bz5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Toyota says its bZ series name means “beyond Zero”; the source does not assign a meaning to the number 5.",
+        "zh-CN": "丰田说明，bZ 系列名意为 “Beyond Zero”（超越零排放）；官方资料未解释数字 5。",
+        "zh-TW": "豐田說明，bZ 系列名稱意為 “Beyond Zero”（超越零排放）；官方資料未解釋數字 5。",
+        "ja": "トヨタによると、bZシリーズ名は「Beyond Zero」の略です。数字の「5」の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Toyota Announces bZ3, Second Model in bZ Series",
+      "source_url": "https://global.toyota/en/newsroom/toyota/38131700.html"
+    },
+    {
+      "id": "model:toyota:yaris-cross",
+      "canonical_name_column": "ja",
+      "summary": {
+        "en": "Toyota says Yaris Cross carries on the Yaris lineage in a crossover form.",
+        "zh-CN": "丰田解释，Yaris Cross 意为承接 Yaris 血统的跨界车型。",
+        "zh-TW": "豐田解釋，Yaris Cross 意為承接 Yaris 血統的跨界車型。",
+        "ja": "トヨタによると、ヤリスクロスはヤリスの血を引くクロスオーバーという意味です。"
+      },
+      "source_language": "ja",
+      "source_title": "ヤリス クロスの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/4027.html"
+    },
+    {
+      "id": "model:toyota:corolla-cross",
+      "canonical_name_column": "ja",
+      "summary": {
+        "en": "Toyota says the name simply expresses a Corolla-series SUV body type.",
+        "zh-CN": "丰田称，这个名称直白表达了“Corolla 系列的 SUV 车身类型”。",
+        "zh-TW": "豐田表示，這個名稱直白表達了「Corolla 系列的 SUV 車身類型」。",
+        "ja": "トヨタによると、カローラシリーズのSUVというボディタイプを端的に表す名称です。"
+      },
+      "source_language": "ja",
+      "source_title": "カローラ クロスの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/6493.html"
+    }
+  ]
+}

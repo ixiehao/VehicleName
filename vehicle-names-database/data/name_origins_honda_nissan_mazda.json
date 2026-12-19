@@ -1,0 +1,239 @@
+{
+  "models": [
+    {
+      "id": "model:honda:accord",
+      "summary": {
+        "en": "Accord means harmony or agreement; Honda named it for harmony among people, society, and cars.",
+        "zh-CN": "Accord 意为“协调、一致”；本田以人与社会、汽车之间的和谐为命名理念。",
+        "zh-TW": "Accord 意為「協調、一致」；本田以人與社會、汽車之間的和諧為命名理念。",
+        "ja": "Accordは「調和・一致」の意味。人と社会、クルマとの調和を願って命名。"
+      },
+      "source_language": "ja",
+      "source_title": "ACCORDの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/accord/faq/qa003/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:hr-v",
+      "explained_name_form": "VEZEL",
+      "summary": {
+        "en": "VEZEL combines “bezel,” a facet of a cut gem, with “vehicle,” suggesting multifaceted appeal.",
+        "zh-CN": "VEZEL 由 bezel（切割宝石的小切面）与 vehicle（车辆）组合而成，寓意多面魅力。",
+        "zh-TW": "VEZEL 由 bezel（切割寶石的小切面）與 vehicle（車輛）組合而成，寓意多面魅力。",
+        "ja": "VEZELは宝石の小さなカット面「bezel」と「vehicle」を組み合わせた造語。多面的な魅力を表す。"
+      },
+      "source_language": "ja",
+      "source_title": "VEZELの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/vezel/faq/qa042/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:honda:n-box",
+      "summary": {
+        "en": "Honda says “N” carries forward the N360 legacy and represents NEW, NEXT, NIPPON, and NORIMONO.",
+        "zh-CN": "本田表示，“N”承袭 N360 的理念，也取 NEW、NEXT、NIPPON、NORIMONO 四词首字母。",
+        "zh-TW": "本田表示，「N」承襲 N360 的理念，也取 NEW、NEXT、NIPPON、NORIMONO 四詞首字母。",
+        "ja": "「N」はN360の思いを受け継ぎ、NEW・NEXT・NIPPON・NORIMONOの頭文字でもある。"
+      },
+      "source_language": "ja",
+      "source_title": "N-BOXの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/n-box/faq/qa051/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:n-one",
+      "summary": {
+        "en": "N-ONE evokes Honda's N360 heritage, “One and Only,” a personal car for one, and “Everyone.”",
+        "zh-CN": "N-ONE 寄托承袭 N360、独一无二（One and Only）、个人座驾，以及面向 Everyone 的含义。",
+        "zh-TW": "N-ONE 寄託承襲 N360、獨一無二（One and Only）、個人座駕，以及面向 Everyone 的含義。",
+        "ja": "N360の思いを継承し、「唯一の（One and Only）」「個人の」「みんなの（Everyone）」を込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "N-ONEの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/n-one/faq/qa001/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:honda:n-wgn",
+      "summary": {
+        "en": "“N” signals Honda's next-generation kei wagon concept; “WGN” is Honda's shorthand for wagon.",
+        "zh-CN": "“N”表达本田打造新一代轻型旅行车的想法；“WGN”是本田对 wagon 的写法。",
+        "zh-TW": "「N」表達本田打造新一代輕型旅行車的想法；「WGN」是本田對 wagon 的寫法。",
+        "ja": "「N」は次世代の軽ワゴンへの思い、「WGN」はHondaならではのwagonの表記。"
+      },
+      "source_language": "ja",
+      "source_title": "N-WGNの名前の由来を教えて",
+      "source_url": "https://www.honda.co.jp/customer/auto/n-wgn/faq/qa001/",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:nissan:caravan",
+      "summary": {
+        "en": "Nissan says Caravan means a trading party traveling together; the name evokes a group on the move.",
+        "zh-CN": "日产解释，Caravan 指结队往来的商旅队伍，也就是“商队”。",
+        "zh-TW": "日產解釋，Caravan 指結隊往來的商旅隊伍，也就是「商隊」。",
+        "ja": "キャラバンは、隊を組んで行き来する商人の集団「隊商」の意味。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:nissan:cube",
+      "summary": {
+        "en": "Cube means a three-dimensional cube; Nissan says the boxy shape expresses efficient use of space.",
+        "zh-CN": "Cube 意为“立方体”；日产称方正造型体现了空间利用效率。",
+        "zh-TW": "Cube 意為「立方體」；日產稱方正造型體現了空間利用效率。",
+        "ja": "「キューブ」は立方体の意味。箱型のスタイルで空間効率の良さを表現。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:nissan:gt-r",
+      "summary": {
+        "en": "Nissan says GT-R preserves the lineage while marking a new model worthy of representing Nissan and its latest technology.",
+        "zh-CN": "日产表示，GT-R 承袭历代基因，并以全新车系之名承载代表日产的顶尖技术。",
+        "zh-TW": "日產表示，GT-R 承襲歷代基因，並以全新車系之名承載代表日產的頂尖技術。",
+        "ja": "歴代のDNAを受け継ぎ、日産を代表する最新技術を注ぐ新車種として命名。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:nissan:kicks",
+      "summary": {
+        "en": "For the 2020 model, Nissan derives Kicks from “kick,” expressing the strength to kick off toward something new.",
+        "zh-CN": "针对 2020 年款，日产将 Kicks 联系到 kick（踢出、启程），寓意有力迈向新事物。",
+        "zh-TW": "針對 2020 年款，日產將 Kicks 聯繫到 kick（踢出、啟程），寓意有力邁向新事物。",
+        "ja": "2020年発売のキックスは、kick（蹴る）から。新しいことへ力強く踏み出す思いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:nissan:nv200",
+      "summary": {
+        "en": "In NV200 Vanette, N means “New generation,” V means “Vehicle,” and 200 evokes a two-ton gross-weight class.",
+        "zh-CN": "NV200 Vanette 中，N 指 New generation（新一代），V 指 Vehicle（车辆）；200 表示约 2 吨级总重。",
+        "zh-TW": "NV200 Vanette 中，N 指 New generation（新一代），V 指 Vehicle（車輛）；200 表示約 2 噸級總重。",
+        "ja": "NV200バネットのNはNew generation、VはVehicle。200は車両総重量2トンクラスを表す。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:nissan:nv200-2",
+      "summary": {
+        "en": "For the NV200 name, Nissan says N means “New generation,” V means “Vehicle,” and 200 evokes a two-ton gross-weight class.",
+        "zh-CN": "日产解释，NV200 中 N 指 New generation（新一代），V 指 Vehicle（车辆）；200 表示约 2 吨级总重。",
+        "zh-TW": "日產解釋，NV200 中 N 指 New generation（新一代），V 指 Vehicle（車輛）；200 表示約 2 噸級總重。",
+        "ja": "NV200のNはNew generation、VはVehicle。200は車両総重量2トンクラスを表す。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:nissan:sentra",
+      "summary": {
+        "en": "Nissan lists Sentra as a coined name with no particular meaning.",
+        "zh-CN": "日产将 Sentra 记为造词，并明确表示没有特别含义。",
+        "zh-TW": "日產將 Sentra 記為造詞，並明確表示沒有特別含義。",
+        "ja": "セントラは造語で、特に意味はないと日産が説明している。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:nissan:z",
+      "summary": {
+        "en": "Nissan says Fairlady means “beautiful lady.” Its official explanation does not assign a meaning to the Z itself.",
+        "zh-CN": "日产解释，Fairlady 意为“美丽的女士”；官方资料没有进一步解释 Z 的含义。",
+        "zh-TW": "日產解釋，Fairlady 意為「美麗的女士」；官方資料沒有進一步解釋 Z 的含義。",
+        "ja": "フェアレディは「美しいお嬢さん」の意味。日産の公式説明はZ自体の意味には触れていない。"
+      },
+      "source_language": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://www.nissan.co.jp/MUSEUM/CARNAME/index.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:mazda:cosmo-sports",
+      "summary": {
+        "en": "Cosmo comes from the Latin word for space; Mazda named its rotary-engine sports car Cosmo Sport.",
+        "zh-CN": "Cosmo 源自拉丁语“宇宙、空间”；马自达据此命名转子发动机跑车 Cosmo Sport。",
+        "zh-TW": "Cosmo 源自拉丁語「宇宙、空間」；馬自達據此命名轉子引擎跑車 Cosmo Sport。",
+        "ja": "Cosmoは「宇宙」を意味するラテン語にちなむ。ロータリーエンジン搭載車をコスモスポーツと命名。"
+      },
+      "source_language": "en",
+      "source_title": "COSMO SPORT (1st)",
+      "source_url": "https://www2.mazda.com/en/100th/cars/detail_006_cosmosport.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:familia",
+      "summary": {
+        "en": "Familia means “family” in Italian; Mazda developed it as a family car.",
+        "zh-CN": "Familia 在意大利语中意为“家庭”；马自达将其定位为家庭用车。",
+        "zh-TW": "Familia 在義大利語中意為「家庭」；馬自達將其定位為家庭用車。",
+        "ja": "Familiaはイタリア語で「家族」の意味。ファミリーカーとして開発された。"
+      },
+      "source_language": "en",
+      "source_title": "FAMILIA VAN (1st)",
+      "source_url": "https://www2.mazda.com/en/100th/cars/detail_003_familia.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:luce",
+      "summary": {
+        "en": "Luce is Italian for “bright” or “shiny”; Mazda chose it for the car's dazzling, elegant image.",
+        "zh-CN": "Luce 在意大利语中意为“明亮、闪耀”；马自达借此呼应车型明丽优雅的形象。",
+        "zh-TW": "Luce 在義大利語中意為「明亮、閃耀」；馬自達藉此呼應車型明麗優雅的形象。",
+        "ja": "Luceはイタリア語で「明るい・輝く」の意味。華やかで優雅な車のイメージにふさわしい名とした。"
+      },
+      "source_language": "en",
+      "source_title": "LUCE: The leading light of Mazda's innovation",
+      "source_url": "https://www.mazda.com/en/about/history/greatcar/luce/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:mazda2",
+      "summary": {
+        "en": "Mazda's global naming strategy uses “Mazda” plus a size-based number for its core passenger cars.",
+        "zh-CN": "马自达全球命名策略为主力乘用车采用“Mazda + 按车型尺寸划分的数字”。",
+        "zh-TW": "馬自達全球命名策略為主力乘用車採用「Mazda + 按車型尺寸劃分的數字」。",
+        "ja": "マツダのグローバル命名戦略では、主力乗用車に「Mazda＋車両サイズに基づく数字」を用いる。"
+      },
+      "source_language": "en",
+      "source_title": "Production Version of Mazda MX-Crossport Concept Car to be Launched in 2006",
+      "source_url": "https://newsroom.mazda.com/en/publicity/release/2005/200505/050526.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mazda:savanna",
+      "summary": {
+        "en": "Mazda says Savanna was named after two ships bearing that name and evokes powerful wildlife roaming African grasslands.",
+        "zh-CN": "马自达称，Savanna 名称来自两艘同名船只，也让人联想到非洲草原上强健的野生动物。",
+        "zh-TW": "馬自達稱，Savanna 名稱來自兩艘同名船隻，也讓人聯想到非洲草原上強健的野生動物。",
+        "ja": "世界初の蒸気船と原子力船の名にちなみ、大草原を走る猛獣の野生美と力強さを重ねた。"
+      },
+      "source_language": "en",
+      "source_title": "SAVANNA(1971～)",
+      "source_url": "https://www.mazda.com/en/about/history/greatcar/savanna/",
+      "canonical_name_column": "en"
+    }
+  ]
+}

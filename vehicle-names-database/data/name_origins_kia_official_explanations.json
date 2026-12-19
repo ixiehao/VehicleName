@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:kia:sephia",
+      "summary": {
+        "en": "Kia’s 80th-anniversary history says Sephia combines the initials of Style, Economy, Power, Hi-tech, Ideal and Auto.",
+        "zh-CN": "起亚八十周年史料称，Sephia 由 Style、Economy、Power、Hi-tech、Ideal、Auto 的首字母组成。",
+        "zh-TW": "起亞八十週年史料稱，Sephia 由 Style、Economy、Power、Hi-tech、Ideal、Auto 的首字母組成。",
+        "ja": "Kiaの80周年史によると、SephiaはStyle、Economy、Power、Hi-tech、Ideal、Autoの頭文字を組み合わせた名称です。"
+      },
+      "source_language": "ko",
+      "source_title": "기아 80년 / Kia 80 Years",
+      "source_url": "https://heritage.kia.com/pdf/Kia_80_Years.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

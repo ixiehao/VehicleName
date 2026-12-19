@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:lingshang",
+      "summary": {
+        "en": "Toyota China says the English name “LEVIN” means “lightning”; the source does not explain the Chinese name 凌尚.",
+        "zh-CN": "丰田中国说明，英文名“LEVIN”意为“闪电”；来源没有解释中文名“凌尚”。",
+        "zh-TW": "豐田中國說明，英文名「LEVIN」意為「閃電」；來源沒有解釋中文名「凌尚」。",
+        "ja": "トヨタ中国によると、英語名「LEVIN」は「稲妻」を意味します。中国語名「凌尚」の由来は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "参考信息 — 丰田品牌展出车型概要",
+      "source_url": "https://www.toyota.com.cn/mediacenter/show.php?newsid=4813",
+      "canonical_name_column": "en",
+      "explained_name_form": "LEVIN"
+    }
+  ]
+}

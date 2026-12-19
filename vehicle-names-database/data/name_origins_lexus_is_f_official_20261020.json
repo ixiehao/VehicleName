@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:lexus:is-f",
+      "summary": {
+        "en": "Lexus says the “F” in IS F comes from Fuji Speedway.",
+        "zh-CN": "雷克萨斯官方说明，IS F 中的“F”取自 Fuji Speedway（富士赛道）。",
+        "zh-TW": "凌志官方說明，IS F 中的「F」取自 Fuji Speedway（富士賽道）。",
+        "ja": "レクサス公式によると、IS Fの「F」は富士スピードウェイに由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Lexus Launches 'IS F' in Japan",
+      "source_url": "https://global.toyota/en/detail/278390",
+      "canonical_name_column": "en"
+    }
+  ]
+}

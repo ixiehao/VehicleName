@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:wuling:730-2",
+      "summary": {
+        "en": "SGMW says the “730” nameplate carries forward the legacy of a beloved family vehicle in China. This explains only “730,” not “Starlight.”",
+        "zh-CN": "上汽通用五菱称，“730”铭牌承载着其在中国深受家庭用户喜爱的车型传承。此处只解释“730”，不解释“星光”。",
+        "zh-TW": "上汽通用五菱表示，「730」銘牌承載著其在中國深受家庭用戶喜愛的車款傳承。此處僅解釋「730」，不解釋「星光」。",
+        "ja": "上汽通用五菱によると、「730」の名称には中国で親しまれてきたファミリーカーの系譜が受け継がれています。説明対象は「730」のみで、「Starlight」は含みません。"
+      },
+      "source_language": "en",
+      "source_title": "SAIC-GM-Wuling launches all-new Wuling Xingguang 730, a seven-seater MPV with three powertrain options",
+      "source_url": "https://news.gm.com.cn/en/home.detail.html/Pages/news/cn/en/2025/nov/1112-wuling.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

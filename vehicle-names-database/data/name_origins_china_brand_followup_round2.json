@@ -1,0 +1,56 @@
+{
+  "models": [
+    {
+      "id": "model:great-wall:lightning-cat",
+      "summary": {
+        "en": "GWM’s official release calls Shandian Mao the Chinese name for “Lightning Cat”; it gives no further naming rationale.",
+        "zh-CN": "长城官方英文稿将“闪电猫”译为 Lightning Cat；未说明进一步的命名缘由。",
+        "zh-TW": "長城官方英文稿將「閃電貓」譯為 Lightning Cat；未說明進一步的命名緣由。",
+        "ja": "長城汽車の公式発表では、「閃電猫（Shandian Mao）」を「Lightning Cat」と訳しています。これ以上の命名理由は示されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "zh-CN",
+      "source_title": "With “5+5” Best Team in History, GWM “Super Carrier” Shines at Auto Shanghai 2021",
+      "source_url": "https://www.gwm-global.com/news/3401339.html"
+    },
+    {
+      "id": "model:byd:fangchengbao-bao-5",
+      "summary": {
+        "en": "BYD explains the shared “BAO” name element as Chinese for “leopard” (豹); its announcement does not explain the model’s “5.”",
+        "zh-CN": "比亚迪解释“方程豹”中的“豹”（BAO）取意“leopard”；官方稿没有说明车型名称中的“5”。",
+        "zh-TW": "比亞迪解釋「方程豹」中的「豹」（BAO）取意「leopard」；官方稿沒有說明車型名稱中的「5」。",
+        "ja": "BYDはブランド名「FANGCHENGBAO」の「BAO」が中国語の「豹（leopard）」を表すと説明しています。車名の「5」の由来は説明していません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "zh-CN",
+      "source_title": "BYD Launched BAO 5 under Its New Brand FANGCHENGBAO and the DMO Technology",
+      "source_url": "https://www.byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology.html"
+    },
+    {
+      "id": "model:byd:fangchengbao-bao-8",
+      "summary": {
+        "en": "BYD explains the shared “BAO” name element as Chinese for “leopard” (豹); its announcement does not explain the model’s “8.”",
+        "zh-CN": "比亚迪解释“方程豹”中的“豹”（BAO）取意“leopard”；官方稿没有说明车型名称中的“8”。",
+        "zh-TW": "比亞迪解釋「方程豹」中的「豹」（BAO）取意「leopard」；官方稿沒有說明車型名稱中的「8」。",
+        "ja": "BYDはブランド名「FANGCHENGBAO」の「BAO」が中国語の「豹（leopard）」を表すと説明しています。車名の「8」の由来は説明していません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "zh-CN",
+      "source_title": "BYD Launched BAO 5 under Its New Brand FANGCHENGBAO and the DMO Technology",
+      "source_url": "https://www.byd.com/us/news-list/BYD-Launched-BAO-5-under-Its-New-Brand-FANGCHENGBAO-and-the-DMO-Technology.html"
+    },
+    {
+      "id": "model:byd:denza-n8",
+      "summary": {
+        "en": "Denza says “N” marks the SUV series and stands for “Nth power” and “NEXT”; the official explanation does not state what “8” means.",
+        "zh-CN": "腾势官方称，SUV采用“N+数字”命名，其中“N”代表“N次方”和“NEXT”；官方未说明“N8”中的“8”有何含义。",
+        "zh-TW": "騰勢官方表示，SUV採用「N+數字」命名，其中「N」代表「N次方」與「NEXT」；官方未說明「N8」中的「8」有何含義。",
+        "ja": "騰勢は、SUVシリーズを「N＋数字」で命名し、「N」は「N乗」と「NEXT」を表すと説明しています。「8」の意味は示されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "腾势汽车举行2023沟通会——N系列车型拉开SUV序章",
+      "source_url": "https://www.denza.com/cn/denza-voice/detail12.html"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "models": [
+    {
+      "id": "model:arcfox:kaola",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "考拉",
+      "explained_name_form": "考拉",
+      "summary": {
+        "en": "BAIC says Kaola is named for maternal love, drawing on the koala mother-and-joey image.",
+        "zh-CN": "北汽官方称，考拉“以母爱为名”，并以考拉育儿袋意象诠释亲子出行。",
+        "zh-TW": "北汽官方表示，考拉「以母愛為名」，並以無尾熊育幼袋意象詮釋親子出行。",
+        "ja": "北汽は、母性愛にちなんで「考拉（コアラ）」と名付け、コアラの育児嚢を親子での移動のイメージに重ねています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "极狐KAOLA来了！- 北汽集团官网",
+      "source_url": "https://www.baicgroup.com.cn/baicgroup/News/Media/2026/1/I1457793975460036610.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:arcfox:alpha-s",
+    "model:arcfox:alpha-s5",
+    "model:arcfox:alpha-t",
+    "model:arcfox:arcfox-s",
+    "model:arcfox:arcfox-s3",
+    "model:arcfox:arcfox-t5",
+    "model:arcfox:arcfox-t7",
+    "model:arcfox:arcfox-v9",
+    "model:arcfox:kaola",
+    "model:xpeng:g3",
+    "model:xpeng:g6",
+    "model:xpeng:g7",
+    "model:xpeng:g9",
+    "model:xpeng:p5",
+    "model:xpeng:p6",
+    "model:xpeng:p7",
+    "model:xpeng:p7-plus",
+    "model:xpeng:x9",
+    "model:nio:ec6",
+    "model:nio:ec7",
+    "model:nio:es6",
+    "model:nio:es7",
+    "model:nio:es8",
+    "model:nio:et5",
+    "model:nio:et5t",
+    "model:nio:et7",
+    "model:li-auto:i6",
+    "model:li-auto:i8",
+    "model:li-auto:l6",
+    "model:li-auto:l7",
+    "model:li-auto:l8",
+    "model:li-auto:l9",
+    "model:li-auto:mega",
+    "model:li-auto:one"
+  ],
+  "review_note": "2026-10-19：按主车型 models.list 与既有 name_origin/全部 name_origins*.json 精确求差，逐款检查 Arcfox（9）、XPeng（9）、NIO（8）、Li Auto（8）官方车型页、新闻稿及企业材料。唯一直接解释正式车型名的材料是北汽集团对考拉的说明：官方称其“以母爱为名”，并以考拉母子与育儿袋意象说明亲子出行设计：https://www.baicgroup.com.cn/baicgroup/News/Media/2026/1/I1457793975460036610.html 。Arcfox 官方车型页/品牌主页核对：阿尔法S https://www.arcfox.com.cn/s.html 、阿尔法T https://www.arcfox.com.cn/t.html 、官方现售车型列表 https://www.arcfox.com.cn/ ；官方页面虽使用“阿尔法/贝塔”及字母数字组合，但没有直接解释这些车型名的来源。小鹏官方车型矩阵及公告：https://www.xpeng.com/comparison 、https://www.xiaopeng.com/news/company_news/5529.html 、https://www.xiaopeng.com/news/company_news/5450.html ；仅说明车型定位和发布信息，未解释 G/P/X 与数字的命名来源；其中小鹏P6未在本次检索到的官方车型页/公告中找到对应车型记录，建议另行核实该主车型记录是否准确。蔚来官方车型新闻稿/车型页：https://www.nio.com/news/All-New-ES6-Launch 、https://www.nio.com/news/nio-launches-smart-electric-coupe-suv-ec6 、https://www.nio.com/news/20250525001 、https://www.nio.com/news/all-new-nio-es8-smart-electric-flagship-suv-commences-delivery ，仅确认车型称谓、类别或 Touring 版本名，未直接解释 ES/EC/ET 车名来源。理想官方公司资料/新闻稿：https://ir.lixiang.com/investor-faqs 、https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-unveils-li-mega-auto-guangzhou-2023/ 、https://ir.lixiang.com/news-releases/news-release-details/li-auto-inc-unveils-li-l8-its-six-seat-large-premium-smart-suv ，可确认 L 系列增程 SUV、i 系列纯电 SUV 等产品分类及车型发布信息，但没有直接说明 L/i 字母、数字、MEGA 或 ONE 的正式命名来源。因此除考拉外均只标为已审核，不把车型级别、系列归类或字母联想写成车名释义。"
+}

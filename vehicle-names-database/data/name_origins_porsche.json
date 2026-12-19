@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:porsche:356",
+      "summary": {
+        "en": "356 began as Porsche’s engineering-office project number; it became the designation of the first car sold under the Porsche name in 1948.",
+        "zh-CN": "356 最初是保时捷工程办公室的项目编号，1948 年成为首款以保时捷品牌推出的汽车名称。",
+        "zh-TW": "356 最初是保時捷工程辦公室的專案編號，1948 年成為首款以保時捷品牌推出的汽車名稱。",
+        "ja": "356はポルシェの設計事務所で使われたプロジェクト番号で、1948年にポルシェ名義で発売された最初の車の名称になりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    },
+    {
+      "id": "model:porsche:918-spyder",
+      "summary": {
+        "en": "Porsche uses “Spyder” for open mid-engine sports cars; the term comes from lightweight, open two-person carriages.",
+        "zh-CN": "保时捷用“Spyder”称呼敞篷中置发动机跑车；该词源自轻型双人敞篷马车的称谓。",
+        "zh-TW": "保時捷以「Spyder」稱呼敞篷中置引擎跑車；此詞源自輕型雙人敞篷馬車的稱呼。",
+        "ja": "ポルシェでは「Spyder」をオープンミッドシップスポーツカーに用います。この語は、軽量な二人乗りオープン馬車の呼称に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    },
+    {
+      "id": "model:porsche:924",
+      "summary": {
+        "en": "Porsche says the 924, 928 and 944 used their internal type numbers as model names; those numbers came from its sequential project-numbering system.",
+        "zh-CN": "保时捷说明，924、928、944 以内部车型编号作为名称；这些编号源自公司按项目递增的编号体系。",
+        "zh-TW": "保時捷說明，924、928、944 以內部車型編號作為名稱；這些編號源自公司按專案遞增的編號制度。",
+        "ja": "ポルシェによると、924・928・944は社内のタイプ番号を車名に採用しました。この番号は案件ごとに付けられた連番に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    },
+    {
+      "id": "model:porsche:928",
+      "summary": {
+        "en": "Porsche says the 924, 928 and 944 used their internal type numbers as model names; those numbers came from its sequential project-numbering system.",
+        "zh-CN": "保时捷说明，924、928、944 以内部车型编号作为名称；这些编号源自公司按项目递增的编号体系。",
+        "zh-TW": "保時捷說明，924、928、944 以內部車型編號作為名稱；這些編號源自公司按專案遞增的編號制度。",
+        "ja": "ポルシェによると、924・928・944は社内のタイプ番号を車名に採用しました。この番号は案件ごとに付けられた連番に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    },
+    {
+      "id": "model:porsche:944",
+      "summary": {
+        "en": "Porsche says the 924, 928 and 944 used their internal type numbers as model names; those numbers came from its sequential project-numbering system.",
+        "zh-CN": "保时捷说明，924、928、944 以内部车型编号作为名称；这些编号源自公司按项目递增的编号体系。",
+        "zh-TW": "保時捷說明，924、928、944 以內部車型編號作為名稱；這些編號源自公司按專案遞增的編號制度。",
+        "ja": "ポルシェによると、924・928・944は社内のタイプ番号を車名に採用しました。この番号は案件ごとに付けられた連番に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    },
+    {
+      "id": "model:porsche:718",
+      "summary": {
+        "en": "The 718 designation refers to Porsche’s successful 1957 sports car of the same type.",
+        "zh-CN": "保时捷称，718 这一名称指向其 1957 年问世、曾在赛事中取得佳绩的同型跑车。",
+        "zh-TW": "保時捷表示，718 這一名稱指向其 1957 年問世、曾在賽事中取得佳績的同型跑車。",
+        "ja": "ポルシェによると、718の名称は、1957年に登場しレースで活躍した同型スポーツカーに由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Mid-engine sports cars from Porsche get new names",
+      "source_url": "https://newsroom.porsche.com/dam/jcr%3A86085380-42c1-4a37-9b7e-0de26ad3baee/PM127e%20-%2010.12.2015%20-%20Boxster%20and%20Cayman%20now%20to%20be%20marketed%20as%20718%20model%20series.pdf"
+    },
+    {
+      "id": "model:porsche:911",
+      "summary": {
+        "en": "Porsche first used Type 901; after Peugeot objected to the three-digit name with a zero in the middle, Porsche changed it to 911, reusing the existing typeface’s “1.”",
+        "zh-CN": "保时捷原拟定名 901；Peugeot 对中间含 0 的三位数字名称提出异议后，保时捷改为 911，沿用现成字模中的“1”。",
+        "zh-TW": "保時捷原擬命名為 901；Peugeot 對中間含 0 的三位數字名稱提出異議後，保時捷改為 911，沿用現成字模中的「1」。",
+        "ja": "当初は901でしたが、Peugeotから中央に0を含む3桁名称への異議を受け、既存の書体を使える「1」に置き換えて911となりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche 911",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-one-millionth-911-milestone-automotive-icon-sports-car-13737.html"
+    },
+    {
+      "id": "model:porsche:carrera-gt",
+      "summary": {
+        "en": "Porsche links “Carrera” to the Carrera Panamericana race; “GT” means Gran Turismo, a sportier designation rooted in motorsport. The source does not assign a separate meaning to the combination.",
+        "zh-CN": "保时捷将“Carrera”追溯至泛美公路赛；“GT”是 Gran Turismo（旅行跑车）的缩写，源自赛车分级。官方未说明两者组合另有含义。",
+        "zh-TW": "保時捷將「Carrera」追溯至泛美公路賽；「GT」是 Gran Turismo（旅行跑車）的縮寫，源自賽車分級。官方未說明兩者組合另有含義。",
+        "ja": "ポルシェによると、「Carrera」はカレラ・パナメリカーナにちなみ、「GT」はモータースポーツに由来するGran Turismoの略です。組み合わせ独自の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Porsche Code",
+      "source_url": "https://newsroom.porsche.com/en/products/porsche-model-name-type-number-12087.html"
+    }
+  ]
+}

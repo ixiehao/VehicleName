@@ -1,0 +1,188 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:c-hr",
+      "summary": {
+        "en": "C-HR combines the initials of “Compact High Rider” and “Cross Hatch Run-about.”",
+        "zh-CN": "C-HR取自“Compact High Rider”和“Cross Hatch Run-about”的首字母。",
+        "zh-TW": "C-HR取自「Compact High Rider」和「Cross Hatch Run-about」的首字母。",
+        "ja": "「Compact High Rider」と「Cross Hatch Run-about」、二つの頭文字を組み合わせた名称。"
+      },
+      "source_language": "ja",
+      "source_title": "C-HRの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/2185.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:mirai",
+      "explained_name_form": "未来",
+      "summary": {
+        "en": "Toyota says MIRAI comes from the Japanese word mirai, meaning “future.”",
+        "zh-CN": "丰田说明，MIRAI 源自日语“未来”。",
+        "zh-TW": "Toyota 表示，MIRAI 源自日語「未來」。",
+        "ja": "トヨタによると、MIRAIは日本語の「未来」に由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "MIRAIの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/2191.html",
+      "canonical_name_column": "ja",
+      "canonical_name_form": "ミライ"
+    },
+    {
+      "id": "model:toyota:highlander",
+      "summary": {
+        "en": "Toyota says “Highlander” refers to a person from Scotland’s Highlands, or a mercenary force formed there.",
+        "zh-CN": "丰田解释，“Highlander”指苏格兰高地人，也指当地组建的雇佣兵部队。",
+        "zh-TW": "豐田解釋，「Highlander」指蘇格蘭高地人，也指當地組成的傭兵部隊。",
+        "ja": "トヨタによると、スコットランド高地の人、または同地方で組織された傭兵部隊を指す。"
+      },
+      "source_language": "ja",
+      "source_title": "【ハイランダー】ハイランダーの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/11888.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:sequoia",
+      "summary": {
+        "en": "Named for the giant redwood; Toyota links it to stature, durability, and longevity.",
+        "zh-CN": "以巨杉命名；丰田将其与高大、耐久和长久生命力联系起来。",
+        "zh-TW": "以巨杉命名；豐田將其與高大、耐久和長久生命力聯繫起來。",
+        "ja": "セコイアの大きさにちなみ、堂々とした存在感、耐久性、長寿を重ねている。"
+      },
+      "source_language": "en",
+      "source_title": "Standing Tall: All-New 2023 Sequoia Full-Size SUV is Ready to Make its Mark",
+      "source_url": "https://pressroom.toyota.com/standing-tall-all-new-2023-sequoia-full-size-suv-is-ready-to-make-its-mark/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:corona",
+      "summary": {
+        "en": "Toyota evokes the sun’s glowing corona—the pale halo around its bright disk.",
+        "zh-CN": "丰田以日冕命名，意象是明亮太阳周围淡淡的光环。",
+        "zh-TW": "豐田以日冕命名，意象是明亮太陽周圍淡淡的光環。",
+        "ja": "太陽の周りに広がる淡い光、コロナ（日冕）をイメージした名称。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:carina",
+      "summary": {
+        "en": "Toyota says the name refers to Carina, the keel constellation.",
+        "zh-CN": "丰田称，名称指船底座（Carina）星座。",
+        "zh-TW": "豐田稱，名稱指船底座（Carina）星座。",
+        "ja": "竜骨座（りゅうこつ座）の英語名にちなむ。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:cresta",
+      "summary": {
+        "en": "Cresta is Spanish for the ornament crowning a heraldic shield.",
+        "zh-CN": "Cresta在西班牙语中指盾徽顶部的冠饰。",
+        "zh-TW": "Cresta在西班牙語中指盾徽頂部的冠飾。",
+        "ja": "スペイン語で、西洋紋章の頂に輝く飾りを指す。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:tercel",
+      "summary": {
+        "en": "Toyota says Tercel means “falcon” in English.",
+        "zh-CN": "丰田称，Tercel在英语中意为“隼”。",
+        "zh-TW": "豐田稱，Tercel在英語中意為「隼」。",
+        "ja": "トヨタによると、「Tercel」は英語で「隼」を意味する。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:soarer",
+      "summary": {
+        "en": "Toyota describes Soarer as an English word for a top-class glider.",
+        "zh-CN": "丰田称，Soarer在英语中指“顶级滑翔机”。",
+        "zh-TW": "豐田稱，Soarer在英語中指「頂級滑翔機」。",
+        "ja": "トヨタは「Soarer」を英語で「最上級のグライダー」と説明している。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:sera",
+      "summary": {
+        "en": "Toyota says Sera comes from a French future form meaning “will be,” expressing a car that takes flight toward the future.",
+        "zh-CN": "丰田称，Sera取自法语中表示“将会是”的词形，寄托着驶向未来的愿望。",
+        "zh-TW": "豐田稱，Sera取自法語中表示「將會是」的詞形，寄託著駛向未來的願望。",
+        "ja": "フランス語で「～である」の未来形にちなみ、未来へ羽ばたく車への願いを込めた。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:vista",
+      "summary": {
+        "en": "Vista means “view” or “outlook” in English.",
+        "zh-CN": "Vista在英语中意为“景色、远景”。",
+        "zh-TW": "Vista在英語中意為「景色、遠景」。",
+        "ja": "英語で「眺望」を意味する。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:publica",
+      "summary": {
+        "en": "A blend of PUBLIC and CAR: Toyota says it means a car loved by the public.",
+        "zh-CN": "由PUBLIC与CAR组合而成；丰田称其意为“受大众喜爱的汽车”。",
+        "zh-TW": "由PUBLIC與CAR組合而成；豐田稱其意為「受大眾喜愛的汽車」。",
+        "ja": "PUBLICとCARの合成語で、「国民から愛される車」という意味。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:dff618b150",
+      "summary": {
+        "en": "Granvia was coined to evoke the Italian phrase “great road.”",
+        "zh-CN": "Granvia是一个造词，寄托着意大利语“伟大道路”的意象。",
+        "zh-TW": "Granvia是一個造詞，寄託著義大利語「偉大道路」的意象。",
+        "ja": "イタリア語で「偉大な道」という意味を込めた造語。"
+      },
+      "source_language": "ja",
+      "source_title": "〖豆知識〗車名の由来",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:toyota:prius-alpha",
+      "summary": {
+        "en": "Prius α adds “plus-alpha” value to Prius, including usability and interior space.",
+        "zh-CN": "Prius α意为在Prius基础上增加“+α”的价值，如便利性与车内空间。",
+        "zh-TW": "Prius α意為在Prius基礎上增加「+α」的價值，如便利性與車內空間。",
+        "ja": "プリウスに＋αの価値、使い勝手や室内空間を加えた車という意味。"
+      },
+      "source_language": "ja",
+      "source_title": "プリウスαの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/2159.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

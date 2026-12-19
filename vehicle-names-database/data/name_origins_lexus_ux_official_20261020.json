@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:lexus:ux",
+      "summary": {
+        "en": "Lexus says UX comes from “Urban + X-over,” describing its urban crossover mission.",
+        "zh-CN": "雷克萨斯官方说明，UX 源自 Urban（都市）与 X-over（跨界车）的组合。",
+        "zh-TW": "凌志官方說明，UX 源自 Urban（都會）與 X-over（跨界車）的組合。",
+        "ja": "レクサス公式によると、UXはUrban（都市）とX-over（クロスオーバー）を組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "The Compact Crossover for a Refined Luxury Driver: The All-New 2019 Lexus UX",
+      "source_url": "https://pressroom.lexus.com/compact-crossover-refined-luxury-driver-all-new-2019-ux/",
+      "canonical_name_column": "en"
+    }
+  ]
+}

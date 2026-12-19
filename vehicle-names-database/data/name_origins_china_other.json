@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:forthing:t5-evo",
+      "summary": {
+        "en": "Dongfeng Fengxing says “EVO” signifies the brand, vehicle-making and design philosophy’s overall evolution; it does not explain “T5.”",
+        "zh-CN": "东风风行称，“EVO”意指品牌、造车与设计理念的全面进化；官方未解释“T5”。",
+        "zh-TW": "東風風行表示，「EVO」意指品牌、造車與設計理念的全面進化；官方未解釋「T5」。",
+        "ja": "東風風行によると、「EVO」はブランド、車づくり、デザイン理念の全面的な進化を表します。「T5」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "东风风行正式公布全新车型命名T5 EVO",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20201022_0959.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:roewe:i6",
+      "summary": {
+        "en": "SAIC says the “i” stands for Internet and Innovation, and also evokes the Intelligent era; it does not explain “6.”",
+        "zh-CN": "上汽称，“i”代表互联网（Internet）与创新（Innovation），也寓意智能（Intelligence）时代；官方未解释“6”。",
+        "zh-TW": "上汽表示，「i」代表網際網路（Internet）與創新（Innovation），也寓意智慧（Intelligence）時代；官方未解釋「6」。",
+        "ja": "上汽によると、「i」はInternet（インターネット）とInnovation（革新）を表し、Intelligence（知能）の時代も意味します。「6」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威750停产 全球首款量产互联网家轿定名“荣威i6”将亮相广州车展",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2016/44632.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:roewe:i6-max-2",
+      "summary": {
+        "en": "SAIC says “i” stands for intelligence and “MAX” for “Make Attitude Xtreme,” expressing premium quality and an extreme attitude; it does not explain “6.”",
+        "zh-CN": "上汽称，“i”代表智能；“MAX”是“Make Attitude Xtreme”的缩写，寓意上乘品质、生而极致；官方未解释“6”。",
+        "zh-TW": "上汽表示，「i」代表智慧；「MAX」是「Make Attitude Xtreme」的縮寫，寓意上乘品質、生而極致；官方未解釋「6」。",
+        "ja": "上汽によると、「i」は知能を表し、「MAX」は「Make Attitude Xtreme」の略で、上質さと極限を追求する姿勢を意味します。「6」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威新车外观细节图首次曝光，命名荣威i6 MAX！",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2020/53585.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:mg:zs",
+      "summary": {
+        "en": "SAIC says the “Z” in MG ZS represents the energetic, lively character associated with Generation Z; it does not explain “S.”",
+        "zh-CN": "上汽称，名爵ZS中的“Z”代表Z世代年轻人热情、活泼的个性；官方未解释“S”。",
+        "zh-TW": "上汽表示，名爵ZS中的「Z」代表Z世代年輕人熱情、活潑的個性；官方未解釋「S」。",
+        "ja": "上汽によると、MG ZSの「Z」はZ世代の情熱的で活発な個性を表します。「S」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "上汽MG名爵全新SUV定名 名爵 ZS将于广州车展亮相",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2016/44630.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:mg:hs",
+      "summary": {
+        "en": "SAIC links “H” to MG’s “always YOUNG” spirit and ideas such as Hormone and Hale; “S” represents five experience themes: Sense, Super, Satiated, Smart and Social.",
+        "zh-CN": "上汽官方将“H”与名爵“always YOUNG”、Hormone、Hale等意象相连；“S”对应5个体验关键词：Sense、Super、Satiated、Smart、Social。",
+        "zh-TW": "上汽官方將「H」與名爵「always YOUNG」、Hormone、Hale等意象相連；「S」對應5個體驗關鍵詞：Sense、Super、Satiated、Smart、Social。",
+        "ja": "上汽は「H」をMGの「always YOUNG」の精神やHormone、Haleなどのイメージと結び付け、「S」はSense、Super、Satiated、Smart、Socialの5つの体験テーマを表すと説明しています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "MG X-motion Concept概念车量产版命名为名爵HS 性感爆表催动荷尔蒙爵醒",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2018/50345.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:venucia:xing",
+      "summary": {
+        "en": "Venucia’s general manager said the Chinese name “星” (star) expresses the brand’s hopes for its next generation of products and future development; the source does not explain the rest of the name.",
+        "zh-CN": "启辰负责人称，以“星”命名寄托品牌对下一代产品与事业发展的期待；来源未解释名称其他部分。",
+        "zh-TW": "啟辰負責人表示，以「星」命名寄託品牌對下一代產品與事業發展的期待；來源未解釋名稱其他部分。",
+        "ja": "啟辰の責任者によると、中国語名の「星」（星）は、次世代製品と今後の事業への期待を込めたものです。名称の他の部分は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "2019广州国际车展之东风启辰大探秘一场趣味盎然的科技嘉年华",
+      "source_url": "https://www.venucia.com/v2resource/common/assets/html/enterprise-journal/four-mobile/m05.html",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:roewe:marvel-x",
+      "summary": {
+        "en": "SAIC says “MARVEL” evokes a wonder and remarkable creativity, while “X” continues Roewe’s spirit of exploration and signals a new species; it explains only these name elements.",
+        "zh-CN": "上汽称，“MARVEL”意为造物的奇迹与令人惊奇的创造力；“X”延续荣威探索精神，并预示“新物种”。",
+        "zh-TW": "上汽表示，「MARVEL」意為造物的奇蹟與令人驚奇的創造力；「X」延續榮威探索精神，並預示「新物種」。",
+        "ja": "上汽によると、「MARVEL」は創造の奇跡と驚くべき創造力を表し、「X」は栄威の探求精神を受け継ぎ、新種の登場を示唆します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "新时代•大创行 全球第一款量产智能汽车荣威MARVEL X全球首秀",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2018/50699.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:mg:cyberster",
+      "summary": {
+        "en": "MG’s official FAQ says “cyber” refers to its technology-forward design and “ster” pays tribute to the classic roadster tradition.",
+        "zh-CN": "MG官方FAQ称，“Cyber”体现科技感与创新设计，“ster”则致敬经典Roadster传统。",
+        "zh-TW": "MG官方FAQ表示，「Cyber」體現科技感與創新設計，「ster」則致敬經典Roadster傳統。",
+        "ja": "MGの公式FAQによると、「Cyber」は先進的なテクノロジー志向のデザインを、「ster」は伝統的なロードスターへの敬意を表します。"
+      },
+      "source_language": "en",
+      "source_title": "MG Select + Cyberster + M9- FAQs",
+      "source_url": "https://mgmotor-prod.mindtouch.us/MG_Documents_Repository/Vehicle_Brochures/MG_Verse_User_Journey",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "models": [
+    {
+      "id": "model:volvo:p1800",
+      "canonical_name_column": "en",
+      "canonical_name_form": "P1800",
+      "explained_name_form": "P1800",
+      "summary": {
+        "en": "Volvo says the later P1800 S designation used S for Sweden; this explains the suffix, not P1800 itself.",
+        "zh-CN": "沃尔沃说明，后来的 P1800 S 名称中，S 代表 Sweden（瑞典）；这只解释后缀，不代表 P1800 本身的含义。",
+        "zh-TW": "Volvo說明，後來的P1800 S名稱中，S代表Sweden（瑞典）；這只解釋後綴，不代表P1800本身的含義。",
+        "ja": "Volvoによると、後の「P1800 S」という名称のSはSweden（スウェーデン）を表します。これは接尾辞の説明であり、P1800自体の意味ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "History of the Volvo P1800",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/164DF8F98B0089E6"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:volvo:240",
+    "model:volvo:740",
+    "model:volvo:850",
+    "model:volvo:940",
+    "model:volvo:em90",
+    "model:volvo:es90",
+    "model:volvo:p1800",
+    "model:tesla:cybertruck",
+    "model:tesla:model-3",
+    "model:tesla:model-s",
+    "model:tesla:model-x",
+    "model:tesla:model-y",
+    "model:tesla:roadster",
+    "model:tesla:semi"
+  ],
+  "review_note": "2026-10-20：按当前主车型与全部已有 name_origins*.json 精确求差，逐项复核 Volvo 7 款、Tesla 7 款。Volvo 官方品牌史确认 P1800 后来使用的 P1800 S 名称中，S 代表 Sweden；本条仅解释该后缀，不推断 P1800 本身含义：https://www.volvocars.com/us/media/press-releases/164DF8F98B0089E6 。Volvo 官方对 240 仅说明其属于新的命名策略，对 850、EM90 等已查发布/历史资料未给出对应车名的直接释义；Tesla 官网发布资料、车型页和公司资料介绍 Cybertruck、Model S/3/X/Y、Roadster、Semi，但未直接解释这些名称的由来。因此其余均仅记录为已审核，不按字母、数字或英文普通词义推测。"
+}

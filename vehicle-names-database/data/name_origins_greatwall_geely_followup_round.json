@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:great-wall:lanshan",
+      "summary": {
+        "en": "GWM’s 2022 social responsibility report says WEY’s “Lanshan” was named after the Blue Mountain coffee variety, continuing the Coffee Intelligence series.",
+        "zh-CN": "长城2022年社会责任报告称，魏牌“蓝山”以高端咖啡品种“蓝山”命名，并延续咖啡智能系列。",
+        "zh-TW": "長城2022年社會責任報告稱，魏牌「藍山」以高端咖啡品種「藍山」命名，並延續咖啡智能系列。",
+        "ja": "長城汽車の2022年社会責任報告によると、WEYの「藍山」は高級コーヒー品種ブルーマウンテンにちなんで名付けられ、Coffee Intelligenceシリーズを引き継いでいます。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长城汽车股份有限公司2022年社会责任报告",
+      "source_url": "https://res.gwm.com.cn/2023/03/30/1828358_131_C-9.pdf"
+    },
+    {
+      "id": "model:great-wall:hi4-t",
+      "summary": {
+        "en": "GWM says the T in Hi4-T stands for TANK, expressing the hybrid system’s development for tank-grade off-road capability.",
+        "zh-CN": "长城称，Hi4-T 中的 T 代表 TANK，寓意该混动系统专为坦克级越野开发。",
+        "zh-TW": "長城表示，Hi4-T 中的 T 代表 TANK，寓意此混動系統專為坦克級越野開發。",
+        "ja": "長城汽車によると、Hi4-TのTはTANKを表し、タンク級のオフロード性能を目指して開発されたことを示します。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长城汽车Hi4-T斩获第二届世界十佳混合动力系统殊荣",
+      "source_url": "https://www.gwm.com.cn/news/3403220.html"
+    }
+  ]
+}

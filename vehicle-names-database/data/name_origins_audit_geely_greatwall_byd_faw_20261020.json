@@ -1,0 +1,158 @@
+{
+  "models": [
+    {
+      "id": "model:great-wall:mocha",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “摩卡.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“摩卡”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「摩卡」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「摩卡」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:latte",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “拿铁.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“拿铁”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「拿鐵」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「拿鐵」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:gaoshan",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “高山.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“高山”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「高山」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「高山」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:macchiato",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “玛奇朵.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“玛奇朵”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「瑪奇朵」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「瑪奇朵」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:p8",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “P8.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“P8”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「P8」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「P8」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:vv5",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “VV5.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“VV5”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「VV5」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「VV5」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:vv6",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “VV6.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“VV6”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「VV6」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「VV6」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:vv7",
+      "summary": {
+        "en": "GWM says WEY is its first Chinese car brand named after the founder’s surname. This explains only the “魏牌” brand prefix, not “VV7.”",
+        "zh-CN": "长城称，魏牌（WEY）是首个以创始人姓氏命名的中国汽车品牌。这里只解释“魏牌”前缀，不解释“VV7”。",
+        "zh-TW": "長城稱，魏牌（WEY）是首個以創辦人姓氏命名的中國汽車品牌。此處僅解釋「魏牌」前綴，不解釋「VV7」。",
+        "ja": "長城汽車によると、WEYは創業者の姓にちなんで名付けられた中国初の自動車ブランドです。ここではブランド名の「魏牌」の部分のみを説明し、「VV7」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "explained_name_form": "Wey",
+      "source_title": "WEY品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/wey.html"
+    },
+    {
+      "id": "model:great-wall:good-cat",
+      "summary": {
+        "en": "GWM says the ORA brand name commemorates mathematician Leonhard Euler. This explains only the “欧拉” prefix, not “好猫.”",
+        "zh-CN": "长城说明，“欧拉”品牌名是为纪念科学家莱昂纳德·欧拉。这里只解释“欧拉”前缀，不解释“好猫”。",
+        "zh-TW": "長城說明，「歐拉」品牌名是為紀念科學家萊昂納德·歐拉。此處僅解釋「歐拉」前綴，不解釋「好貓」。",
+        "ja": "長城汽車によると、ブランド名「欧拉（ORA）」は科学者レオンハルト・オイラーを記念したものです。ここでは「欧拉」の部分のみを説明し、「好猫」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "欧拉",
+      "source_title": "欧拉品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/ora.html"
+    },
+    {
+      "id": "model:great-wall:black-cat",
+      "summary": {
+        "en": "GWM says the ORA brand name commemorates mathematician Leonhard Euler. This explains only the “欧拉” prefix, not “黑猫.”",
+        "zh-CN": "长城说明，“欧拉”品牌名是为纪念科学家莱昂纳德·欧拉。这里只解释“欧拉”前缀，不解释“黑猫”。",
+        "zh-TW": "長城說明，「歐拉」品牌名是為紀念科學家萊昂納德·歐拉。此處僅解釋「歐拉」前綴，不解釋「黑貓」。",
+        "ja": "長城汽車によると、ブランド名「欧拉（ORA）」は科学者レオンハルト・オイラーを記念したものです。ここでは「欧拉」の部分のみを説明し、「黑猫」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "欧拉",
+      "source_title": "欧拉品牌 - 长城汽车官网",
+      "source_url": "https://www.gwm.com.cn/ora.html"
+    },
+    {
+      "id": "model:great-wall:tank-300",
+      "summary": {
+        "en": "GWM says it handed product naming to customers and lists Tank 300 among the resulting models. It does not explain what “Tank” or “300” means.",
+        "zh-CN": "长城称曾将产品命名权交给用户，并将坦克300列为由此产生的车型之一。官方未解释“坦克”或“300”的具体含义。",
+        "zh-TW": "長城稱曾將產品命名權交給用戶，並將坦克300列為由此產生的車型之一。官方未解釋「坦克」或「300」的具體含義。",
+        "ja": "長城汽車は、商品名の決定をユーザーに委ね、その結果生まれたモデルの一つとしてTank 300を挙げています。ただし「Tank」や「300」の具体的な意味は説明していません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "explained_name_form": "Tank 300",
+      "source_title": "GWM Hits a New Record High with Revenue over RMB 103.2 Billion in 2020",
+      "source_url": "https://www.gwm-global.com/news/3401027.html"
+    }
+  ]
+}

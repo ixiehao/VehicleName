@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:equus",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Equus",
+      "explained_name_form": "Equus",
+      "summary": {
+        "en": "Hyundai Motor Manufacturing Czech’s official company newsletter says Equus means “horse” in Latin; Hyundai retained the name for the successor as a symbol of the first generation’s success, with a winged-horse emblem.",
+        "zh-CN": "现代汽车捷克制造公司的官方厂刊说明，Equus 在拉丁语中意为“马”；现代为新一代旗舰保留此名，以承接第一代车型的成功，并沿用飞马徽标。",
+        "zh-TW": "現代汽車捷克製造公司的官方廠刊說明，Equus 在拉丁語中意為「馬」；現代為新一代旗艦保留此名，以承接第一代車型的成功，並沿用飛馬徽標。",
+        "ja": "Hyundai Motor Manufacturing Czechの公式社内報によると、Equusはラテン語で「馬」を意味します。初代の成功を象徴するため、次世代の旗艦車にもこの名称を継承し、翼のある馬のエンブレムを採用しました。"
+      },
+      "source_language": "en",
+      "source_title": "HMMC News 02/2009 — Successor to Hyundai Equus",
+      "source_url": "https://www.hyundai-motor.cz/wp-content/uploads/2020/01/hyundai-news-14.pdf"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:hyundai:0c74ba5b5d",
+    "model:hyundai:3d8bff1781",
+    "model:hyundai:9be83f54d6",
+    "model:hyundai:a9ebaaaf3e",
+    "model:hyundai:accent",
+    "model:hyundai:b5086ce78e",
+    "model:hyundai:b8a04d4344",
+    "model:hyundai:custo",
+    "model:hyundai:ec22124d97",
+    "model:hyundai:equus",
+    "model:hyundai:genesis-coupe",
+    "model:hyundai:genesis-sedan",
+    "model:hyundai:grandeur",
+    "model:hyundai:h-1",
+    "model:hyundai:hyundai-eo",
+    "model:hyundai:hyundai-rv",
+    "model:hyundai:ix20",
+    "model:hyundai:ix25",
+    "model:hyundai:ix35",
+    "model:hyundai:rohens",
+    "model:hyundai:ruiyi",
+    "model:hyundai:santa-cruz",
+    "model:hyundai:sonata",
+    "model:hyundai:starex"
+  ],
+  "review_note": "2026-10-19：由当前 dist 与全部既有 name_origins*.json 重新求差，目标为当时尚无 name_origin 且未列入此前 reviewed_model_ids 的 Hyundai 车型共 24 款；本记录 reviewed_model_ids 与目标集合严格一致，Equus 为本批唯一找到合格命名来源的车型。核对了 Hyundai 官方车型历史、新闻稿、年报及车型资料，并检索其官方区域制造/公司出版物。Hyundai Motor Manufacturing Czech 的公司刊物 HMMC News 02/2009 明确说明 Equus 在拉丁语中意为“马”，并称现代为新一代保留该名以象征第一代成功，且对应飞马徽标（https://www.hyundai-motor.cz/wp-content/uploads/2020/01/hyundai-news-14.pdf）。其余车型的官方资料多确认车型沿革、上市或产品定位，未找到明确解释具体车名由来的直接厂商依据。Hyundai 官方出版的 2017 年刊物中一篇由外部汽车编辑撰写的泛论文章提及 Sonata、Accent、Starex 等词义/构词，但未给出厂商命名决定的一手依据；故未把普通词义或作者推论当作官方车名来源。也未把品牌名/品牌含义转作车型释义。"
+}

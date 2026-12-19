@@ -1,0 +1,303 @@
+{
+  "models": [
+    {
+      "id": "model:abarth:500",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Abarth says only the “595” in this grouped 500/595/695 entry took its name from the engine’s increased 595 cc displacement.",
+        "zh-CN": "Abarth 说明，此合并条目中的“595”因发动机排量提升至 595 cc 而得名；此解释不涵盖 500 或 695。",
+        "zh-TW": "Abarth 說明，此合併條目中的「595」因引擎排氣量提升至 595 cc 而得名；此解釋不涵蓋 500 或 695。",
+        "ja": "Abarthによると、この統合項目の「595」は排気量を595 ccに拡大したことに由来します。500と695の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "The Abarth 595: Sixty years of the “small, but wicked”",
+      "source_url": "https://www.media.stellantis.com/em-en/abarth/press/the-abarth-595-sixty-years-of-the-small-but-wicked"
+    },
+    {
+      "id": "model:alpine:a290",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Alpine’s naming system uses A plus three digits: “2” denotes the B-segment and “90” the future Lifestyle range.",
+        "zh-CN": "Alpine 的命名体系为 A 加三位数字：“2”代表 B 级，“90”代表未来的 Lifestyle 系列。",
+        "zh-TW": "Alpine 的命名體系為 A 加三位數字：「2」代表 B 級，「90」代表未來的 Lifestyle 車系。",
+        "ja": "Alpineの命名体系はA＋3桁の数字で、「2」はBセグメント、「90」は将来のLifestyleシリーズを表します。"
+      },
+      "source_language": "en",
+      "source_title": "A290_β: Alpine unveils its vision of the electric hot hatch for everyday driving",
+      "source_url": "https://media.alpinecars.com/a290-b-alpine-unveils-its-vision-of-the-electric-hot-hatch-for-everyday-driving/?lang=eng"
+    },
+    {
+      "id": "model:bugatti:chiron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Bugatti named the Chiron after Louis Chiron, its celebrated Monegasque racing driver.",
+        "zh-CN": "Bugatti 以著名摩纳哥赛车手 Louis Chiron 为 Chiron 命名。",
+        "zh-TW": "Bugatti 以著名摩納哥賽車手 Louis Chiron 為 Chiron 命名。",
+        "ja": "Bugattiは、モナコ出身の著名なレーシングドライバー、ルイ・シロンにちなみChironと名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "The new Bugatti is to be called Chiron – World Premiere in Geneva in 2016",
+      "source_url": "https://newsroom.bugatti.com/en/press-releases/the-new-bugatti-is-to-be-called-chiron-world"
+    },
+    {
+      "id": "model:bugatti:divo",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Bugatti says Divo is named for French racing driver Albert Divo, a successful Bugatti works driver.",
+        "zh-CN": "Bugatti 说明，Divo 以法国赛车手 Albert Divo 命名；他曾是成绩卓著的 Bugatti 厂队车手。",
+        "zh-TW": "Bugatti 表示，Divo 以法國賽車手 Albert Divo 命名；他曾是成績卓著的 Bugatti 廠隊車手。",
+        "ja": "Bugattiによると、Divoは同社で活躍したフランス人レーサー、アルベルト・ディーヴォにちなむ名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Bugatti Divo – Final Model Delivered to Customer in Europe",
+      "source_url": "https://newsroom.bugatti.com/en/press-releases/bugatti-divo-final-model-delivered-to-customer-in-europe"
+    },
+    {
+      "id": "model:bugatti:mistral",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Bugatti drew Mistral from the powerful southern French wind, chosen to evoke freedom, elegance and speed.",
+        "zh-CN": "Bugatti 以法国南部强劲的密史脱拉风为 Mistral 命名，意在唤起自由、优雅与速度。",
+        "zh-TW": "Bugatti 以法國南部強勁的密史脫拉風為 Mistral 命名，意在喚起自由、優雅與速度。",
+        "ja": "Bugattiは、自由・優雅・速さを想起させる南仏の強風「ミストラル」にちなみMistralと名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "Bugatti W16 Mistral: The ultimate roadster",
+      "source_url": "https://newsroom.bugatti.com/en/press-releases/bugatti-w16-mistral-the-ultimate-roadster"
+    },
+    {
+      "id": "model:bugatti:tourbillon",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Bugatti chose the French word “tourbillon,” a watchmaking invention, as a reference to its French heritage and the car’s character.",
+        "zh-CN": "Bugatti 选择法语词“tourbillon”（钟表陀飞轮）命名，借此呼应法国传承与车型特质。",
+        "zh-TW": "Bugatti 選用法語詞「tourbillon」（鐘錶陀飛輪）命名，以呼應法國傳承與車款特質。",
+        "ja": "Bugattiはフランス語の「tourbillon」（時計のトゥールビヨン）を、フランスの伝統と車の性格を表す名として選びました。"
+      },
+      "source_language": "en",
+      "source_title": "The Bugatti Tourbillon: an automotive icon ‘Pour l’éternité’",
+      "source_url": "https://newsroom.bugatti.com/press-releases/the-bugatti-tourbillon-an-automotive-icon-pour-leternite"
+    },
+    {
+      "id": "model:bugatti:veyron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Bugatti says Veyron takes its name from Pierre Veyron, a Bugatti racing driver, test driver and development engineer.",
+        "zh-CN": "Bugatti 说明，Veyron 以 Pierre Veyron 命名；他曾是赛车手、试车手及开发工程师。",
+        "zh-TW": "Bugatti 表示，Veyron 以 Pierre Veyron 命名；他曾是賽車手、試車手及開發工程師。",
+        "ja": "Bugattiによると、Veyronは同社のレーサー、テストドライバー、開発エンジニアを務めたピエール・ヴェイロンにちなみます。"
+      },
+      "source_language": "en",
+      "source_title": "Bugatti Veyron legends – the modern-day hyper sports car",
+      "source_url": "https://newsroom.bugatti.com/press-releases/bugatti-veyron-legends-the-modern-day-hyper-sports-car"
+    },
+    {
+      "id": "model:cupra:ateca",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "CUPRA’s FAQ identifies Ateca as a municipality in Zaragoza, Aragón, Spain.",
+        "zh-CN": "CUPRA 官方问答说明，Ateca 是西班牙阿拉贡自治区萨拉戈萨省的一座市镇。",
+        "zh-TW": "CUPRA 官方問答說明，Ateca 是西班牙阿拉貢自治區薩拉戈薩省的一座市鎮。",
+        "ja": "CUPRAの公式FAQは、Atecaをスペイン・アラゴン州サラゴサ県の自治体と説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "CUPRA Ateca: Performance & Features | CUPRA FAQs",
+      "source_url": "https://www.cupra.com/en/faqs/cupra-vehicles/cupra-ateca"
+    },
+    {
+      "id": "model:cupra:tavascan",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "CUPRA says Tavascan draws its inspiration from the namesake village in the Pyrenees.",
+        "zh-CN": "CUPRA 说明，Tavascan 的命名灵感来自比利牛斯山脉中同名的村庄。",
+        "zh-TW": "CUPRA 表示，Tavascan 的命名靈感來自庇里牛斯山脈中同名的村莊。",
+        "ja": "CUPRAによると、Tavascanの名はピレネー山脈にある同名の村から着想を得ています。"
+      },
+      "source_language": "en",
+      "source_title": "CUPRA Tavascan – a journey to its origins",
+      "source_url": "https://www.seat-cupra-mediacenter.com/CUPRA-Brand/cupra-news/cupra-storiespage/2023/CUPRA-Tavascan-a-journey-to-its-origins"
+    },
+    {
+      "id": "model:cupra:terramar",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "CUPRA says Terramar pays homage to the Terramar circuit in Sitges, where the brand was first presented.",
+        "zh-CN": "CUPRA 说明，Terramar 致敬西切斯的 Terramar 赛道，品牌曾在那里首次亮相。",
+        "zh-TW": "CUPRA 表示，Terramar 致敬錫切斯的 Terramar 賽道，品牌曾在那裡首次亮相。",
+        "ja": "CUPRAによると、Terramarはブランドが初披露されたシッチェスのTerramarサーキットに敬意を表した名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Unveiling the New CUPRA Terramar",
+      "source_url": "https://www.cupra.com/en-ie/newsroom/new-cupra-terramar-unveiling"
+    },
+    {
+      "id": "model:dacia:duster",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Dacia says the “-er” ending shared by Duster and Jogger evokes robustness and endurance; it does not explain the root “Dust.”",
+        "zh-CN": "Dacia 说明，Duster 与 Jogger 共用的“-er”词尾寓意坚韧耐久；官方未解释“Dust”词根。",
+        "zh-TW": "Dacia 表示，Duster 與 Jogger 共用的「-er」字尾寓意堅韌耐久；官方未解釋「Dust」詞根。",
+        "ja": "Daciaによると、DusterとJoggerに共通する語尾「-er」は頑丈さと耐久性を想起させます。「Dust」の語源は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Dacia Jogger: Dacia’s all-new 7-seater family car in the starting blocks",
+      "source_url": "https://www.media.dacia.com/dacia-jogger-dacias-all-new-7-seater-family-car-in-the-starting-blocks-64492/?lang=eng"
+    },
+    {
+      "id": "model:dacia:jogger",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Dacia says Jogger evokes sport, the outdoors and positive energy; its “-er” ending also suggests robustness and endurance.",
+        "zh-CN": "Dacia 说明，Jogger 寓意运动、户外与积极能量；“-er”词尾也象征坚韧耐久。",
+        "zh-TW": "Dacia 表示，Jogger 寓意運動、戶外與正向活力；「-er」字尾也象徵堅韌耐久。",
+        "ja": "Daciaによると、Joggerはスポーツ、アウトドア、前向きな活力を想起させ、「-er」の語尾は頑丈さと耐久性も表します。"
+      },
+      "source_language": "en",
+      "source_title": "Dacia Jogger: Dacia’s all-new 7-seater family car in the starting blocks",
+      "source_url": "https://www.media.dacia.com/dacia-jogger-dacias-all-new-7-seater-family-car-in-the-starting-blocks-64492/?lang=eng"
+    },
+    {
+      "id": "model:dacia:spring",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Dacia says Spring evokes the spring season as a symbol of renewal and positive energy.",
+        "zh-CN": "Dacia 说明，Spring 让人联想到春季，象征焕新与积极能量。",
+        "zh-TW": "Dacia 表示，Spring 令人聯想到春季，象徵煥新與正向活力。",
+        "ja": "Daciaによると、Springは季節の春を想起させ、再生と前向きなエネルギーを象徴します。"
+      },
+      "source_language": "en",
+      "source_title": "New Dacia Spring: a name that continues a legacy",
+      "source_url": "https://media.dacia.com/new-dacia-spring-a-name-that-continues-a-legacy/?lang=eng"
+    },
+    {
+      "id": "model:fiat:500",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Fiat presented the new 500 exactly 50 years after the original Nuova Fiat 500, explicitly framing it as a continuation of that model’s legacy.",
+        "zh-CN": "Fiat 在 Nuova Fiat 500 首发整整 50 年后推出新 500，官方明确将其置于该车型的传承脉络中。",
+        "zh-TW": "Fiat 在 Nuova Fiat 500 首發整整 50 年後推出新 500，官方明確將其置於該車款的傳承脈絡中。",
+        "ja": "Fiatは初代Nuova Fiat 500の発表からちょうど50年後に新型500を発表し、その系譜を継ぐ車として位置付けました。"
+      },
+      "source_language": "en",
+      "source_title": "The new Fiat 500",
+      "source_url": "https://www.media.stellantis.com/em-en/fiat/press/the-new-fiat-500"
+    },
+    {
+      "id": "model:lancia:delta",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lancia’s official history places Delta in its Greek-letter naming tradition, which returned from the mid-1970s.",
+        "zh-CN": "Lancia 官方历史资料将 Delta 列入希腊字母命名传统；该体系自 20 世纪 70 年代中期回归。",
+        "zh-TW": "Lancia 官方歷史資料將 Delta 列入希臘字母命名傳統；該體系自 1970 年代中期回歸。",
+        "ja": "Lanciaの公式沿革では、Deltaは1970年代半ばに復活したギリシャ文字による命名体系に含まれます。"
+      },
+      "source_language": "en",
+      "source_title": "Happy Birthday, Lancia! 119 years of style and innovation",
+      "source_url": "https://www.media.stellantis.com/em-en/lancia/press/happy-birthday-lancia-119-years-of-style-and-innovation"
+    },
+    {
+      "id": "model:lancia:fulvia",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lancia’s official history lists Fulvia among model names inspired by Italy’s great consular roads in the 1950s and ’60s.",
+        "zh-CN": "Lancia 官方历史资料称，Fulvia 属于 20 世纪 50—60 年代取自意大利古代执政官大道的车型名。",
+        "zh-TW": "Lancia 官方歷史資料指出，Fulvia 屬於 1950至1960年代取自義大利古代執政官大道的車名。",
+        "ja": "Lanciaの公式沿革は、Fulviaを1950～60年代にイタリアの古代執政官道路にちなみ付けた車名の一つに挙げています。"
+      },
+      "source_language": "en",
+      "source_title": "Happy Birthday, Lancia! 119 years of style and innovation",
+      "source_url": "https://www.media.stellantis.com/em-en/lancia/press/happy-birthday-lancia-119-years-of-style-and-innovation"
+    },
+    {
+      "id": "model:lancia:ypsilon",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lancia says Ypsilon expands the former single-letter “Y” into the written name of the Greek letter Ypsilon.",
+        "zh-CN": "Lancia 说明，Ypsilon 将此前的单字母“Y”扩展为希腊字母 Ypsilon 的完整写法。",
+        "zh-TW": "Lancia 表示，Ypsilon 將先前的單一字母「Y」擴展為希臘字母 Ypsilon 的完整寫法。",
+        "ja": "Lanciaによると、Ypsilonは従来の一文字「Y」をギリシャ文字Ypsilonの名称表記に広げたものです。"
+      },
+      "source_language": "en",
+      "source_title": "LANCIA YPSILON",
+      "source_url": "https://www.media.stellantis.com/em-en/lancia/press/lancia-ypsilon-4"
+    },
+    {
+      "id": "model:lotus:elise",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lotus says Elise was named for Elisa, granddaughter of then-chairman Romano Artioli.",
+        "zh-CN": "Lotus 说明，Elise 以时任董事长 Romano Artioli 的孙女 Elisa 命名。",
+        "zh-TW": "Lotus 表示，Elise 以時任董事長 Romano Artioli 的孫女 Elisa 命名。",
+        "ja": "Lotusによると、Eliseは当時の会長ロマーノ・アルティオーリの孫娘Elisaにちなみます。"
+      },
+      "source_language": "en",
+      "source_title": "Lotus Elise – Iconic Sports Car",
+      "source_url": "https://www.lotuscars.com/en-GB/lotus-story/road-cars/elise"
+    },
+    {
+      "id": "model:lotus:evora",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lotus says Evora was coined from “evolution,” “vogue” and “aurora.”",
+        "zh-CN": "Lotus 说明，Evora 是由 evolution、vogue 与 aurora 三个词组合而成。",
+        "zh-TW": "Lotus 表示，Evora 是由 evolution、vogue 與 aurora 三個詞組合而成。",
+        "ja": "Lotusによると、Evoraは「evolution」「vogue」「aurora」を組み合わせて作られた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Lotus Evora – Drive without Compromise",
+      "source_url": "https://www.lotuscars.com/en-PR/lotus-story/road-cars/evora"
+    },
+    {
+      "id": "model:lotus:exige",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Lotus says Exige derives from the French verb “exiger,” meaning “demanding.”",
+        "zh-CN": "Lotus 说明，Exige 源自法语动词 exiger，意为“要求高的”。",
+        "zh-TW": "Lotus 表示，Exige 源自法語動詞 exiger，意為「要求高的」。",
+        "ja": "Lotusによると、Exigeは「要求の厳しい」を意味するフランス語動詞「exiger」に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Lotus Exige – Raises the bar",
+      "source_url": "https://www.lotuscars.com/en-NL/lotus-story/road-cars/exige"
+    },
+    {
+      "id": "model:rolls-royce:corniche",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Rolls-Royce says Corniche’s name was inspired by the marque’s longstanding connections to southern France.",
+        "zh-CN": "Rolls-Royce 说明，Corniche 的命名灵感来自品牌与法国南部长期的渊源。",
+        "zh-TW": "Rolls-Royce 表示，Corniche 的命名靈感來自品牌與法國南部長期的淵源。",
+        "ja": "Rolls-Royceによると、Cornicheの名は同社と南仏との長年の縁から着想を得ています。"
+      },
+      "source_language": "en",
+      "source_title": "MODELS OF THE MARQUE – THE 1970s: THE ROLLS-ROYCE CAMARGUE",
+      "source_url": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0446702EN/models-of-the-marque-%E2%80%93-the-1970s%3A-the-rolls-royce-camargue?language=en"
+    },
+    {
+      "id": "model:skoda:rapid",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Škoda says the name Rapid comes from the Latin word “rapide,” meaning “fast.”",
+        "zh-CN": "Škoda 说明，Rapid 源自拉丁语 rapide，意为“快速”。",
+        "zh-TW": "Škoda 表示，Rapid 源自拉丁語 rapide，意為「快速」。",
+        "ja": "Škodaによると、Rapidは「速い」を意味するラテン語「rapide」に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Sporty Spirit – from RAPID to RAPID",
+      "source_url": "https://www.skoda-storyboard.com/en/models/rapid/sporty-spirit-from-rapid-to-rapid/"
+    },
+    {
+      "id": "model:skoda:rapid-spaceback",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "For Rapid Spaceback, this explanation applies only to “Rapid”: Škoda says the name comes from Latin “rapide,” meaning “fast.”",
+        "zh-CN": "对 Rapid Spaceback，此解释仅涉及“Rapid”：Škoda 称其源自拉丁语 rapide，意为“快速”。",
+        "zh-TW": "對 Rapid Spaceback，此解釋僅涉及「Rapid」：Škoda 表示其源自拉丁語 rapide，意為「快速」。",
+        "ja": "Rapid Spacebackでは「Rapid」の部分に限った説明です。Škodaによると、これは「速い」を意味するラテン語「rapide」に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Sporty Spirit – from RAPID to RAPID",
+      "source_url": "https://www.skoda-storyboard.com/en/models/rapid/sporty-spirit-from-rapid-to-rapid/"
+    }
+  ]
+}

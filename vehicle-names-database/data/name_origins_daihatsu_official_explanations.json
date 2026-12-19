@@ -1,0 +1,160 @@
+{
+  "models": [
+    {
+      "id": "model:daihatsu:mira",
+      "summary": {
+        "en": "Daihatsu says Mira means “envy” in Italian.",
+        "zh-CN": "大发称，Mira 在意大利语中意为“羡慕”。",
+        "zh-TW": "大發稱，Mira 在義大利語中意為「羨慕」。",
+        "ja": "ダイハツによると、Miraはイタリア語で「羨望」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:copen",
+      "summary": {
+        "en": "Daihatsu says first-generation COPEN combines “Compact Open Car”; the second generation reinterprets it as “Community of OPEN car life.”",
+        "zh-CN": "大发称，第一代 COPEN 取自“Compact Open Car”，第二代则重新解释为“Community of OPEN car life”。",
+        "zh-TW": "大發稱，第一代 COPEN 取自「Compact Open Car」，第二代則重新詮釋為「Community of OPEN car life」。",
+        "ja": "ダイハツによると、初代COPENは「Compact Open Car」の組み合わせで、2代目では「Community of OPEN car life」と再解釈されています。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:boon",
+      "summary": {
+        "en": "Daihatsu says Boon comes from an English word meaning “merry” and also echoes children’s imitation of a car sound.",
+        "zh-CN": "大发称，Boon 源自一个意为“愉快”的英语词，也模仿了孩子口中的汽车声。",
+        "zh-TW": "大發稱，Boon 源自一個意為「愉快」的英語詞，也模仿了孩子口中的汽車聲。",
+        "ja": "ダイハツによると、Boonは「愉快な」を意味する英語に由来し、子どもが車の音をまねる響きも表しています。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:cast",
+      "summary": {
+        "en": "Daihatsu says Cast refers to a drama cast: the car is meant to play a part in enriching its driver’s lifestyle.",
+        "zh-CN": "大发称，Cast 取自戏剧演出阵容（cast），寓意汽车成为丰富车主生活的一员。",
+        "zh-TW": "大發稱，Cast 取自戲劇演出陣容（cast），寓意汽車成為豐富車主生活的一員。",
+        "ja": "ダイハツによると、Castは演劇の配役に由来し、ドライバーの暮らしを彩る一員となる思いが込められています。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:fellow",
+      "summary": {
+        "en": "Daihatsu says Fellow comes from the English word for a companion or associate.",
+        "zh-CN": "大发称，Fellow 源自英语，意为“伙伴、同伴”。",
+        "zh-TW": "大發稱，Fellow 源自英語，意為「夥伴、同伴」。",
+        "ja": "ダイハツによると、Fellowは「仲間、同僚」を意味する英語に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:charade",
+      "summary": {
+        "en": "Daihatsu’s official history says the name Charade derives from the English word “charade.”",
+        "zh-CN": "大发官方史料称，Charade 车名源自英语词“charade”。",
+        "zh-TW": "大發官方史料稱，Charade 車名源自英語詞「charade」。",
+        "ja": "ダイハツの公式史料によると、Charadeの車名は英語の「charade」に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:cuore",
+      "summary": {
+        "en": "Daihatsu says Cuore comes from the Italian word for “heart.”",
+        "zh-CN": "大发称，Cuore 源自意大利语，意为“心”。",
+        "zh-TW": "大發稱，Cuore 源自義大利語，意為「心」。",
+        "ja": "ダイハツによると、Cuoreはイタリア語で「心」を意味する言葉に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:opti",
+      "summary": {
+        "en": "Daihatsu says Opti is coined from “optimum” and “optimistic,” suggesting an optimistic car suited to its era.",
+        "zh-CN": "大发称，Opti 由“optimum”和“optimistic”组合而成，表达乐观且适合时代需求的车型寓意。",
+        "zh-TW": "大發稱，Opti 由「optimum」和「optimistic」組合而成，表達樂觀且符合時代需求的車款寓意。",
+        "ja": "ダイハツによると、Optiは「optimum」と「optimistic」を組み合わせた造語で、明るく時代に合った車を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:terios",
+      "summary": {
+        "en": "Daihatsu says Terios is a coined name based on an ancient Greek word meaning “making wishes come true.”",
+        "zh-CN": "大发称，Terios 是根据古希腊语中“实现愿望”之意创造的名称。",
+        "zh-TW": "大發稱，Terios 是根據古希臘語中「實現願望」之意創造的名稱。",
+        "ja": "ダイハツによると、Teriosは「願いをかなえる」を意味する古代ギリシャ語に由来する造語です。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:yrv",
+      "summary": {
+        "en": "Daihatsu says YRV uses the initials of “Youthful Style,” “Robust Body” and “Vivid Performance.”",
+        "zh-CN": "大发称，YRV 取自“Youthful Style”“Robust Body”“Vivid Performance”的首字母。",
+        "zh-TW": "大發稱，YRV 取自「Youthful Style」「Robust Body」「Vivid Performance」的首字母。",
+        "ja": "ダイハツによると、YRVは「Youthful Style」「Robust Body」「Vivid Performance」の頭文字です。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:max",
+      "summary": {
+        "en": "Daihatsu says Max derives from “maximum,” expressing a car packed with fun and pleasure.",
+        "zh-CN": "大发称，Max 源自“maximum”（最大），表达将乐趣与愉悦尽可能装进车里的寓意。",
+        "zh-TW": "大發稱，Max 源自「maximum」（最大），表達將樂趣與愉悅盡可能裝進車裡的寓意。",
+        "ja": "ダイハツによると、Maxは「maximum」に由来し、楽しさや喜びを最大限に詰め込む思いを表します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:daihatsu:esse",
+      "summary": {
+        "en": "Daihatsu says Esse derives from “essence,” reflecting a pursuit of the essentials of a mini vehicle.",
+        "zh-CN": "大发称，Esse 源自“essence”（本质），表达追求微型车核心价值的理念。",
+        "zh-TW": "大發稱，Esse 源自「essence」（本質），表達追求微型車核心價值的理念。",
+        "ja": "ダイハツによると、Esseは「essence」に由来し、軽自動車の本質を追求する思いを表します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Databook 2020 — Origins of vehicle names",
+      "source_url": "https://www.daihatsu.com/company/history/dataook2020_4_e.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

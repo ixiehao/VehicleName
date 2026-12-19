@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:haima:7x",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Haima says “7” denotes seven seats, while “X” reflects an internet-oriented approach, including online sales, customer co-creation, and connected-car features.",
+        "zh-CN": "海马官方称，“7”代表七座，“X”体现互联网特质，联系其直卖模式、用户共创和车家互联系统。",
+        "zh-TW": "海馬官方稱，「7」代表七座，「X」體現網路特質，並聯繫其直賣模式、用戶共創及車家互聯系統。",
+        "ja": "海馬の公式説明では、「7」は7人乗り、「X」はインターネットの特性を表し、オンライン直販、ユーザー共創、車と家庭の連携を指します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "海马7X首秀广州车展 海马品牌全面发力",
+      "source_url": "https://www.haima.com/frmnewsdetail1.aspx?no=EZvIfe"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:citroen:2cv",
+      "summary": {
+        "en": "Citroën says 2CV abbreviates the French “deux chevaux” (“two horses”).",
+        "zh-CN": "雪铁龙说明，2CV 是法语“deux chevaux”（两匹马）的缩写。",
+        "zh-TW": "雪鐵龍說明，2CV 是法語「deux chevaux」（兩匹馬）的縮寫。",
+        "ja": "シトロエンによると、2CVはフランス語の「deux chevaux（2頭の馬）」の略です。"
+      },
+      "source_language": "de",
+      "source_title": "„Petits Chevaux“: anlässlich der Rückkehr des 2CV startet Citroën unterhaltsames Spiel für Online-Community",
+      "source_url": "https://www.media.stellantis.com/de-de/citroen/press/petits-chevaux-anlaesslich-der-rueckkehr-des-2cv-startet-citroen-unterhaltsames-spiel-fuer-online-community",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:citroen:xsara-picasso",
+      "summary": {
+        "en": "Citroën says Xsara Picasso was named after Spanish artist Pablo Picasso to evoke creativity, innovation and boldness.",
+        "zh-CN": "雪铁龙称，Xsara Picasso 以西班牙艺术家巴勃罗·毕加索命名，寓意创造力、创新与大胆。",
+        "zh-TW": "雪鐵龍表示，Xsara Picasso 以西班牙藝術家巴勃羅·畢卡索命名，寓意創造力、創新與大膽。",
+        "ja": "シトロエンによると、Xsara Picassoは創造性・革新性・大胆さを表すため、スペインの画家パブロ・ピカソにちなんで名付けられました。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Citroën Produzidos no Brasil: Conheça os modelos Citroën que levaram o nome do renomado artista Picasso",
+      "source_url": "https://www.media.stellantis.com/br-pt/citroen/press/citroen-produzidos-no-brasil-conheca-os-modelos-citroen-que-levaram-o-nome-do-renomado-artista-picasso",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:citroen:c3-picasso",
+      "summary": {
+        "en": "Citroën says the C3 Picasso also took its name from Pablo Picasso, whose creativity it associated with the model’s design.",
+        "zh-CN": "雪铁龙称，C3 Picasso 同样取名于巴勃罗·毕加索，并将车型设计与他的创造力相联系。",
+        "zh-TW": "雪鐵龍表示，C3 Picasso 同樣以巴勃羅·畢卡索命名，並將車款設計與他的創造力相連結。",
+        "ja": "シトロエンによると、C3 Picassoもパブロ・ピカソにちなむ名前で、モデルのデザインをその創造性と結び付けています。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Citroën Produzidos no Brasil: Conheça os modelos Citroën que levaram o nome do renomado artista Picasso",
+      "source_url": "https://www.media.stellantis.com/br-pt/citroen/press/citroen-produzidos-no-brasil-conheca-os-modelos-citroen-que-levaram-o-nome-do-renomado-artista-picasso",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:citroen:c4-picasso",
+      "summary": {
+        "en": "Citroën says the C4 Picasso shares its surname with Spanish painter Pablo Picasso, whose inventive spirit it invokes.",
+        "zh-CN": "雪铁龙称，C4 Picasso 与西班牙画家巴勃罗·毕加索同姓，并借此呼应其创新精神。",
+        "zh-TW": "雪鐵龍表示，C4 Picasso 與西班牙畫家巴勃羅·畢卡索同姓，並藉此呼應其創新精神。",
+        "ja": "シトロエンによると、C4 Picassoはスペインの画家パブロ・ピカソと同じ姓を持ち、その革新性にちなみます。"
+      },
+      "source_language": "es",
+      "source_title": "Nuevo Citroën C4 Picasso",
+      "source_url": "https://www.media.stellantis.com/es-es/citroen/press/nuevo-citroen-c4-picasso",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:fox",
+      "summary": {
+        "en": "Volkswagen groups Fox among its animal-inspired model names, alongside Rabbit and Tiguan.",
+        "zh-CN": "大众将 Fox 与 Rabbit、Tiguan 一同列为动物意象的车型名称。",
+        "zh-TW": "福斯將 Fox 與 Rabbit、Tiguan 一同列為動物意象的車名。",
+        "ja": "フォルクスワーゲンはFoxを、RabbitやTiguanとともに動物に着想を得た車名として挙げています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,745 @@
+{
+  "models": [
+    {
+      "id": "model:bmw:1-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x1-m35li",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x2-m35i",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x3-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x3-m40i",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x3-m50",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x5-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x6-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x7-m60i",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:i4-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:i5-m60",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:i7-m70l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:ix-m60",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:m235l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:m240i",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m4",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m5-2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m6",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:m760le",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:bmw-m8",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x4-m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:x4-m40i",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent number or series wording.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻数字或系别名称。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰數字或車系名稱。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。数字やシリーズ名の由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:xm",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says M stands for Motorsport; this explains the M designation, not the adjacent letter or the model's other elements.",
+        "zh-CN": "宝马说明，M 代表 Motorsport（赛车运动）；这里只解释 M，不解释相邻字母或名称的其他部分。",
+        "zh-TW": "BMW說明，M代表Motorsport（賽車運動）；此處只解釋M，不解釋相鄰字母或名稱的其他部分。",
+        "ja": "BMWによると、MはMotorsport（モータースポーツ）を表します。隣接する文字など、名称の他の部分は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "From race car to safety car: BMW M presents the new BMW M2 CS Racing MotoGP™ Safety Car.",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0368774EN/from-race-car-to-safety-car%3A-bmw-m-presents-the-new-bmw-m2-cs-racing-motogp%E2%84%A2-safety-car?language=en"
+    },
+    {
+      "id": "model:bmw:3-gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says GT abbreviates the Italian Gran Turismo, describing a performance car suited to comfortable long-distance travel; it does not explain the series number.",
+        "zh-CN": "宝马说明，GT 是意大利语 Gran Turismo 的缩写，指适合舒适长途旅行的高性能汽车；来源没有解释系别数字。",
+        "zh-TW": "BMW說明，GT是義大利文Gran Turismo的縮寫，指適合舒適長途旅行的高性能汽車；來源沒有解釋車系數字。",
+        "ja": "BMWによると、GTはイタリア語Gran Turismoの略で、快適な長距離移動に適した高性能車を指します。シリーズ番号の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:5-gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says GT abbreviates the Italian Gran Turismo, describing a performance car suited to comfortable long-distance travel; it does not explain the series number.",
+        "zh-CN": "宝马说明，GT 是意大利语 Gran Turismo 的缩写，指适合舒适长途旅行的高性能汽车；来源没有解释系别数字。",
+        "zh-TW": "BMW說明，GT是義大利文Gran Turismo的縮寫，指適合舒適長途旅行的高性能汽車；來源沒有解釋車系數字。",
+        "ja": "BMWによると、GTはイタリア語Gran Turismoの略で、快適な長距離移動に適した高性能車を指します。シリーズ番号の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:6-gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says GT abbreviates the Italian Gran Turismo, describing a performance car suited to comfortable long-distance travel; it does not explain the series number.",
+        "zh-CN": "宝马说明，GT 是意大利语 Gran Turismo 的缩写，指适合舒适长途旅行的高性能汽车；来源没有解释系别数字。",
+        "zh-TW": "BMW說明，GT是義大利文Gran Turismo的縮寫，指適合舒適長途旅行的高性能汽車；來源沒有解釋車系數字。",
+        "ja": "BMWによると、GTはイタリア語Gran Turismoの略で、快適な長距離移動に適した高性能車を指します。シリーズ番号の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:m1",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the M1 designation stood for the first car developed and built by BMW Motorsport GmbH; the source does not explain the digit 1 separately.",
+        "zh-CN": "宝马说明，M1 这一名称指 BMW Motorsport GmbH 开发并制造的第一款汽车；来源没有单独解释数字 1。",
+        "zh-TW": "BMW說明，M1這個名稱指BMW Motorsport GmbH開發並製造的第一款汽車；來源沒有單獨解釋數字1。",
+        "ja": "BMWによると、M1という車名はBMW Motorsport GmbHが開発・製造した最初の車を指していました。数字1単独の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "ICONS FOR CONNOISSEURS - THIRTY YEARS OF THE BMW M1",
+      "source_url": "https://www.press.bmwgroup.com/usa/article/detail/T0017968EN_US/icons-for-connoisseurs-thirty-years-of-the-bmw-m1?language=en_US"
+    },
+    {
+      "id": "model:bmw:z3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the Z designation comes from German Zukunft (“future”); this explains the letter, not the number 3.",
+        "zh-CN": "宝马说明，Z 这一车名代号源自德语 Zukunft（“未来”）；这里只解释字母，不解释数字 3。",
+        "zh-TW": "BMW說明，Z這個車名代號源自德文Zukunft（「未來」）；此處只解釋字母，不解釋數字3。",
+        "ja": "BMWによると、Zの車名記号はドイツ語Zukunft（「未来」）に由来します。数字3の由来は説明されていません。"
+      },
+      "source_language": "ro",
+      "source_title": "BMW Z3 împlineşte 25 de ani",
+      "source_url": "https://www.press.bmwgroup.com/romania/article/detail/T0314905RO/bmw-z3-%C3%AEmpline%C5%9Fte-25-de-ani"
+    },
+    {
+      "id": "model:bmw:z4",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the Z designation comes from German Zukunft (“future”); this explains the letter, not the number 4.",
+        "zh-CN": "宝马说明，Z 这一车名代号源自德语 Zukunft（“未来”）；这里只解释字母，不解释数字 4。",
+        "zh-TW": "BMW說明，Z這個車名代號源自德文Zukunft（「未來」）；此處只解釋字母，不解釋數字4。",
+        "ja": "BMWによると、Zの車名記号はドイツ語Zukunft（「未来」）に由来します。数字4の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:z8",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the Z designation comes from German Zukunft (“future”); this explains the letter, not the number 8.",
+        "zh-CN": "宝马说明，Z 这一车名代号源自德语 Zukunft（“未来”）；这里只解释字母，不解释数字 8。",
+        "zh-TW": "BMW說明，Z這個車名代號源自德文Zukunft（「未來」）；此處只解釋字母，不解釋數字8。",
+        "ja": "BMWによると、Zの車名記号はドイツ語Zukunft（「未来」）に由来します。数字8の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:z4-m40i-2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the Z designation comes from German Zukunft (“future”); this explains the letter, not the remaining letters or numbers.",
+        "zh-CN": "宝马说明，Z 这一车名代号源自德语 Zukunft（“未来”）；这里只解释字母 Z，不解释其余字母或数字。",
+        "zh-TW": "BMW說明，Z這個車名代號源自德文Zukunft（「未來」）；此處只解釋字母Z，不解釋其餘字母或數字。",
+        "ja": "BMWによると、Zの車名記号はドイツ語Zukunft（「未来」）に由来します。ほかの文字や数字の由来は説明されていません。"
+      },
+      "source_language": "ko",
+      "source_title": "BMW 그룹 코리아 소개",
+      "source_url": "https://www.press.bmwgroup.com/korea/article/detail/T0263487KO/bmw-%EA%B7%B8%EB%A3%B9-%EC%BD%94%EB%A6%AC%EC%95%84-%EC%86%8C%EA%B0%9C"
+    },
+    {
+      "id": "model:bmw:ix",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says X first identified four-wheel drive and later became a symbol of its X-model category; this records the X naming history, not this model's drivetrain.",
+        "zh-CN": "宝马说明，X 最初用于标示四轮驱动，后来成为 BMW X 车型类别的标志；这里只记录 X 的命名沿革，不代表本车驱动形式。",
+        "zh-TW": "BMW說明，X最初用於標示四輪驅動，後來成為BMW X車系類別的標誌；此處記錄X的命名沿革，不代表本車的驅動形式。",
+        "ja": "BMWによると、Xは当初四輪駆動を示し、後にBMW Xモデル群のシンボルになりました。これは名称の沿革であり、本車の駆動方式を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "15 years of BMW X models.",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0194923EN/15-years-of-bmw-x-models"
+    },
+    {
+      "id": "model:bmw:ix1",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says X first identified four-wheel drive and later became a symbol of its X-model category; this records the X naming history, not this model's drivetrain.",
+        "zh-CN": "宝马说明，X 最初用于标示四轮驱动，后来成为 BMW X 车型类别的标志；这里只记录 X 的命名沿革，不代表本车驱动形式。",
+        "zh-TW": "BMW說明，X最初用於標示四輪驅動，後來成為BMW X車系類別的標誌；此處記錄X的命名沿革，不代表本車的驅動形式。",
+        "ja": "BMWによると、Xは当初四輪駆動を示し、後にBMW Xモデル群のシンボルになりました。これは名称の沿革であり、本車の駆動方式を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "15 years of BMW X models.",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0194923EN/15-years-of-bmw-x-models"
+    },
+    {
+      "id": "model:bmw:ix2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says X first identified four-wheel drive and later became a symbol of its X-model category; this records the X naming history, not this model's drivetrain.",
+        "zh-CN": "宝马说明，X 最初用于标示四轮驱动，后来成为 BMW X 车型类别的标志；这里只记录 X 的命名沿革，不代表本车驱动形式。",
+        "zh-TW": "BMW說明，X最初用於標示四輪驅動，後來成為BMW X車系類別的標誌；此處記錄X的命名沿革，不代表本車的驅動形式。",
+        "ja": "BMWによると、Xは当初四輪駆動を示し、後にBMW Xモデル群のシンボルになりました。これは名称の沿革であり、本車の駆動方式を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "15 years of BMW X models.",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0194923EN/15-years-of-bmw-x-models"
+    },
+    {
+      "id": "model:bmw:ix3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says X first identified four-wheel drive and later became a symbol of its X-model category; this records the X naming history, not this model's drivetrain.",
+        "zh-CN": "宝马说明，X 最初用于标示四轮驱动，后来成为 BMW X 车型类别的标志；这里只记录 X 的命名沿革，不代表本车驱动形式。",
+        "zh-TW": "BMW說明，X最初用於標示四輪驅動，後來成為BMW X車系類別的標誌；此處記錄X的命名沿革，不代表本車的驅動形式。",
+        "ja": "BMWによると、Xは当初四輪駆動を示し、後にBMW Xモデル群のシンボルになりました。これは名称の沿革であり、本車の駆動方式を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "15 years of BMW X models.",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0194923EN/15-years-of-bmw-x-models"
+    },
+    {
+      "id": "model:bmw:ix5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says X first identified four-wheel drive and later became a symbol of its X-model category; this records the X naming history, not this model's drivetrain.",
+        "zh-CN": "宝马说明，X 最初用于标示四轮驱动，后来成为 BMW X 车型类别的标志；这里只记录 X 的命名沿革，不代表本车驱动形式。",
+        "zh-TW": "BMW說明，X最初用於標示四輪驅動，後來成為BMW X車系類別的標誌；此處記錄X的命名沿革，不代表本車的驅動形式。",
+        "ja": "BMWによると、Xは当初四輪駆動を示し、後にBMW Xモデル群のシンボルになりました。これは名称の沿革であり、本車の駆動方式を示すものではありません。"
+      },
+      "source_language": "en",
+      "source_title": "15 years of BMW X models.",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0194923EN/15-years-of-bmw-x-models"
+    },
+    {
+      "id": "model:mercedes-benz:amg-gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mercedes-Benz says AMG stands for Aufrecht, Melcher and Großaspach, Aufrecht's hometown; this explains AMG only, not GT.",
+        "zh-CN": "奔驰说明，AMG 源自 Aufrecht、Melcher 和 Aufrecht 家乡 Großaspach 的首字母；这里只解释 AMG，不解释 GT。",
+        "zh-TW": "Mercedes-Benz說明，AMG源自Aufrecht、Melcher，以及Aufrecht家鄉Großaspach的首字母；此處只解釋AMG，不解釋GT。",
+        "ja": "Mercedes-Benzによると、AMGはAufrecht、Melcher、およびAufrechtの故郷Großaspachに由来します。GTの意味は説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Erstes Gemeinschaftsprojekt von Mercedes-Benz und AMG: Premiere für den starken C von AMG vor 25 Jahren",
+      "source_url": "https://media.mercedes-benz.com/article/2e8d7324-b8be-4692-a9fb-7b47a43d3217"
+    },
+    {
+      "id": "model:mercedes-benz:amg-gt-4-door",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mercedes-Benz says AMG stands for Aufrecht, Melcher and Großaspach, Aufrecht's hometown; this explains AMG only, not GT or 4-Door.",
+        "zh-CN": "奔驰说明，AMG 源自 Aufrecht、Melcher 和 Aufrecht 家乡 Großaspach 的首字母；这里只解释 AMG，不解释 GT 或 4-Door。",
+        "zh-TW": "Mercedes-Benz說明，AMG源自Aufrecht、Melcher，以及Aufrecht家鄉Großaspach的首字母；此處只解釋AMG，不解釋GT或4-Door。",
+        "ja": "Mercedes-Benzによると、AMGはAufrecht、Melcher、およびAufrechtの故郷Großaspachに由来します。GTや4-Doorの意味は説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Erstes Gemeinschaftsprojekt von Mercedes-Benz und AMG: Premiere für den starken C von AMG vor 25 Jahren",
+      "source_url": "https://media.mercedes-benz.com/article/2e8d7324-b8be-4692-a9fb-7b47a43d3217"
+    },
+    {
+      "id": "model:mercedes-benz:maybach-s-class",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mercedes-Benz says the Maybach name honors German design engineer Wilhelm Maybach; this does not explain S-Class.",
+        "zh-CN": "奔驰说明，Maybach 之名是为纪念德国设计工程师 Wilhelm Maybach；来源没有解释 S-Class。",
+        "zh-TW": "Mercedes-Benz說明，Maybach之名是為紀念德國設計工程師Wilhelm Maybach；來源沒有解釋S-Class。",
+        "ja": "Mercedes-Benzによると、Maybachの名はドイツの設計技師Wilhelm Maybachにちなみます。S-Classの由来は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Daimler-Benz Annual Report 1997",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler-benz/daimler-ir-annualreport-1997.pdf"
+    },
+    {
+      "id": "model:mercedes-benz:c-class",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mercedes-Benz says the series first took the C-Class name in 1993, in parallel with the S-Class; it does not explain what C itself stands for.",
+        "zh-CN": "奔驰说明，该车系于 1993 年首次采用 C-Class 名称，与 S-Class 的命名相对应；来源没有解释字母 C 本身的含义。",
+        "zh-TW": "Mercedes-Benz說明，該車系於1993年首次採用C-Class名稱，與S-Class的命名相對應；來源沒有解釋字母C本身的含義。",
+        "ja": "Mercedes-Benzによると、このシリーズは1993年にS-Classと並ぶC-Classの名称を初めて採用しました。C自体の意味は説明されていません。"
+      },
+      "source_language": "de",
+      "source_title": "Mercedes-Benz C-Klasse und Vorgängerbaureihe seit 1982",
+      "source_url": "https://media.mercedes-benz.com/article/3c077846-2100-4fbd-ba93-b1c15e9d33dd"
+    },
+    {
+      "id": "model:mercedes-benz:e-class",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mercedes-Benz says the E-Class name has been used since 1993 and that E marks the vehicle's class; it does not explain the letter's deeper origin.",
+        "zh-CN": "奔驰说明，E-Class 名称自 1993 年起使用，字母 E 标示车型所属级别；来源没有解释该字母更深层的由来。",
+        "zh-TW": "Mercedes-Benz說明，E-Class名稱自1993年起使用，字母E標示車輛所屬級別；來源沒有解釋該字母更深層的由來。",
+        "ja": "Mercedes-Benzによると、E-Classの名称は1993年から使われ、Eは車両のクラスを示します。文字そのものの由来は説明されていません。"
+      },
+      "source_language": "de",
+      "source_title": "E wie Erfolgsgeschichte – die Historie der Mercedes-Benz E-Klasse",
+      "source_url": "https://media.mercedes-benz.com/article/80c034f7-82c7-4232-8530-f6176b63405c"
+    },
+    {
+      "id": "model:volvo:ex30",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volvo says EX names designate fully electric SUVs: E refers to electric and X to SUV; this does not explain the number 30.",
+        "zh-CN": "沃尔沃说明，以 EX 开头的名称代表纯电 SUV：E 指 electric（电动），X 指 SUV；来源没有解释数字 30。",
+        "zh-TW": "Volvo說明，以EX開頭的名稱代表純電SUV：E指electric（電動），X指SUV；來源沒有解釋數字30。",
+        "ja": "Volvoによると、EXで始まる名称は完全電気SUVを示し、Eはelectric、XはSUVを表します。数字30の意味は説明されていません。"
+      },
+      "source_language": "fr",
+      "source_title": "SUV électriques de Volvo",
+      "source_url": "https://www.volvocars.com/lu/l/voiture-electrique/suv/"
+    },
+    {
+      "id": "model:volvo:ex90",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volvo says EX names designate fully electric SUVs: E refers to electric and X to SUV; this does not explain the number 90.",
+        "zh-CN": "沃尔沃说明，以 EX 开头的名称代表纯电 SUV：E 指 electric（电动），X 指 SUV；来源没有解释数字 90。",
+        "zh-TW": "Volvo說明，以EX開頭的名稱代表純電SUV：E指electric（電動），X指SUV；來源沒有解釋數字90。",
+        "ja": "Volvoによると、EXで始まる名称は完全電気SUVを示し、Eはelectric、XはSUVを表します。数字90の意味は説明されていません。"
+      },
+      "source_language": "fr",
+      "source_title": "SUV électriques de Volvo",
+      "source_url": "https://www.volvocars.com/lu/l/voiture-electrique/suv/"
+    },
+    {
+      "id": "model:volvo:xc-classic",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volvo says XC began as an abbreviation of Cross Country on the V70 XC and later became associated with its SUV family. This does not explain “Classic.”",
+        "zh-CN": "沃尔沃说明，XC 最初是 V70 XC 名称中 Cross Country 的缩写，后来与其 SUV 车系关联；来源没有解释“Classic”。",
+        "zh-TW": "Volvo說明，XC最初是V70 XC名稱中Cross Country的縮寫，後來與其SUV車系相關；來源沒有解釋「Classic」。",
+        "ja": "Volvoによると、XCはV70 XCの名称でCross Countryを略したもので、後にSUVモデル群と結びつきました。「Classic」の由来は説明されていません。"
+      },
+      "source_language": "de",
+      "source_title": "Ab ins Abenteuer: Legendärer Volvo V70 XC als Vorfahre heutiger Cross Country Modelle",
+      "source_url": "https://www.volvocars.com/de/media/press-releases/39FBDCC910EB5AA0/"
+    },
+    {
+      "id": "model:opel:ascona",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Ascona takes its name from the Swiss town of Ascona and links that choice to associations of luxury and comfort.",
+        "zh-CN": "欧宝说明，Ascona 取名自瑞士小镇阿斯科纳，并将这一选择与奢华、舒适的联想联系起来。",
+        "zh-TW": "Opel說明，Ascona取名自瑞士小鎮阿斯科納，並將這項選擇與奢華、舒適的聯想連結。",
+        "ja": "Opelによると、Asconaはスイスの町アスコナにちなみ、その町が想起させる高級感や快適さを意識した命名です。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:corsa",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says it chose Corsa as a Mediterranean-rooted Italian word meaning “race.”",
+        "zh-CN": "欧宝说明，Corsa 选自具有地中海渊源的意大利语词，意为“竞赛”。",
+        "zh-TW": "Opel說明，Corsa選自具有地中海淵源的義大利文詞，意為「競賽」。",
+        "ja": "Opelによると、Corsaは地中海に由来するイタリア語で「レース」を意味する言葉として選ばれました。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:insignia",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel traces Insignia to Romance-language vocabulary and presented the model as its flagship; the source gives no narrower word definition.",
+        "zh-CN": "欧宝称 Insignia 源自罗曼语族词汇，并将该车型定位为品牌旗舰；来源没有给出更具体的词义解释。",
+        "zh-TW": "Opel稱Insignia源自羅曼語族詞彙，並將該車型定位為品牌旗艦；來源沒有提供更具體的詞義解釋。",
+        "ja": "OpelはInsigniaをロマンス諸語の語彙に由来するとし、ブランドのフラッグシップとして位置づけています。具体的な語義までは示していません。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:ampera",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Ampera honors French scientist André-Marie Ampère and the ampere, the unit of electric current.",
+        "zh-CN": "欧宝说明，Ampera 既致敬法国科学家 André-Marie Ampère，也呼应电流单位安培。",
+        "zh-TW": "Opel說明，Ampera既是向法國科學家André-Marie Ampère致敬，也呼應電流單位安培。",
+        "ja": "Opelによると、Amperaはフランスの科学者André-Marie Ampèreと、電流の単位アンペアにちなみます。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:kadett",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel places Kadett in its tradition of military ranks and titles; its Spanish source glosses the word as “cadete” (cadet).",
+        "zh-CN": "欧宝将 Kadett 放在其使用军衔和头衔命名的传统中；西班牙语来源将该词释为 cadete（军校学员）。",
+        "zh-TW": "Opel將Kadett放在其使用軍階與頭銜命名的傳統中；西班牙文來源將該詞釋為cadete（軍校學員）。",
+        "ja": "OpelはKadettを軍階や称号を用いた命名の伝統に位置づけています。スペイン語の資料では「cadete」（士官候補生）と説明しています。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:vectra",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Vectra has Latin origins but does not provide a specific literal definition.",
+        "zh-CN": "欧宝说明，Vectra 源自拉丁语，但没有提供具体字面释义。",
+        "zh-TW": "Opel說明，Vectra源自拉丁文，但沒有提供具體字面釋義。",
+        "ja": "Opelによると、Vectraはラテン語に由来しますが、具体的な語義は示されていません。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:crossland",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Crossland was chosen to evoke adventure and exploring boundaries; it does not give a literal word definition.",
+        "zh-CN": "欧宝说明，Crossland 旨在唤起冒险和探索边界的联想；来源没有提供字面词义。",
+        "zh-TW": "Opel說明，Crossland旨在喚起冒險與探索邊界的聯想；來源沒有提供字面詞義。",
+        "ja": "Opelによると、Crosslandは冒険や限界を探るイメージを想起させるために選ばれました。語の字義は説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:grandland",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Grandland was chosen to evoke adventure and exploring boundaries; it does not give a literal word definition.",
+        "zh-CN": "欧宝说明，Grandland 旨在唤起冒险和探索边界的联想；来源没有提供字面词义。",
+        "zh-TW": "Opel說明，Grandland旨在喚起冒險與探索邊界的聯想；來源沒有提供字面詞義。",
+        "ja": "Opelによると、Grandlandは冒険や限界を探るイメージを想起させるために選ばれました。語の字義は説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "Grados militares, palabras latinas, peces y ciudades han inspirado el nombre de modelos míticos de Opel",
+      "source_url": "https://www.media.stellantis.com/es-es/opel/press/grados-militares-palabras-latinas-peces-y-ciudades-han-inspirado-el-nombre-de-modelos-miticos-de-opel"
+    },
+    {
+      "id": "model:opel:frontera",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Frontera is Spanish for “border.”",
+        "zh-CN": "欧宝说明，Frontera 在西班牙语中意为“边界”。",
+        "zh-TW": "Opel說明，Frontera在西班牙文中意為「邊界」。",
+        "ja": "Opelによると、Fronteraはスペイン語で「国境」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Trendsetter and Bestseller: Happy 30th Birthday, Opel Frontera",
+      "source_url": "https://www.media.stellantis.com/em-en/opel/press/trendsetter-and-bestseller-happy-30th-birthday-opel-frontera"
+    },
+    {
+      "id": "model:opel:gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says GT can mean Grand Turismo, Grand Tourisme, or simply Grand Tour; the source lists these forms without choosing a single expansion.",
+        "zh-CN": "欧宝说明，GT 可指 Grand Turismo、Grand Tourisme，或直接理解为 Grand Tour；来源列出多种说法，没有指定唯一展开形式。",
+        "zh-TW": "Opel說明，GT可指Grand Turismo、Grand Tourisme，或直接理解為Grand Tour；來源列出多種說法，沒有指定唯一展開形式。",
+        "ja": "Opelによると、GTはGrand Turismo、Grand Tourisme、または単にGrand Tourを指します。資料は複数形を挙げており、単一の展開形には限定していません。"
+      },
+      "source_language": "en",
+      "source_title": "50 Years Opel GT: Grand Tour to Milestones in History of a Legend",
+      "source_url": "https://www.media.stellantis.com/em-en/opel/press/50-years-opel-gt-grand-tour-to-milestones-in-history-of-a-legend"
+    },
+    {
+      "id": "model:opel:omega",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Opel says Omega recalls the final letter of the Greek alphabet, marking the end of one era and the start of another; this does not interpret other model details.",
+        "zh-CN": "欧宝说明，Omega 呼应希腊字母表的最后一个字母，寓意一个时代结束、另一时代开启；来源没有解释车型名称的其他部分。",
+        "zh-TW": "Opel說明，Omega呼應希臘字母表的最後一個字母，寓意一個時代結束、另一個時代開啟；來源沒有解釋車名的其他部分。",
+        "ja": "Opelによると、Omegaはギリシャ文字の最後の文字を想起させ、一つの時代の終わりと新時代の始まりを表します。車名のほかの要素は説明していません。"
+      },
+      "source_language": "it",
+      "source_title": "La Omega cambiò la percezione delle grandi Opel",
+      "source_url": "https://www.media.stellantis.com/it-it/opel/press/la-omega-cambio-la-percezione-delle-grandi-opel"
+    }
+  ]
+}

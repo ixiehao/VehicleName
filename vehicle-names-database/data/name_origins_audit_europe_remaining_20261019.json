@@ -1,0 +1,34 @@
+{
+  "models": [
+    {
+      "id": "model:renault:kangoo",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Kangoo",
+      "explained_name_form": "Kangoo",
+      "summary": {
+        "en": "Renault links the name Kangoo to kangaroos.",
+        "zh-CN": "雷诺官方将 Kangoo 之名与袋鼠联系起来。",
+        "zh-TW": "雷諾官方將 Kangoo 之名與袋鼠聯繫起來。",
+        "ja": "ルノー公式は、Kangooの名前をカンガルーと結び付けています。"
+      },
+      "source_language": "en",
+      "source_title": "4 million Kangoo vehicles made in Maubeuge: a testament to its success!",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/4-million-kangoo-vehicles-made-in-maubeuge-a-testament-to-its-success/"
+    },
+    {
+      "id": "model:volkswagen:bd1f933093",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Viloran",
+      "explained_name_form": "Viloran",
+      "summary": {
+        "en": "SAIC says Viloran combines “Villa”, “Velour” and “Grand”, evoking spaciousness and velvet-like refinement.",
+        "zh-CN": "上汽官方称，Viloran 由 Villa、Velour、Grand 组合而成，寓意宽适空间与丝绒般的精致感。",
+        "zh-TW": "上汽官方表示，Viloran 由 Villa、Velour、Grand 組合而成，寓意寬適空間與絲絨般的精緻感。",
+        "ja": "上汽の公式説明では、Viloranは「Villa」「Velour」「Grand」を組み合わせ、ゆとりある空間とベルベットのような上質さを表します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "大型豪华商务MPV典范 上汽大众Viloran开启预售",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2020/53202.shtml"
+    }
+  ]
+}

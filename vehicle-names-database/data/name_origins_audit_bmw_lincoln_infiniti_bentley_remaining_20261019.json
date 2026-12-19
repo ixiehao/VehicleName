@@ -1,0 +1,213 @@
+{
+  "models": [
+    {
+      "id": "model:bmw:1-series",
+      "canonical_name_column": "en",
+      "canonical_name_form": "1 Series",
+      "explained_name_form": "1 Series",
+      "summary": {
+        "en": "BMW traces its numbering system to 1972: the first digit identifies the model series. Here, 1 is the series number; BMW gives no separate literal meaning for it.",
+        "zh-CN": "宝马说明，其数字命名体系于 1972 年随 5 系推出：首位数字表示车系。这里的“1”是车系编号，官方没有另赋词义。",
+        "zh-TW": "BMW說明，其數字命名體系於1972年隨5系列推出：首位數字代表車系。此處的「1」是車系編號，官方沒有另賦詞義。",
+        "ja": "BMWによると、数字による命名体系は1972年の5シリーズ導入時に始まり、先頭の数字がシリーズを示します。ここでの「1」はシリーズ番号で、別の語義は示されていません。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bmw:2-series-active-tourer",
+      "canonical_name_column": "en",
+      "canonical_name_form": "2 Series",
+      "explained_name_form": "2 Series",
+      "summary": {
+        "en": "BMW traces its numbering system to 1972: the first digit identifies the model series. Here, 2 is the series number; the source does not explain the separate “Active Tourer” wording.",
+        "zh-CN": "宝马说明，其数字命名体系于 1972 年随 5 系推出：首位数字表示车系。这里的“2”是车系编号；官方资料未解释“Active Tourer”这一部分。",
+        "zh-TW": "BMW說明，其數字命名體系於1972年隨5系列推出：首位數字代表車系。此處的「2」是車系編號；官方資料未解釋「Active Tourer」部分。",
+        "ja": "BMWによると、数字による命名体系は1972年の5シリーズ導入時に始まり、先頭の数字がシリーズを示します。ここでの「2」はシリーズ番号で、「Active Tourer」の由来はこの資料では説明されていません。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bmw:3-series",
+      "canonical_name_column": "en",
+      "canonical_name_form": "3 Series",
+      "explained_name_form": "3 Series",
+      "summary": {
+        "en": "BMW traces its numbering system to 1972: the first digit identifies the model series. Here, 3 is the series number; BMW gives no separate literal meaning for it.",
+        "zh-CN": "宝马说明，其数字命名体系于 1972 年随 5 系推出：首位数字表示车系。这里的“3”是车系编号，官方没有另赋词义。",
+        "zh-TW": "BMW說明，其數字命名體系於1972年隨5系列推出：首位數字代表車系。此處的「3」是車系編號，官方沒有另賦詞義。",
+        "ja": "BMWによると、数字による命名体系は1972年の5シリーズ導入時に始まり、先頭の数字がシリーズを示します。ここでの「3」はシリーズ番号で、別の語義は示されていません。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bmw:4-series",
+      "canonical_name_column": "en",
+      "canonical_name_form": "4 Series",
+      "explained_name_form": "4 Series",
+      "summary": {
+        "en": "BMW traces its numbering system to 1972: the first digit identifies the model series. Here, 4 is the series number; BMW gives no separate literal meaning for it.",
+        "zh-CN": "宝马说明，其数字命名体系于 1972 年随 5 系推出：首位数字表示车系。这里的“4”是车系编号，官方没有另赋词义。",
+        "zh-TW": "BMW說明，其數字命名體系於1972年隨5系列推出：首位數字代表車系。此處的「4」是車系編號，官方沒有另賦詞義。",
+        "ja": "BMWによると、数字による命名体系は1972年の5シリーズ導入時に始まり、先頭の数字がシリーズを示します。ここでの「4」はシリーズ番号で、別の語義は示されていません。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bmw:5-series",
+      "canonical_name_column": "en",
+      "canonical_name_form": "5 Series",
+      "explained_name_form": "5 Series",
+      "summary": {
+        "en": "BMW says the 5 Series introduced its numbering system in 1972: the first digit identifies the model series, while the following two specify the model according to engine.",
+        "zh-CN": "宝马称，5 系于 1972 年率先采用这套数字命名体系：首位数字表示车系，后两位按发动机标识具体车型。",
+        "zh-TW": "BMW表示，5系列於1972年率先採用這套數字命名體系：首位數字代表車系，後兩位依發動機標示具體車型。",
+        "ja": "BMWによると、5シリーズが1972年にこの数字による命名体系を初めて採用しました。先頭の数字はシリーズ、後ろの2桁はエンジンに応じた車種を示します。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bmw:6-series",
+      "canonical_name_column": "en",
+      "canonical_name_form": "6 Series",
+      "explained_name_form": "6 Series",
+      "summary": {
+        "en": "BMW traces its numbering system to 1972: the first digit identifies the model series. Here, 6 is the series number; BMW gives no separate literal meaning for it.",
+        "zh-CN": "宝马说明，其数字命名体系于 1972 年随 5 系推出：首位数字表示车系。这里的“6”是车系编号，官方没有另赋词义。",
+        "zh-TW": "BMW說明，其數字命名體系於1972年隨5系列推出：首位數字代表車系。此處的「6」是車系編號，官方沒有另賦詞義。",
+        "ja": "BMWによると、数字による命名体系は1972年の5シリーズ導入時に始まり、先頭の数字がシリーズを示します。ここでの「6」はシリーズ番号で、別の語義は示されていません。"
+      },
+      "source_language": "de",
+      "source_title": "BMW Medieninformation 03/2016, Unternehmensgeschichte, Seite 35",
+      "source_url": "https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520"
+    },
+    {
+      "id": "model:bentley:arnage",
+      "canonical_name_column": "en",
+      "explained_name_form": "Arnage",
+      "summary": {
+        "en": "Bentley says Arnage was named after a corner at the Le Mans racing circuit.",
+        "zh-CN": "宾利官方称，Arnage 得名于勒芒赛道的一个弯角。",
+        "zh-TW": "賓利官方表示，Arnage得名於勒芒賽道的一個彎角。",
+        "ja": "ベントレーによると、Arnageはル・マン・サーキットのコーナーにちなんで名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "The Bentley Story: The Arnage range",
+      "source_url": "https://www.bentleymotors.com/en/about-bentley/history-and-heritage.html"
+    },
+    {
+      "id": "model:bentley:azure",
+      "canonical_name_column": "en",
+      "explained_name_form": "Azure",
+      "summary": {
+        "en": "Bentley says the Azure name evokes warm climates and blue skies—an image suited to open-top motoring.",
+        "zh-CN": "宾利官方称，Azure 之名让人联想到温暖气候与蓝天，呼应敞篷驾驶的意境。",
+        "zh-TW": "賓利官方表示，Azure之名令人聯想到溫暖氣候與藍天，呼應敞篷駕馭的意境。",
+        "ja": "ベントレーによると、Azureという名は、オープンエアのドライブにふさわしい温暖な気候と青空を思わせます。"
+      },
+      "source_language": "en",
+      "source_title": "2003 Azure Final Series – C2 BML",
+      "source_url": "https://www.bentleymedia.com/attachment/ba36fe4e-82e6-476b-964e-c387ca40bc19"
+    },
+    {
+      "id": "model:bentley:brooklands",
+      "canonical_name_column": "en",
+      "explained_name_form": "Brooklands",
+      "summary": {
+        "en": "Bentley says Brooklands takes its name from the famous banked race track where the marque set many records in the 1920s and 1930s.",
+        "zh-CN": "宾利官方称，Brooklands 以著名的倾斜赛道命名；宾利曾在 20 世纪 20 至 30 年代于此创造多项纪录。",
+        "zh-TW": "賓利官方表示，Brooklands以著名的傾斜賽道命名；賓利曾於20世紀20至30年代在此創下多項紀錄。",
+        "ja": "ベントレーによると、Brooklandsは、1920～30年代に同社が数々の記録を打ち立てた有名なバンク付きサーキットにちなんでいます。"
+      },
+      "source_language": "en",
+      "source_title": "Bentley History and Heritage: Brooklands",
+      "source_url": "https://www.bentleymotors.com/en/about-bentley/history-and-heritage.html"
+    },
+    {
+      "id": "model:bentley:continental-gt",
+      "canonical_name_column": "en",
+      "explained_name_form": "Continental",
+      "summary": {
+        "en": "Bentley explains that the Continental GT's “Continental” name reflects its role as a long-distance car for crossing the continent.",
+        "zh-CN": "宾利官方解释，Continental GT 中的“Continental”呼应其长途跨越欧洲大陆的旅行用途。",
+        "zh-TW": "賓利官方解釋，Continental GT中的「Continental」呼應其長途跨越歐洲大陸的旅行用途。",
+        "ja": "ベントレーによると、Continental GTの「Continental」は、大陸を横断する長距離ツアラーとしての役割に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "The new Continental GT is coming",
+      "source_url": "https://www.bentleymedia.com/en/newsitem/1585-the-new-continental-gt-is-coming"
+    },
+    {
+      "id": "model:bentley:continental-gtc",
+      "canonical_name_column": "en",
+      "explained_name_form": "Continental",
+      "summary": {
+        "en": "Bentley explains that the Continental GT family takes “Continental” from its long-distance, cross-continent touring role; this does not explain the GTC letters.",
+        "zh-CN": "宾利官方解释，Continental GT 家族中的“Continental”源于其跨越欧洲大陆的长途旅行定位；这并未解释 GTC 字母的含义。",
+        "zh-TW": "賓利官方解釋，Continental GT家族中的「Continental」源於其跨越歐洲大陸的長途旅行定位；此說明未解釋GTC字母的含義。",
+        "ja": "ベントレーによると、Continental GTファミリーの「Continental」は大陸横断の長距離ツーリングに由来します。GTCの各文字の意味は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "The new Continental GT is coming",
+      "source_url": "https://www.bentleymedia.com/en/newsitem/1585-the-new-continental-gt-is-coming"
+    },
+    {
+      "id": "model:bentley:flying-spur",
+      "canonical_name_column": "en",
+      "explained_name_form": "Flying Spur",
+      "summary": {
+        "en": "Bentley says Flying Spur was named by Mulliner's Arthur Talbot Johnstone after the spur emblem in his family's Scottish heraldic crest.",
+        "zh-CN": "宾利官方称，Flying Spur 由 Mulliner 的 Arthur Talbot Johnstone 命名，取自其苏格兰家族纹章中的马刺图案。",
+        "zh-TW": "賓利官方表示，Flying Spur由Mulliner的Arthur Talbot Johnstone命名，取自其蘇格蘭家族紋章中的馬刺圖案。",
+        "ja": "ベントレーによると、Flying SpurはMullinerのアーサー・タルボット・ジョンストンが、スコットランドの一族の紋章にある拍車にちなんで名付けました。"
+      },
+      "source_language": "en",
+      "source_title": "The History of the Flying Spur",
+      "source_url": "https://www.bentleymedia.com/en/flying-spur-hybrid-beverly-hills/content-hub"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:bmw:1-series",
+    "model:bmw:2-series-active-tourer",
+    "model:bmw:3-series",
+    "model:bmw:328",
+    "model:bmw:4-series",
+    "model:bmw:5-series",
+    "model:bmw:502",
+    "model:bmw:6-series",
+    "model:lincoln:continental",
+    "model:lincoln:mkc",
+    "model:lincoln:mks",
+    "model:lincoln:mkt",
+    "model:lincoln:mkx",
+    "model:lincoln:mkz",
+    "model:lincoln:town-car",
+    "model:lincoln:z",
+    "model:lincoln:zephyr",
+    "model:infiniti:esq",
+    "model:infiniti:ex",
+    "model:infiniti:fx",
+    "model:infiniti:g-series",
+    "model:infiniti:jx",
+    "model:infiniti:m-series",
+    "model:infiniti:q30",
+    "model:infiniti:qx4",
+    "model:bentley:arnage",
+    "model:bentley:azure",
+    "model:bentley:brooklands",
+    "model:bentley:continental-gt",
+    "model:bentley:continental-gtc",
+    "model:bentley:flying-spur",
+    "model:bentley:turbo-r"
+  ],
+  "review_note": "2026-10-19：按当前 VehicleName 主车型 models.list 与 dist 上已有 name_origin，并合并全部 data/name_origins*.json 的 models[].id/reviewed_model_ids 精确求差，四品牌目标共32款：BMW 8、Lincoln 9、Infiniti 8、Bentley 7；本 sidecar reviewed 集合与目标完全一致。\n\nBMW：官方 BMW 2016 媒体资料说明其现行数字命名体系于1972年随5系推出，首位数字代表车系，后两位按发动机标识具体车型；因此只对 1/2/3/4/5/6 Series 记录该数字车系规则，不给数字附加词义，也不将1972年后的规则倒推到更早的 BMW 328、502（两者仅标记已审核）。来源：https://www.press.bmwgroup.com/switzerland/article/attachment/T0257862DE/354520。\n\nBentley：官方历史资料明确说明 Arnage 取名自勒芒赛道弯角、Brooklands 取名自曾创造纪录的倾斜赛道；Azure 名称让人联想到温暖气候与蓝天；Flying Spur 得名于 Mulliner 管理者 Arthur Talbot Johnstone 家族苏格兰纹章中的马刺；Continental GT 的 Continental 呼应其跨越欧洲大陆的长途旅行定位。对 Continental GTC 只记录共用的 Continental 部分，并明确不声称解释 GTC 字母。来源：https://www.bentleymotors.com/en/about-bentley/history-and-heritage.html；https://www.bentleymedia.com/attachment/ba36fe4e-82e6-476b-964e-c387ca40bc19；https://www.bentleymedia.com/en/flying-spur-hybrid-beverly-hills/content-hub；https://www.bentleymedia.com/en/newsitem/1585-the-new-continental-gt-is-coming。Turbo R 的 Bentley 官方资料提到“Roadholding”曾被提出为 R 的含义，但同时说从未正式确认，因此仅标记已审核。\n\nLincoln：查阅 Lincoln/Ford 官方车型史与命名策略资料。官方资料确认 Lincoln 曾终止 MK 字母命名策略、转向实际名称，但没有说明 MKC/MKS/MKT/MKX/MKZ 中 MK 或末字母的确切含义；Zephyr 的官方资料讲流线造型及西风意象，没有直说该词就是该车型命名由来；Continental 的资料讲 Edsel 的欧洲旅行如何启发设计，并未直接解释车型名来源；Lincoln Z、Town Car 资料也未给出正式命名说明。故9款全只标记已审核，不推断。参考：https://media.lincoln.com/content/dam/lincolnmedia/fmea/2022/02/16/Get%20to%20Know%20Your%20Lincoln_ENG_PRL.pdf；https://corporate.ford.com/articles/history/edsel-ford-and-the-lincoln-dna.html；https://www.lincoln.com.cn/about/press-release/article-2022-4-6/；https://www.lincoln.com/luxury-cars/town-car/。\n\nInfiniti：查阅 Infiniti 官方旧车/车型资料及2012年新命名策略。该策略解释2014起新体系中轿车/双门车使用Q、跨界/SUV使用QX、两位数字表示品牌序位；它不解释本批早期 EX/FX/G/JX/M/QX4，也不能稳妥套用于中国专属 ESQ、Q30，故8款全只标记已审核。官方资料：https://usa.infinitinews.com/en-US/releases/release-c8586b123c614e4785228c3b1927477d-infiniti-announces-new-naming-strategy；https://usa.infinitinews.com/en-US/channels/infiniti-corporate-news-us-news。未把第三方词源、车型特性、数字猜测或设计灵感当作正式车名释义。"
+}

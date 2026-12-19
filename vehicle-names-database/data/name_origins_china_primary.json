@@ -1,0 +1,173 @@
+{
+  "models": [
+    {
+      "id": "model:wuling:bingo",
+      "summary": {
+        "en": "Wuling says 缤果 (Bingo) was inspired by the wish to make life more flavorful and colorful. This explains the Chinese name 缤果.",
+        "zh-CN": "五菱官方称，“缤果”命名灵感源于“让生活有滋有味”的愿景，寓意点亮缤纷多彩的生活。",
+        "zh-TW": "五菱官方表示，「繽果」命名靈感源自「讓生活有滋有味」的願景，寓意點亮繽紛多彩的生活。",
+        "ja": "五菱によると、中国語名「缤果」は「暮らしを豊かで彩りあるものに」という願いに着想を得ており、彩り豊かな生活を照らすことを表しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大空间五门纯电车五菱缤果正式亮相",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2023/Feb/0207-wuling.html"
+    },
+    {
+      "id": "model:wuling:plus",
+      "summary": {
+        "en": "Wuling says the 缤果 (Bingo) name was inspired by the wish to make life more flavorful and colorful. The source explains 缤果, not the PLUS suffix.",
+        "zh-CN": "五菱官方称，“缤果”命名灵感源于“让生活有滋有味”的愿景，寓意点亮缤纷多彩的生活；来源未解释“PLUS”。",
+        "zh-TW": "五菱官方表示，「繽果」命名靈感源自「讓生活有滋有味」的願景，寓意點亮繽紛多彩的生活；來源未解釋「PLUS」。",
+        "ja": "五菱によると、中国語名「缤果」は、暮らしを豊かで彩りあるものにしたいという願いに由来します。出典は「缤果」のみを説明し、「PLUS」の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大空间五门纯电车五菱缤果正式亮相",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2023/Feb/0207-wuling.html"
+    },
+    {
+      "id": "model:wuling:pro-2",
+      "summary": {
+        "en": "Wuling says the 缤果 (Bingo) name was inspired by the wish to make life more flavorful and colorful. The source explains 缤果, not the Pro suffix.",
+        "zh-CN": "五菱官方称，“缤果”命名灵感源于“让生活有滋有味”的愿景，寓意点亮缤纷多彩的生活；来源未解释“Pro”。",
+        "zh-TW": "五菱官方表示，「繽果」命名靈感源自「讓生活有滋有味」的願景，寓意點亮繽紛多彩的生活；來源未解釋「Pro」。",
+        "ja": "五菱によると、中国語名「缤果」は、暮らしを豊かで彩りあるものにしたいという願いに由来します。出典は「缤果」のみを説明し、「Pro」の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大空间五门纯电车五菱缤果正式亮相",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2023/Feb/0207-wuling.html"
+    },
+    {
+      "id": "model:wuling:wuling-s-2",
+      "summary": {
+        "en": "Wuling says the 缤果 (Bingo) name was inspired by the wish to make life more flavorful and colorful. The source explains 缤果, not the S suffix.",
+        "zh-CN": "五菱官方称，“缤果”命名灵感源于“让生活有滋有味”的愿景，寓意点亮缤纷多彩的生活；来源未解释“S”。",
+        "zh-TW": "五菱官方表示，「繽果」命名靈感源自「讓生活有滋有味」的願景，寓意點亮繽紛多彩的生活；來源未解釋「S」。",
+        "ja": "五菱によると、中国語名「缤果」は、暮らしを豊かで彩りあるものにしたいという願いに由来します。出典は「缤果」のみを説明し、「S」の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大空间五门纯电车五菱缤果正式亮相",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2023/Feb/0207-wuling.html"
+    },
+    {
+      "id": "model:wuling:xingchen",
+      "summary": {
+        "en": "Wuling says 星辰 (Xingchen, “stars”) evokes the wish to help young people realize the dream of reaching for the stars; it also expresses the global silver-badge brand's bright international ambitions.",
+        "zh-CN": "五菱官方称，“星辰”寓意为年轻人兑现“手可摘星辰”的出行愿景，也寄托了全球银标迈向全球化、熠熠生辉的期待。",
+        "zh-TW": "五菱官方表示，「星辰」寓意為年輕人實現「手可摘星辰」的出行願景，也寄託了全球銀標邁向全球化、熠熠生輝的期待。",
+        "ja": "五菱によると、中国語名「星辰」は、若者が「星に手が届く」ような移動の夢をかなえることを表し、グローバル銀標ブランドの国際展開への願いも込めています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "五菱品牌强势登陆上海车展，新车震撼首秀！",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2021/Apr/0419-wuling.html"
+    },
+    {
+      "id": "model:wuling:xingchi",
+      "summary": {
+        "en": "Wuling says 星驰 (Xingchi) was named from people's hopes and anticipation for life's firsts; the name expresses Wuling's wish to accompany drivers through more first experiences.",
+        "zh-CN": "五菱官方称，“星驰”的命名灵感源于人们对人生每个“第一次”的期待与憧憬，寄托了陪伴用户探索更多可能的愿望。",
+        "zh-TW": "五菱官方表示，「星馳」的命名靈感源自人們對人生每個「第一次」的期待與憧憬，寄託了陪伴用戶探索更多可能的願望。",
+        "ja": "五菱によると、「星驰」は人生のさまざまな「初めて」に対する期待や憧れに着想を得た名前で、多くの初体験に寄り添いたいという願いを込めています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "首款年轻力座驾来袭！五菱银标新车“星驰”正式曝光",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2022/Sept/0902-wuling.html"
+    },
+    {
+      "id": "model:great-wall:jolion",
+      "summary": {
+        "en": "GWM says the overseas name JOLION carries the Chinese meaning “乐狮” (“joyful lion”). This explains the Latin-script export name, not the domestic Chinese name 初恋.",
+        "zh-CN": "长城官方称，哈弗初恋的海外名称 JOLION 中文寓意为“乐狮”；该说明针对拉丁字母名称 JOLION，不解释中文名“初恋”。",
+        "zh-TW": "長城官方表示，哈弗初戀的海外名稱 JOLION 中文寓意為「樂獅」；此說明針對拉丁字母名稱 JOLION，不解釋中文名「初戀」。",
+        "ja": "長城汽車によると、海外名「JOLION」には中国語で「楽しい獅子」という意味が込められています。この説明はラテン文字の海外名を対象としており、中国国内名「初恋」の由来ではありません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "source_title": "哈弗初恋正式公布海外命名 英文名JOLION再出圈",
+      "source_url": "https://res.gwm.com.cn/2021/04/19/%E5%93%88%E5%BC%97%E5%88%9D%E6%81%8B%E6%AD%A3%E5%BC%8F%E5%85%AC%E5%B8%83%E6%B5%B7%E5%A4%96%E5%91%BD%E5%90%8D%E8%8B%B1%E6%96%87%E5%90%8DJOLION%E5%86%8D%E5%87%BA%E5%9C%88.pdf"
+    },
+    {
+      "id": "model:dongfeng:7b1659c0ba",
+      "summary": {
+        "en": "Dongfeng's history of the original Mengshi vehicle says a military official named it after the line from Liu Bang's “Song of the Great Wind”: “How can I find brave men to guard the four corners?”",
+        "zh-CN": "东风官方回顾称，尚未正式命名的“东风铁甲”在军用车辆展上被时任总装备部领导借刘邦《大风歌》中的“安得猛士兮守四方”定名为“猛士”。",
+        "zh-TW": "東風官方回顧稱，尚未正式命名的「東風鐵甲」在軍用車輛展上被時任總裝備部領導借劉邦《大風歌》中的「安得猛士兮守四方」定名為「猛士」。",
+        "ja": "東風の公式沿革によると、正式名称のなかった「東風鉄甲」は軍用車両展示会で、劉邦の「大風歌」にある「安得猛士兮守四方（四方を守る勇士を得られないものか）」にちなみ「猛士」と名付けられました。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "保家卫国看“猛士”",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20191003_1157.html"
+    },
+    {
+      "id": "model:dongfeng:m50",
+      "summary": {
+        "en": "Dongfeng traces the shared name component 猛士 to a military official's reference to Liu Bang's “Song of the Great Wind,” specifically the line about brave men guarding the four corners. The source does not explain M50.",
+        "zh-CN": "东风官方将“猛士”之名追溯至军用车辆展上引用刘邦《大风歌》“安得猛士兮守四方”定名的故事；该来源未解释“M50”。",
+        "zh-TW": "東風官方將「猛士」之名追溯至軍用車輛展上引用劉邦《大風歌》「安得猛士兮守四方」定名的故事；此來源未解釋「M50」。",
+        "ja": "東風の公式沿革は、名称の共通部分「猛士」を、軍用車両展示会で劉邦の「大風歌」の「安得猛士兮守四方」にちなみ名付けられた故事に結び付けています。M50の意味は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "保家卫国看“猛士”",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20191003_1157.html"
+    },
+    {
+      "id": "model:dongfeng:767d133101",
+      "summary": {
+        "en": "Dongfeng says the Chinese name 帕拉索 was inspired by Mount Parnassus in Greek mythology, described as a sacred mountain associated with heroes; the source does not explain the separate English spelling.",
+        "zh-CN": "东风官方称，帕拉索的命名灵感源于古希腊神话中的帕纳索斯山；该山被描述为圣山、英雄之山，寓意新车品质出众。",
+        "zh-TW": "東風官方表示，帕拉索的命名靈感源自古希臘神話中的帕納索斯山；該山被描述為聖山、英雄之山，寓意新車品質出眾。",
+        "ja": "東風によると、中国語名「帕拉索」はギリシャ神話のパルナッソス山に着想を得ています。同山は聖なる英雄の山とされ、新車の優れた品質を表すと説明されています。英語表記の由来は別途説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "刷新“多用途乘用车”定义 郑州日产帕拉索即将上市",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20201029_1113.html"
+    },
+    {
+      "id": "model:voyah:passion",
+      "summary": {
+        "en": "Voyah says the Chinese name 追光 (“pursue the light”) honors people who pursue what they love and expresses the brand's aspirations for progress in the auto industry, daily life, design, and technology.",
+        "zh-CN": "岚图官方解释，“追光”既致敬追逐内心热爱的追光者，也寄托了对汽车强国、美好生活、品牌设计与科技引领之光的追求。",
+        "zh-TW": "嵐圖官方解釋，「追光」既致敬追逐內心熱愛的追光者，也寄託了對汽車強國、美好生活、品牌設計與科技引領之光的追求。",
+        "ja": "岚図によると、中国語名「追光」は、心から愛するものを追う人々への敬意を表し、自動車産業、より良い暮らし、ブランドデザイン、技術を照らす光を追い求める決意も込めています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "春天里，东风人忙起来了",
+      "source_url": "https://dfgh.dfmc.com.cn/zx/mbjj/9890.htm"
+    },
+    {
+      "id": "model:dongfeng:e-007",
+      "summary": {
+        "en": "In an official interview about the eπ concept, Dongfeng explains e as “electronic” and the mathematical constant e, while π is the circle ratio and represents infinity. This explains the eπ prefix, not 007.",
+        "zh-CN": "东风官方访谈解释，eπ中的“e”既指电子，也指自然常数；“π”指圆周率并象征无限，寓意在无限循环中持续升级。该解释不涉及“007”。",
+        "zh-TW": "東風官方訪談解釋，eπ中的「e」既指電子，也指自然常數；「π」指圓周率並象徵無限，寓意在無限循環中持續升級。此解釋不涉及「007」。",
+        "ja": "東風の公式インタビューによると、eπの「e」は電子と数学定数eを、「π」は円周率と無限を表し、反復の中で進化し続けることを意味します。この説明はeπの部分のみで、007の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "东方风起 逐梦前行－竺延风接受媒体采访实录",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20210419_1114.html"
+    },
+    {
+      "id": "model:dongfeng:e-008",
+      "summary": {
+        "en": "In an official interview about the eπ concept, Dongfeng explains e as “electronic” and the mathematical constant e, while π is the circle ratio and represents infinity. This explains the eπ prefix, not 008.",
+        "zh-CN": "东风官方访谈解释，eπ中的“e”既指电子，也指自然常数；“π”指圆周率并象征无限，寓意在无限循环中持续升级。该解释不涉及“008”。",
+        "zh-TW": "東風官方訪談解釋，eπ中的「e」既指電子，也指自然常數；「π」指圓周率並象徵無限，寓意在無限循環中持續升級。此解釋不涉及「008」。",
+        "ja": "東風の公式インタビューによると、eπの「e」は電子と数学定数eを、「π」は円周率と無限を表し、反復の中で進化し続けることを意味します。この説明はeπの部分のみで、008の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "东方风起 逐梦前行－竺延风接受媒体采访实录",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20210419_1114.html"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "models": [
+    {
+      "id": "model:maserati:granturismo",
+      "canonical_name_column": "en",
+      "canonical_name_form": "GranTurismo",
+      "explained_name_form": "GranTurismo",
+      "summary": {
+        "en": "Maserati describes GranTurismo as its Italian-style high-performance touring concept, combining long-distance comfort with sporting performance.",
+        "zh-CN": "玛莎拉蒂将 GranTurismo 解释为意式长途旅行车理念：兼顾长途舒适与运动性能。",
+        "zh-TW": "瑪莎拉蒂將 GranTurismo 解釋為義式長途旅行車理念：兼顧長途舒適與運動性能。",
+        "ja": "マセラティはGranTurismoを、長距離の快適性とスポーツ性能を両立するイタリア流のツーリング思想として説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "The All-new GranTurismo takes to the streets",
+      "source_url": "https://www.maserati.com/us/en/news/the-all-new-granturismo-takes-to-the-streets"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:luxgen:7-mpv",
+    "model:luxgen:7-suv",
+    "model:luxgen:s3",
+    "model:luxgen:s5",
+    "model:luxgen:u5-suv",
+    "model:luxgen:u6-suv",
+    "model:maserati:3200-gt",
+    "model:maserati:biturbo",
+    "model:maserati:coupe",
+    "model:maserati:grancabrio",
+    "model:maserati:granturismo",
+    "model:maserati:spyder",
+    "model:mini:aceman",
+    "model:mini:clubman",
+    "model:mini:coupe",
+    "model:mini:paceman",
+    "model:mini:roadster",
+    "model:polestar:polestar-1",
+    "model:polestar:polestar-2",
+    "model:polestar:polestar-3",
+    "model:polestar:polestar-4",
+    "model:polestar:polestar-5"
+  ],
+  "review_note": "2026-10-19：按 VehicleName 主车型 models.list 与既有主车型释义、全部 name_origins sidecar 精确求差，逐款复核本批 Luxgen、Maserati、MINI、Polestar 共 22 款。仅对 GranTurismo 收录简释：玛莎拉蒂官方将 GranTurismo 作为意式长途旅行车理念解释，强调高性能与长途舒适并重：https://www.maserati.com/us/en/news/the-all-new-granturismo-takes-to-the-streets 。其余 Maserati 名称仅在官方资料中确认车型、车身形式或技术配置，未将这些内容擅自当作正式车名词源。Luxgen 官方/台湾精品资料能确认各车型名称与产品信息，但未解释本批数字或字母的命名由来；例如 U5 官方资料只介绍车辆配置：https://www.taiwanexcellence.org/tw/award/product/41643 。MINI 官方新闻稿确认 Clubman 作为衍生车型名称及其车身定位，但未说明 Clubman、Aceman、Coupé、Paceman、Roadster 的词源：https://www.press.bmwgroup.com/united-kingdom/article/detail/T0014592EN_GB/new-mini-claims-clubman-name?language=en_GB 。Polestar 官方说明品牌名 Polestar 的寓意及各数字车型的发布时间，但未解释本批各车型编号的正式命名来源：https://www.polestar.com/global/news/journal-1/ 。未把普通词义、车身形式、品牌名含义或数字顺序推断为车型车名释义。"
+}

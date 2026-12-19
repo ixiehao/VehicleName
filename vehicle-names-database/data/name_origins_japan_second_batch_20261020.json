@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:nissan:terra",
+      "summary": {
+        "en": "Nissan says the name “Terra” derives from the Latin word for Earth.",
+        "zh-CN": "日产官方称，车名“Terra”源自拉丁语中意为“地球”的词。",
+        "zh-TW": "日產官方表示，車名「Terra」源自拉丁語中意為「地球」的詞。",
+        "ja": "日産によると、車名「Terra」は「地球」を意味するラテン語に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Nissan brings new Terra SUV to South East Asia",
+      "source_url": "https://global.nissannews.com/en/releases/nissan-brings-new-terra-suv-to-south-east-asia",
+      "canonical_name_column": "en",
+      "explained_name_form": "Terra"
+    }
+  ]
+}

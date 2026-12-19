@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:toyota-e-2",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Toyota calls its EV technology “E进擎,” extending its “双擎” naming family.",
+        "zh-CN": "丰田将 EV 技术称作“E进擎”，延续“双擎”系列的命名。",
+        "zh-TW": "豐田將 EV 技術稱為「E進擎」，延續「雙擎」系列的命名。",
+        "ja": "トヨタはEV技術を「E進擎」と名付け、「双擎」に続く名称と説明しています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "全球首发丰田量产纯电动车型C-HR EV/奕泽 E进擎和雷克萨斯UX 300e正式上市",
+      "source_url": "https://www.toyota.com.cn/mediacenter/show.php?newsid=5155"
+    }
+  ]
+}

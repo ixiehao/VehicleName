@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:dodge:dart",
+      "explained_name_form": "Dart",
+      "summary": {
+        "en": "For the 2013 revival, Dodge said it chose the historic Dart name after consumer research: younger respondents associated it with a streamlined, aerodynamic object, while the revived name also honored Dodge's past. This explains the 2013 choice, not the original 1960 naming.",
+        "zh-CN": "针对 2013 年复用 Dart 之名，Dodge 表示曾进行消费者调研：较年轻的受访者认为 Dart 让人联想到流线、空气动力学的物体；复用旧名也寄托了对品牌历史的致敬。此说明仅针对 2013 年的命名选择，不代表 1960 年首次命名的由来。",
+        "zh-TW": "針對 2013 年重新啟用 Dart 之名，Dodge 表示曾進行消費者調查：較年輕的受訪者認為 Dart 令人聯想到流線、具空氣動力學的物體；重新啟用舊名也寄託了對品牌歷史的致敬。此說明僅針對 2013 年的命名選擇，不代表 1960 年首次命名的由來。",
+        "ja": "2013年のDart復活に際し、Dodgeは消費者調査を行ったと説明しています。若い回答者はDartから流線形で空力的な物体を連想し、旧名の再使用にはブランドの歴史を称える意図もありました。これは2013年の選定理由であり、1960年の初命名の由来ではありません。"
+      },
+      "source_language": "fr-CA",
+      "source_title": "Chrysler Canada : Dodge pige dans son riche passé pour baptiser sa nouvelle compacte, la toute nouvelle Dodge Dart 2013",
+      "source_url": "https://www.fcapresskit.ca/2012/data/productinfo_dart/contents/Press-Releases/Francais/2013_DG_Dart_History_CANADA_Final_fr.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:dodge:hornet",
+      "explained_name_form": "Hornet",
+      "summary": {
+        "en": "For the 2023 Dodge Hornet, Stellantis says the name revives one used for the Hudson Hornet in the 1940s and for a Dodge concept in 2006; it does not explain the name's original etymology.",
+        "zh-CN": "Stellantis 表示，2023 款 Dodge Hornet 复用了曾用于 1940 年代 Hudson Hornet、以及 2006 年 Dodge 概念车的名称；官方没有说明 Hornet 一名最初的词源。",
+        "zh-TW": "Stellantis 表示，2023 年式 Dodge Hornet 重新啟用了曾用於 1940 年代 Hudson Hornet，以及 2006 年 Dodge 概念車的名稱；官方沒有說明 Hornet 一名最初的詞源。",
+        "ja": "Stellantisによると、2023年型Dodge Hornetは、1940年代のHudson Hornetと2006年のDodgeコンセプトカーに使われた名称を再び採用しました。Hornetという語の最初の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The Hive Has Arrived: All-new 2023 Dodge Hornet Unlocks Gateway to Dodge Muscle, Offers Quickest, Fastest, Most Powerful Compact Utility Vehicle Under $30,000",
+      "source_url": "https://blog.stellantisnorthamerica.com/2022/08/16/the-hive-has-arrived-all-new-2023-dodge-hornet-unlocks-gateway-to-dodge-muscle-offers-quickest-fastest-most-powerful-compact-utility-vehicle-under-30000/",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:dodge:avenger",
+    "model:dodge:challenger",
+    "model:dodge:charger",
+    "model:dodge:dart",
+    "model:dodge:durango",
+    "model:dodge:grand-caravan",
+    "model:dodge:hornet",
+    "model:dodge:journey",
+    "model:dodge:magnum",
+    "model:dodge:neon",
+    "model:dodge:viper"
+  ],
+  "review_note": "2026-10-19：根据当前 data/models/*.json（排除 cross_market.json 别名）与 dist/vehicle-names-database.json 的 models.list 精确重算，Dodge 主车型均为 11 个且两处 ID 集合完全一致。与全部 data/name_origins*.json 的 origins ID 及 reviewed_model_ids 求差后，本批目标为上述 11 个 ID，新增清单与目标集合完全相等。只检索 Dodge、Chrysler Canada 与 Stellantis 官方来源。Chrysler Canada 官方新闻稿解释 2013 年重启 Dart 名称的消费者调研和品牌传承考量，但没有说明 1960 年原始命名由来：https://www.fcapresskit.ca/2012/data/productinfo_dart/contents/Press-Releases/Francais/2013_DG_Dart_History_CANADA_Final_fr.pdf。Stellantis 官方说明 2023 Hornet 名称沿用了 1940 年代 Hudson Hornet 和 2006 年 Dodge 概念车的名称，但未给出该词的最初词源：https://blog.stellantisnorthamerica.com/2022/08/16/the-hive-has-arrived-all-new-2023-dodge-hornet-unlocks-gateway-to-dodge-muscle-offers-quickest-fastest-most-powerful-compact-utility-vehicle-under-30000/。Dodge 官方品牌历史与车型资料提及 Avenger、Challenger、Charger、Durango、Grand Caravan、Journey、Magnum、Neon、Viper 的车型沿革/产品信息，但没有找到对这些名称来源的直接说明；例如：https://blog.stellantisnorthamerica.com/2023/08/03/history-of-the-dodge-brand/。未将普通词义、动物/地名联想、车型特点或第三方推测当作命名解释。"
+}

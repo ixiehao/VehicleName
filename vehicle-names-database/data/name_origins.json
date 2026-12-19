@@ -3,10 +3,10 @@
     {
       "id": "model:suzuki:alto",
       "summary": {
-        "en": "Alto is Italian for “high” or “excellent.”",
-        "zh-CN": "意大利语，意为“高、优秀”。",
-        "zh-TW": "義大利語，意為「高、優秀」。",
-        "ja": "イタリア語で「高い」「優れた」という意味。"
+        "en": "Suzuki says Alto is Italian for “outstanding” or “excellent.”",
+        "zh-CN": "铃木称，Alto 在意大利语中意为“出众、优秀”。",
+        "zh-TW": "鈴木稱，Alto 在義大利語中意為「出眾、優秀」。",
+        "ja": "スズキによると、Altoはイタリア語で「秀でた」「優れた」という意味。"
       },
       "source_language": "ja",
       "source_title": "スズキ四輪車 車名の由来",
@@ -76,7 +76,7 @@
       "source_language": "ja",
       "source_title": "スズキ四輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja"
     },
     {
       "id": "model:suzuki:jimny",
@@ -288,6 +288,7 @@
     },
     {
       "id": "model:suzuki:kizashi",
+      "explained_name_form": "兆し",
       "summary": {
         "en": "From the Japanese word “kizashi” (兆し), meaning a sign or portent of change.",
         "zh-CN": "来自日语“兆し”，意为征兆，寄托迎来变化与进化之意。",
@@ -297,7 +298,8 @@
       "source_language": "ja",
       "source_title": "スズキ四輪車 車名の由来",
       "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
-      "canonical_name_column": "en"
+      "canonical_name_column": "ja",
+      "canonical_name_form": "キザシ"
     },
     {
       "id": "model:suzuki:swift",

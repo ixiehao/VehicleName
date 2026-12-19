@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:s-cross-global",
+      "summary": {
+        "en": "Suzuki says “S-CROSS” is a “Smart Crossover” sub-name for the SX4, identifying it as a new crossover model.",
+        "zh-CN": "铃木将“S-CROSS”解释为“Smart Crossover”（智慧跨界）的副名称，用来体现新款跨界车定位。",
+        "zh-TW": "鈴木將「S-CROSS」解釋為「Smart Crossover」（智慧跨界）的副名稱，用來呈現新款跨界車定位。",
+        "ja": "スズキは「S-CROSS」を「Smart Crossover」を意味するサブネームと説明し、新しいクロスオーバー車であることを表しています。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "id": "model:opel:karl",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Karl",
+      "explained_name_form": "Karl",
+      "summary": {
+        "en": "Opel says Karl honours one of founder Adam Opel’s sons; the name also reflects its brand values.",
+        "zh-CN": "欧宝官方称，Karl 以创始人 Adam Opel 的一位儿子命名，也体现了品牌价值观。",
+        "zh-TW": "歐寶官方表示，Karl 以創辦人 Adam Opel 的一位兒子命名，也體現品牌價值。",
+        "ja": "オペル公式によると、Karlは創業者Adam Opelの息子の一人にちなみ、ブランド価値も表す名前です。"
+      },
+      "source_language": "de",
+      "source_title": "Der neue Kleine mit dem großen Namen: Opel präsentiert den Karl",
+      "source_url": "https://www.presseportal.de/pm/59486/2828003"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:opel:adam",
+    "model:opel:combo",
+    "model:opel:karl",
+    "model:opel:meriva",
+    "model:opel:vivaro",
+    "model:opel:zafira",
+    "model:opel:zafira-life"
+  ],
+  "review_note": "2026-10-19：按当前主车型与全部既有名称释义 sidecar 精确求差，逐项复核 7 款 Opel 车型。Opel Automobile GmbH 发布的官方新闻稿明确称，Karl 是对创始人 Adam Opel 一位儿子的致敬，并说这个名字也体现德国、感性、亲和等品牌价值：https://www.presseportal.de/pm/59486/2828003 。对 ADAM、Combo、Meriva、Vivaro、Zafira 与 Zafira Life，查阅了 Opel/Stellantis 官方品牌史、车型资料及旧版官方媒体资料；没有找到对这些车型正式名称来源的明确说明。ADAM 的官方宣传资料提到创始人 Adam Opel，但没有直接表述车名以他命名；未据此推断。Zafira 与 Meriva 的常见词源说法也未在本批找到制造商官方直接依据，因此不录入。"
+}

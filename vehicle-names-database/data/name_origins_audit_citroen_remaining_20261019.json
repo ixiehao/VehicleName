@@ -1,0 +1,47 @@
+{
+  "models": [
+    {
+      "id": "model:citroen:citroen-cx",
+      "canonical_name_column": "en",
+      "explained_name_form": "CX",
+      "summary": {
+        "en": "Stellantis says the Citroën CX’s name comes from its aerodynamic coefficient, given as 0.35. This explains “CX” only.",
+        "zh-CN": "Stellantis 官方称，雪铁龙 CX 之名源自其 0.35 的空气动力系数。此释义仅对应“CX”。",
+        "zh-TW": "Stellantis 官方稱，雪鐵龍 CX 之名源自其 0.35 的空氣動力係數。此釋義僅對應「CX」。",
+        "ja": "Stellantis公式によると、Citroën CXの名称は空力係数0.35に由来します。この説明は「CX」のみを対象としています。"
+      },
+      "source_language": "es",
+      "source_title": "Stellantis, marcas icónicas con modelos icónicos fabricados en España",
+      "source_url": "https://www.media.stellantis.com/es-es/corporate/press/stellantis-marcas-iconicas-con-modelos-iconicos-fabricados-en-espana"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:citroen:b810516d3a",
+    "model:citroen:berlingo",
+    "model:citroen:c-crosser",
+    "model:citroen:c-quatre",
+    "model:citroen:c-zero",
+    "model:citroen:c2",
+    "model:citroen:c3",
+    "model:citroen:c3-aircross",
+    "model:citroen:c3-xr",
+    "model:citroen:c3l",
+    "model:citroen:c4",
+    "model:citroen:c4-aircross-2",
+    "model:citroen:c4-cactus-2",
+    "model:citroen:c4-l",
+    "model:citroen:c4-quatre",
+    "model:citroen:c4-x",
+    "model:citroen:c5",
+    "model:citroen:c5-aircross",
+    "model:citroen:c6",
+    "model:citroen:c8",
+    "model:citroen:citroen-bx",
+    "model:citroen:citroen-c1",
+    "model:citroen:d38fbabf1f",
+    "model:citroen:elysee",
+    "model:citroen:jumpy",
+    "model:citroen:xsara"
+  ],
+  "review_note": "2026-10-19：以当前 dist/vehicle-names-database.json 和全部 data/name_origins*.json 重新求差，精确审查 27 款当时尚无 name_origin 且未审查的 Citroën 车型；本文件中 CX 有 1 条符合标准的官方释义，另 26 款记入 reviewed_model_ids，两组并集与目标集合完全相等且无重复。Stellantis Media 西班牙官方稿明确称 CX 名称来自其 0.35 的空气动力系数；仅解释 CX，不把其他车型的空气动力数据或字母编号推广为命名来源。其余车型在 Citroën/Stellantis Media、Citroën 官方车型/历史资料，以及东风汽车集团公开资料中均按严格标准审查；未将普通词义、品牌历史、车身/级别定位、字母数字命名惯例或宣传文案当作车名由来。近似线索均排除：C-Zero 官方材料提到零燃油、零二氧化碳与零噪声，但没有明确说这些是名称的命名来源；Berlingo 官方资料称其名称后来成为该细分市场的代名词，却未解释最初命名；C4 Aircross、C3-XR、C-Quatre 等官方稿只说明车型定位、市场衍生关系或产品特点。东风官方文章将富康称为“充满希冀的名字”，并关联家庭购车梦想与“小康”生活，但未明确说明命名构词或确切来源，因此仅记为 reviewed-no-origin；未采用非官方媒体关于“富康”字义/命名背景的转述。凯旋/C-Triomphe 的普通词义及开发定位也未找到 OEM 的明确命名解释。主要核查入口：Stellantis Media（https://www.media.stellantis.com/）、Citroën 官方网站（https://www.citroen.com/）、东风雪铁龙官网（https://www.dongfeng-citroen.com.cn/）、东风汽车集团关于富康的官方历史稿（https://www.dfmc.com.cn/news/company/news_20210701_1028.html）。"
+}

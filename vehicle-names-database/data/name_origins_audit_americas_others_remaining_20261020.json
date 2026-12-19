@@ -1,0 +1,80 @@
+{
+  "models": [
+    {
+      "id": "model:voyah:free",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "岚图FREE",
+      "explained_name_form": "FREE",
+      "summary": {
+        "en": "Dongfeng says the “Free” part of the iFree concept’s name expressed a vision of freedom and exploration; the concept preceded the production Voyah Free.",
+        "zh-CN": "东风称，岚图 iFree 概念车名称中的“Free”表达自由随心的愿景；该概念车先于量产岚图 FREE 发布。",
+        "zh-TW": "東風稱，岚圖 iFree 概念車名稱中的「Free」表達自由隨心的願景；該概念車先於量產岚圖 FREE 發布。",
+        "ja": "東風によると、iFreeコンセプトの名称に含まれる「Free」は自由な探索への願いを表します。このコンセプトカーは量産Voyah Freeに先立って発表されました。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "岚图首款量产概念车iFree北京首发",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20200927_1021.html"
+    },
+    {
+      "id": "model:genesis:gv80-coupe",
+      "canonical_name_column": "en",
+      "canonical_name_form": "GV80 Coupe",
+      "explained_name_form": "V",
+      "summary": {
+        "en": "Genesis says the “V” in the GV80 marque represents the versatility of its SUVs; this explains that part of the GV80 Coupe designation.",
+        "zh-CN": "Genesis 官方称，GV80 名称中的“V”代表其 SUV 的多功能性；这解释了 GV80 Coupe 名称中的这一部分。",
+        "zh-TW": "Genesis 官方稱，GV80 名稱中的「V」代表其 SUV 的多功能性；這解釋了 GV80 Coupe 名稱中的這一部分。",
+        "ja": "Genesisによると、GV80の「V」はSUVの多用途性を表します。これはGV80 Coupeの名称の一部に当たります。"
+      },
+      "source_language": "en",
+      "source_title": "GENESIS SHARES IMAGES OF ITS FIRST SUV, GV80",
+      "source_url": "https://newsroom.genesis.com/genesis-shares-images-of-its-first-suv-gv80/"
+    },
+    {
+      "id": "model:skoda:elroq",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Elroq",
+      "explained_name_form": "Elroq",
+      "summary": {
+        "en": "Škoda says the name Elroq suggests the model’s role as an electric alternative to the conventional Karoq; the source gives no further literal etymology.",
+        "zh-CN": "Škoda 官方称，Elroq 这个名称暗示该车是传统燃油 Karoq 的电动替代车型；该来源未提供更具体的词源解释。",
+        "zh-TW": "Škoda 官方稱，Elroq 這個名稱暗示該車是傳統燃油 Karoq 的電動替代車型；該來源未提供更具體的詞源解釋。",
+        "ja": "Škodaによると、Elroqという名称は従来型Karoqの電動代替モデルという位置づけを示唆します。この資料はそれ以上の語源を説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Elroq and estate car. Explore future Škoda electric cars",
+      "source_url": "https://www.skoda-storyboard.com/en/skoda-world/innovation-and-technology/lets-explore-2023/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:alpine:a310",
+    "model:caterham:seven",
+    "model:dacia:logan",
+    "model:dacia:sandero",
+    "model:hummer:h1",
+    "model:hummer:h2",
+    "model:hummer:h3",
+    "model:jeep:grand-commander",
+    "model:jeep:liberty",
+    "model:jeep:patriot",
+    "model:jetta:va3",
+    "model:jetta:vs5",
+    "model:jetta:vs7",
+    "model:jetta:vs8",
+    "model:lancia:stratos",
+    "model:lancia:thema",
+    "model:lucid:air",
+    "model:lucid:gravity",
+    "model:maybach:57-62",
+    "model:maybach:gls",
+    "model:maybach:s-class",
+    "model:mercury:cougar",
+    "model:mercury:grand-marquis",
+    "model:mercury:mountaineer",
+    "model:rivian:r1s",
+    "model:rivian:r1t",
+    "model:rivian:r2",
+    "model:voyah:zhiyin"
+  ],
+  "review_note": "2026-10-20：按当前 dist/vehicle-names-database.json 的 models.list 与全部 data/name_origins*.json 精确求差，复核本批 Jetta、Hummer、Jeep、Maybach、Mercury、Rivian、Lucid、Voyah、Dacia、Lancia、Alpine、Caterham、Škoda、Genesis 共31款。仅收录3条厂商直接支持的名称说明：东风官方说明 iFree 概念车名中的 Free 表达自由随心的愿景，该概念车先于量产岚图FREE发布（https://www.dfmc.com.cn/news/company/news_20200927_1021.html；量产车与概念车先后关系：https://www.dfmc.com.cn/news/company/news_20220215_1206.html）；Genesis 官方说明 GV80 中的 V 代表 versatility（https://newsroom.genesis.com/genesis-shares-images-of-its-first-suv-gv80/）；Škoda 官方称 Elroq 之名暗示其作为 Karoq 电动替代车型的定位，未进一步说明词素词源（https://www.skoda-storyboard.com/en/skoda-world/innovation-and-technology/lets-explore-2023/）。其余28款均查阅品牌/厂商官方车型或历史资料，未找到直接解释这些车型名称由来的内容：Jetta（https://www.volkswagen-group.com/en/press-releases/jetta-successfully-offers-entry-level-individual-mobility-in-china-16682）；Hummer（https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2026/jul/0715-gmc-celebrates-25-years-hummer.html）；Jeep（https://www.media.stellantis.com/uk-en/jeep/press/jeep-brand-broadens-vehicle-lineup-with-three-new-models、https://www.media.stellantis.com/uk-en/jeep/press/new-jeep-wrangler-4xe-joins-renegade-and-compass-4xe-models-in-brand-s-global-electric-vehicle-lineup）；Maybach（https://media.mercedes-benz.com/article/08562e56-d477-4fc4-8f64-7a616cf18189）；Mercury（https://corporate.ford.com/articles/history/history-of-the-mercury-brand/）；Rivian（https://rivian.com/stories/2027-r1s-r1t-updates?locale=en、https://rivian.com/r2）；Lucid（https://lucidmotors.com/stories/introducing-lucid-gravity）；Voyah Zhiyin（https://www.dfmc.com.cn/news/company/news_20240827_1023.html）；Dacia（https://media.dacia.com/all-new-sandero-sandero-stepway-and-logan-essential-modern-three-times-better/?lang=eng）；Lancia（https://www.media.stellantis.com/em-en/lancia/press/the-journey-towards-the-lancia-design-day-the-brutal-design-of-stratos-rally-037-and-delta）；Alpine（https://www.media.alpinecars.com/alpine-passion-through-the-years-at-retromobile/?lang=eng）；Caterham（https://caterhamcars.com/en/about）。没有把普通词义、产品定位、车身形式、编号、概念车设计渊源或品牌名含义推作车型词源。"
+}

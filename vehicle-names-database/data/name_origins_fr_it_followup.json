@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:peugeot:208",
+      "summary": {
+        "en": "Peugeot says 8 is the suffix used for its contemporary model names, including the 208.",
+        "zh-CN": "标致解释 9X8 名称时称，8 是其当时现代车型名称采用的后缀；208 也属此列。",
+        "zh-TW": "標緻解釋 9X8 名稱時表示，8 是其當時現代車型名稱採用的後綴；208 也屬此列。",
+        "ja": "プジョーによると、8は当時の現行モデル名に使われる語尾で、208もその一例です。"
+      },
+      "source_language": "en",
+      "source_title": "New PEUGEOT 9X8 Hypercar – Designed to race",
+      "source_url": "https://www.media.stellantis.com/em-en/peugeot/press/new-peugeot-9x8-hypercar-designed-to-race-1632576994",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:308",
+      "summary": {
+        "en": "Peugeot says 8 is the suffix used for its contemporary model names, including the 308.",
+        "zh-CN": "标致解释 9X8 名称时称，8 是其当时现代车型名称采用的后缀；308 也属此列。",
+        "zh-TW": "標緻解釋 9X8 名稱時表示，8 是其當時現代車型名稱採用的後綴；308 也屬此列。",
+        "ja": "プジョーによると、8は当時の現行モデル名に使われる語尾で、308もその一例です。"
+      },
+      "source_language": "en",
+      "source_title": "New PEUGEOT 9X8 Hypercar – Designed to race",
+      "source_url": "https://www.media.stellantis.com/em-en/peugeot/press/new-peugeot-9x8-hypercar-designed-to-race-1632576994",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:508",
+      "summary": {
+        "en": "Peugeot says 8 is the suffix used for its contemporary model names, including the 508.",
+        "zh-CN": "标致解释 9X8 名称时称，8 是其当时现代车型名称采用的后缀；508 也属此列。",
+        "zh-TW": "標緻解釋 9X8 名稱時表示，8 是其當時現代車型名稱採用的後綴；508 也屬此列。",
+        "ja": "プジョーによると、8は当時の現行モデル名に使われる語尾で、508もその一例です。"
+      },
+      "source_language": "en",
+      "source_title": "New PEUGEOT 9X8 Hypercar – Designed to race",
+      "source_url": "https://www.media.stellantis.com/em-en/peugeot/press/new-peugeot-9x8-hypercar-designed-to-race-1632576994",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:5008",
+      "summary": {
+        "en": "Peugeot says 8 is the suffix used for its contemporary model names, including the 5008.",
+        "zh-CN": "标致解释 9X8 名称时称，8 是其当时现代车型名称采用的后缀；5008 也属此列。",
+        "zh-TW": "標緻解釋 9X8 名稱時表示，8 是其當時現代車型名稱採用的後綴；5008 也屬此列。",
+        "ja": "プジョーによると、8は当時の現行モデル名に使われる語尾で、5008もその一例です。"
+      },
+      "source_language": "en",
+      "source_title": "New PEUGEOT 9X8 Hypercar – Designed to race",
+      "source_url": "https://www.media.stellantis.com/em-en/peugeot/press/new-peugeot-9x8-hypercar-designed-to-race-1632576994",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:renault:austral",
+      "summary": {
+        "en": "Renault says Austral derives from Latin australis and evokes the south.",
+        "zh-CN": "雷诺称，Austral 源自拉丁语 australis，意指南方，也令人联想到南方。",
+        "zh-TW": "雷諾表示，Austral 源自拉丁語 australis，意指南方，也令人聯想到南方。",
+        "ja": "ルノーによると、Australはラテン語 australis に由来し、南方を想起させます。"
+      },
+      "source_language": "en",
+      "source_title": "There once was a car named Austral",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/there-once-was-a-car-named-austral/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:renault:espace",
+      "summary": {
+        "en": "Renault says Espace is French for “space” and links the name to the model’s roomy interior.",
+        "zh-CN": "雷诺称，Espace 是法语“空间”，这个名称也呼应了车型宽敞的车内空间。",
+        "zh-TW": "雷諾表示，Espace 是法語「空間」，這個名稱也呼應了車型寬敞的車內空間。",
+        "ja": "ルノーによると、Espaceはフランス語で「空間」を意味し、広い室内を表しています。"
+      },
+      "source_language": "en",
+      "source_title": "There once was a vehicle named Espace, an iconic name going back 40 years",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/there-once-was-a-vehicle-named-espace-an-iconic-name-going-back-40-years/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:renault:rafale",
+      "summary": {
+        "en": "Renault revived Rafale from its 1934 Caudron-Renault racing aircraft; rafale is French for a gust of wind.",
+        "zh-CN": "雷诺称，Rafale 沿用了 1934 年 Caudron-Renault 竞速飞机之名；法语 rafale 意为一阵强风。",
+        "zh-TW": "雷諾表示，Rafale 沿用了 1934 年 Caudron-Renault 競速飛機之名；法語 rafale 意為一陣強風。",
+        "ja": "ルノーは1934年の競技機Caudron-Renault Rafaleの名を復活させました。rafaleはフランス語で突風を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Rafale, a breath of fresh air in Renault’s upmarket range",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/rafale-a-breath-of-fresh-air-in-renaults-upmarket-range/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:renault:symbioz",
+      "summary": {
+        "en": "Renault says Symbioz echoes French symbiose, from Greek symbiosis, meaning “living together.”",
+        "zh-CN": "雷诺称，Symbioz 呼应法语 symbiose（共生），该词源自希腊语 symbiosis，意为“共同生活”。",
+        "zh-TW": "雷諾表示，Symbioz 呼應法語 symbiose（共生），該詞源自希臘語 symbiosis，意為「共同生活」。",
+        "ja": "ルノーによると、Symbiozはフランス語symbioseにちなみ、語源のギリシャ語symbiosisは「共に生きる」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Renault Symbioz: Convey happiness",
+      "source_url": "https://www.renaultgroup.com/en/magazine/our-group-news/renault-symbioz-convey-happiness/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:fiat-8v",
+      "summary": {
+        "en": "Fiat says the 8V name reflects its engine’s eight cylinders arranged in a V.",
+        "zh-CN": "菲亚特官方资料说明，8V 名称对应其 V 型排列的八缸发动机。",
+        "zh-TW": "飛雅特官方資料說明，8V 名稱對應其 V 型排列的八缸引擎。",
+        "ja": "フィアットの公式資料によると、8VはV型8気筒エンジンに由来する名称です。"
+      },
+      "source_language": "en",
+      "source_title": "FIAT AUTO AT THE 26th BOLOGNA MOTOR SHOW",
+      "source_url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-auto-at-the-26th-bologna-motor-show",
+      "canonical_name_column": "en"
+    }
+  ]
+}

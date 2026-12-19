@@ -1,0 +1,134 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:ioniq-5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says the shared IONIQ name combines “ion” and “unique.”",
+        "zh-CN": "现代称，IONIQ 由 ion（离子）与 unique（独特）组合而成。",
+        "zh-TW": "現代表示，IONIQ 由 ion（離子）與 unique（獨特）組合而成。",
+        "ja": "ヒョンデによると、IONIQはionとuniqueを組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Defying Convention: How Hyundai redefined the future of mobility with IONIQ",
+      "source_url": "https://www.hyundai.com/worldwide/en/brand-journal/ioniq/defying-convention-ioniq-5-documentary"
+    },
+    {
+      "id": "model:hyundai:ioniq-6",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says the shared IONIQ name combines “ion” and “unique.”",
+        "zh-CN": "现代称，IONIQ 由 ion（离子）与 unique（独特）组合而成。",
+        "zh-TW": "現代表示，IONIQ 由 ion（離子）與 unique（獨特）組合而成。",
+        "ja": "ヒョンデによると、IONIQはionとuniqueを組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Defying Convention: How Hyundai redefined the future of mobility with IONIQ",
+      "source_url": "https://www.hyundai.com/worldwide/en/brand-journal/ioniq/defying-convention-ioniq-5-documentary"
+    },
+    {
+      "id": "model:hyundai:ioniq-9",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says the shared IONIQ name combines “ion” and “unique.”",
+        "zh-CN": "现代称，IONIQ 由 ion（离子）与 unique（独特）组合而成。",
+        "zh-TW": "現代表示，IONIQ 由 ion（離子）與 unique（獨特）組合而成。",
+        "ja": "ヒョンデによると、IONIQはionとuniqueを組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Defying Convention: How Hyundai redefined the future of mobility with IONIQ",
+      "source_url": "https://www.hyundai.com/worldwide/en/brand-journal/ioniq/defying-convention-ioniq-5-documentary"
+    },
+    {
+      "id": "model:hyundai:ioniq-5-n-5n",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says the shared IONIQ name combines “ion” and “unique.”",
+        "zh-CN": "现代称，IONIQ 由 ion（离子）与 unique（独特）组合而成。",
+        "zh-TW": "現代表示，IONIQ 由 ion（離子）與 unique（獨特）組合而成。",
+        "ja": "ヒョンデによると、IONIQはionとuniqueを組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Defying Convention: How Hyundai redefined the future of mobility with IONIQ",
+      "source_url": "https://www.hyundai.com/worldwide/en/brand-journal/ioniq/defying-convention-ioniq-5-documentary"
+    },
+    {
+      "id": "model:kia:ceed",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says Ceed stands for “Community of Europe, with European Design.”",
+        "zh-CN": "起亚称，Ceed 源自 “Community of Europe, with European Design”（欧洲共同体、欧洲设计）。",
+        "zh-TW": "起亞表示，Ceed 源自 “Community of Europe, with European Design”（歐洲共同體、歐洲設計）。",
+        "ja": "Kiaによると、Ceedは「Community of Europe, with European Design」の略です。"
+      },
+      "source_language": "en",
+      "source_title": "Made in Europe: the new Kia Ceed",
+      "source_url": "https://press.kia.com/content/dam/kiapress/IE/pressreleases/Ceed-Launch-September-2018/Ceed-press-release.pdf"
+    },
+    {
+      "id": "model:kia:stonic",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says Stonic combines “Speedy” and “Tonic.”",
+        "zh-CN": "起亚称，Stonic 由 “Speedy” 与 “Tonic” 组合而成。",
+        "zh-TW": "起亞表示，Stonic 由 “Speedy” 與 “Tonic” 組合而成。",
+        "ja": "Kiaによると、Stonicは「Speedy」と「Tonic」を組み合わせた名称です。"
+      },
+      "source_language": "en",
+      "source_title": "Kia Stonic English catalogue",
+      "source_url": "https://www.kia.com/content/dam/kwcms/kr/ko/files/en-catalog/en_catalog_stonic.pdf"
+    },
+    {
+      "id": "model:kia:stinger",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says the Stinger name signals speed and exciting driving experiences.",
+        "zh-CN": "起亚称，Stinger 这个名字指向速度与令人兴奋的驾驶体验。",
+        "zh-TW": "起亞表示，Stinger 這個名稱指向速度與令人興奮的駕駛體驗。",
+        "ja": "Kiaによると、Stingerという名称はスピードと刺激的なドライビング体験を表します。"
+      },
+      "source_language": "de",
+      "source_title": "Pressemappe Kia Stinger",
+      "source_url": "https://press.kia.com/at/at/home/press-kits/stinger.html"
+    },
+    {
+      "id": "model:kia:k5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia says the shared K in its K-series stands for Kia, Korea, and Greek “kratos” (strength).",
+        "zh-CN": "起亚官方品牌史称，K 系列名称中的 K 代表 Kia、Korea，以及希腊语 “Kratos”（力量）。",
+        "zh-TW": "起亞官方品牌史表示，K 系列名稱中的 K 代表 Kia、Korea，以及希臘語 “Kratos”（力量）。",
+        "ja": "Kiaの公式ブランド史によると、KシリーズのKはKia、Korea、ギリシャ語の「Kratos」（力）を表します。"
+      },
+      "source_language": "en",
+      "source_title": "K7 | The Premium Sedan That Started the K Series, 2009",
+      "source_url": "https://worldwide.kia.com/en/brand/our-brand/heritage/vehicles/k7"
+    },
+    {
+      "id": "model:kia:k900",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Kia says the shared K in its K-series stands for Kia, Korea, and Greek “kratos” (strength).",
+        "zh-CN": "起亚官方品牌史称，K 系列名称中的 K 代表 Kia、Korea，以及希腊语 “Kratos”（力量）。",
+        "zh-TW": "起亞官方品牌史表示，K 系列名稱中的 K 代表 Kia、Korea，以及希臘語 “Kratos”（力量）。",
+        "ja": "Kiaの公式ブランド史によると、KシリーズのKはKia、Korea、ギリシャ語の「Kratos」（力）を表します。"
+      },
+      "source_language": "en",
+      "source_title": "K7 | The Premium Sedan That Started the K Series, 2009",
+      "source_url": "https://worldwide.kia.com/en/brand/our-brand/heritage/vehicles/k7"
+    },
+    {
+      "id": "model:ssangyong:rexton",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "KGM's official blog says Rexton combines “Rex” (royalty) and “Tone” (dignity).",
+        "zh-CN": "KGM 官方博客称，Rexton 由表示王者的 “Rex” 与表示品格的 “Tone” 组合而成。",
+        "zh-TW": "KGM 官方部落格表示，Rexton 由代表王者的 “Rex” 與代表品格的 “Tone” 組合而成。",
+        "ja": "KGMの公式ブログによると、Rextonは王を意味する「Rex」と品格を意味する「Tone」を組み合わせた名称です。"
+      },
+      "source_language": "ko",
+      "source_title": "[시승기] 온·오프로드 1박 2일, 렉스턴 뉴 아레나",
+      "source_url": "https://allways.kg-mobility.com/%EB%A0%89%EC%8A%A4%ED%84%B4%EB%89%B4%EC%95%84%EB%A0%88%EB%82%98-%EC%8B%9C%EC%8A%B9%EA%B8%B0/"
+    }
+  ]
+}

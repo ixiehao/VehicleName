@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "id": "model:skoda:octavia",
+      "summary": {
+        "en": "Škoda says Octavia is a Latin name meaning “eighth”; it was also the brand’s eighth post-war model.",
+        "zh-CN": "Škoda称，Octavia 是拉丁语“第八”；它也是品牌战后推出的第八款车型。",
+        "zh-TW": "Škoda稱，Octavia 是拉丁語「第八」；它也是品牌戰後推出的第八款車型。",
+        "ja": "Škodaによると、Octaviaはラテン語で「第八」を意味し、戦後8番目の同社モデルでもありました。"
+      },
+      "source_language": "en",
+      "source_title": "125 Years of ŠKODA: Iconic Cars",
+      "source_url": "https://www.skoda-storyboard.com/en/125-let-skode/125-years-of-skoda-iconic-cars/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:superb",
+      "summary": {
+        "en": "Škoda says Superb derives from Latin “superbus,” meaning “marvellous,” “outstanding” or “magnificent.”",
+        "zh-CN": "Škoda称，Superb 源自拉丁语 superbus，意为“出众、卓越、壮丽”。",
+        "zh-TW": "Škoda稱，Superb 源自拉丁語 superbus，意為「出眾、卓越、壯麗」。",
+        "ja": "Škodaによると、Superbはラテン語の「superbus」に由来し、「素晴らしい」「卓越した」「壮大な」という意味です。"
+      },
+      "source_language": "en",
+      "source_title": "Production milestone: 500,000th third-generation ŠKODA SUPERB",
+      "source_url": "https://www.skoda-storyboard.com/en/press-releases/production-milestone-500000th-third-generation-skoda-superb/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:superb-combi",
+      "summary": {
+        "en": "The “Superb” part derives from Latin “superbus,” meaning “marvellous,” “outstanding” or “magnificent.”",
+        "zh-CN": "名称中的“Superb”源自拉丁语 superbus，意为“出众、卓越、壮丽”。",
+        "zh-TW": "名稱中的「Superb」源自拉丁語 superbus，意為「出眾、卓越、壯麗」。",
+        "ja": "名称の「Superb」はラテン語の「superbus」に由来し、「素晴らしい」「卓越した」「壮大な」という意味です。"
+      },
+      "source_language": "en",
+      "source_title": "Production milestone: 500,000th third-generation ŠKODA SUPERB",
+      "source_url": "https://www.skoda-storyboard.com/en/press-releases/production-milestone-500000th-third-generation-skoda-superb/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:enyaq-iv",
+      "summary": {
+        "en": "Škoda says Enyaq combines E for electric mobility with Q for its SUV family; it derives from the Irish name Enya, meaning “source of life.”",
+        "zh-CN": "Škoda称，Enyaq 结合了代表电动出行的 E 与 SUV 家族标记 Q；名称源自爱尔兰人名 Enya，意为“生命之源”。",
+        "zh-TW": "Škoda稱，Enyaq 結合了代表電動出行的 E 與 SUV 家族標記 Q；名稱源自愛爾蘭人名 Enya，意為「生命之源」。",
+        "ja": "Škodaによると、Enyaqは電動モビリティを表すEとSUVファミリーを示すQを組み合わせた名前で、アイルランドの人名Enya（生命の源）に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "ŠKODA ENYAQ: Name of ŠKODA’s first all-electric SUV is confirmed",
+      "source_url": "https://www.skoda-storyboard.com/en/press-releases/skoda-enyaq-name-of-skodas-first-all-electric-suv-is-confirmed/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:fabia",
+      "summary": {
+        "en": "Škoda says Fabia continues its predecessors’ tradition of model names beginning with F.",
+        "zh-CN": "Škoda称，Fabia 延续了前代车型名称以 F 开头的传统。",
+        "zh-TW": "Škoda稱，Fabia 延續了前代車型名稱以 F 開頭的傳統。",
+        "ja": "Škodaによると、Fabiaは先代モデルの名前がFで始まる伝統を受け継いでいます。"
+      },
+      "source_language": "en",
+      "source_title": "From first to fourth. The new FABIA has a lot to live up to",
+      "source_url": "https://www.skoda-storyboard.com/en/models/fabia/from-first-to-fourth-the-new-fabia-has-a-lot-to-live-up-to/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:kodiaq-gt",
+      "summary": {
+        "en": "The “Kodiaq” part is named after the Kodiak bear, with spelling inspired by Alutiiq; Škoda does not explain “GT” here.",
+        "zh-CN": "名称中的“Kodiaq”取自科迪亚克熊，拼写参考阿鲁提克语；该来源未解释“GT”。",
+        "zh-TW": "名稱中的「Kodiaq」取自科迪亞克熊，拼寫參考阿魯提克語；該來源未解釋「GT」。",
+        "ja": "名称の「Kodiaq」はコディアックヒグマにちなみ、綴りはアリューティク語を参考にしています。この資料では「GT」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "As strong as a bear: ŠKODA's large SUV is called Kodiaq",
+      "source_url": "https://www.skoda-storyboard.com/en/press-releases/strong-bear-skodas-large-suv-called-kodiaq/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:skoda:yeti",
+      "summary": {
+        "en": "Škoda calls the mythical Himalayan yeti the YETI’s namesake; it gives no further naming rationale.",
+        "zh-CN": "Škoda 官方文章称，车型名 YETI 与喜马拉雅传说中的“雪人”同名；未进一步说明命名缘由。",
+        "zh-TW": "Škoda 官方文章稱，車型名 YETI 與喜馬拉雅傳說中的「雪人」同名；未進一步說明命名緣由。",
+        "ja": "Škodaの公式記事では、車名YETIはヒマラヤの伝説上の生き物にちなんでいると説明されています。詳しい命名理由には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "Hunting the YETI in the Clouds",
+      "source_url": "https://www.skoda-storyboard.com/en/models/hunting-the-yeti-in-the-clouds/",
+      "canonical_name_column": "en"
+    }
+  ]
+}

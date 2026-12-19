@@ -1,0 +1,281 @@
+{
+  "models": [
+    {
+      "id": "model:mitsubishi:attrage",
+      "summary": {
+        "en": "Mitsubishi says Attrage is coined from “Attractive.”",
+        "zh-CN": "三菱称，Attrage 是由 Attractive（有吸引力的）创作出的名称。",
+        "zh-TW": "三菱表示，Attrage 是由 Attractive（有吸引力的）創作出的名稱。",
+        "ja": "三菱によると、Attrageは「人を引き付ける、魅力的な」を意味するAttractiveから作られた造語です。"
+      },
+      "source_language": "ja",
+      "source_title": "Mitsubishi Motors FACTS & FIGURES 2017 — 主な車名の由来",
+      "source_url": "https://www.mitsubishi-motors.com/content/dam/com/ir_jp/pdf/fact/2017/fact_2017_15.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:2dee24d07f",
+      "summary": {
+        "en": "Mitsubishi says Grandis is coined from French “grandiose,” meaning grand or majestic.",
+        "zh-CN": "三菱称，Grandis 是取意于法语 Grandiose（宏伟、雄伟）的造词。",
+        "zh-TW": "三菱表示，Grandis 是取意於法語 Grandiose（宏偉、雄偉）的造詞。",
+        "ja": "三菱によると、Grandisはフランス語のGRANDIOSE（雄大）をもとにした造語です。"
+      },
+      "source_language": "ja",
+      "source_title": "グランディスの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5869?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:eclipse",
+      "summary": {
+        "en": "Mitsubishi says Eclipse evokes a mysterious astronomical event and was also the name of a noted 18th-century British racehorse.",
+        "zh-CN": "三菱称，Eclipse 指宇宙中的神秘天象，也曾是18世纪英国名马的名字。",
+        "zh-TW": "三菱表示，Eclipse 指宇宙中的神秘天象，也曾是18世紀英國名馬的名字。",
+        "ja": "三菱によると、Eclipseは宇宙の神秘的な現象を表し、18世紀に活躍した英国の名競走馬の名前でもあります。"
+      },
+      "source_language": "ja",
+      "source_title": "エクリプスの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5862?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:eclipse-cross",
+      "summary": {
+        "en": "Mitsubishi says Eclipse Cross combines the earlier Eclipse name with “Cross,” short for crossover.",
+        "zh-CN": "三菱称，Eclipse Cross 由旧款 Eclipse 与代表 crossover（跨界车）的 Cross 组合而成。",
+        "zh-TW": "三菱表示，Eclipse Cross 由舊款 Eclipse 與代表 crossover（跨界車）的 Cross 組合而成。",
+        "ja": "三菱によると、Eclipse Crossは旧モデル「Eclipse」と、クロスオーバーを略した「Cross」を組み合わせた名称です。"
+      },
+      "source_language": "ja",
+      "source_title": "エクリプス クロスの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5863?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:dingo",
+      "summary": {
+        "en": "For Mirage Dingo, Mitsubishi says Dingo combines its diamond “D” with “Bingo”; the name describes a car suited to the needs of its time.",
+        "zh-CN": "三菱对 Mirage Dingo 的说明是：Dingo 结合了三菱钻石标志的“D”和“Bingo”，寓意贴合时代需求；官方未解释 Mirage 部分。",
+        "zh-TW": "三菱對 Mirage Dingo 的說明是：Dingo 結合了三菱鑽石標誌的「D」和「Bingo」，寓意貼合時代需求；官方未解釋 Mirage 部分。",
+        "ja": "三菱はMirage Dingoについて、Dingoは三菱のダイヤモンドの「D」と「Bingo」を組み合わせた造語で、「時代のニーズに合う車」を表すと説明しています。"
+      },
+      "source_language": "ja",
+      "source_title": "ミラージュディンゴの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5896?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:mitsubishi-ek-2",
+      "summary": {
+        "en": "Mitsubishi says eK is written to evoke the Japanese phrase “ii kei” (“good kei car”).",
+        "zh-CN": "三菱称，eK 取其日语读音联想到“いい軽”，意为“好轻型车”。",
+        "zh-TW": "三菱表示，eK 取其日語讀音聯想到「いい軽」，意為「好輕型車」。",
+        "ja": "三菱によると、eKは「いい軽」という響きに字を当てた名称です。"
+      },
+      "source_language": "ja",
+      "source_title": "eKシリーズの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/6249?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:minicab",
+      "summary": {
+        "en": "Mitsubishi says Minicab names a small cab-over vehicle with a roomy cargo bed.",
+        "zh-CN": "三菱称，Minicab 指车身较小、但拥有宽敞货台的平头驾驶室车型。",
+        "zh-TW": "三菱表示，Minicab 指車身較小、但擁有寬敞貨台的平頭駕駛室車型。",
+        "ja": "三菱によると、Minicabは車体は小さくても広い荷台を持つキャブオーバー車を表す名称です。"
+      },
+      "source_language": "ja",
+      "source_title": "ミニキャブの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5893?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:pajero-io",
+      "summary": {
+        "en": "Mitsubishi says Italian “io” means “I/me”; Pajero iO was named to suggest “my Pajero,” approachable and easy to use.",
+        "zh-CN": "三菱称，意大利语 io 是“我”；Pajero iO 寓意“亲切、易用的我的帕杰罗”。",
+        "zh-TW": "三菱表示，義大利語 io 是「我」；Pajero iO 寓意「親切、易用的我的帕傑羅」。",
+        "ja": "三菱によると、イタリア語の「io」は「私・僕」。親しみやすく扱いやすい「私のパジェロ」という意味を込めています。"
+      },
+      "source_language": "ja",
+      "source_title": "パジェロ イオの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5889?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:pajero-mini",
+      "summary": {
+        "en": "Mitsubishi says Pajero Mini combines Pajero heritage with the easy handling, affordability, and economy of a kei car.",
+        "zh-CN": "三菱称，Pajero Mini 延续帕杰罗的房车形象，同时兼顾轻型车的易驾驶、实惠与经济性。",
+        "zh-TW": "三菱表示，Pajero Mini 延續帕傑羅的休旅形象，同時兼顧輕型車的易駕駛、實惠與經濟性。",
+        "ja": "三菱によると、パジェロのRVイメージを受け継ぎながら、軽自動車としての扱いやすさ、手頃さ、経済性を備えることから名付けられました。"
+      },
+      "source_language": "ja",
+      "source_title": "パジェロ ミニの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5890?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:debonair",
+      "summary": {
+        "en": "Mitsubishi says Debonair means “cheerful,” “polite,” or “kind” in English.",
+        "zh-CN": "三菱称，Debonair 在英语中有“快活、文雅、温和”之意。",
+        "zh-TW": "三菱表示，Debonair 在英語中有「快活、文雅、溫和」之意。",
+        "ja": "三菱によると、Debonairは英語で「快活」「ていねい」「やさしい」という意味です。"
+      },
+      "source_language": "ja",
+      "source_title": "デボネアの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5880?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:dignity",
+      "summary": {
+        "en": "Mitsubishi says Dignity means “dignity” or “elegance,” chosen to symbolize a distinguished flagship car.",
+        "zh-CN": "三菱称，Dignity 意为“尊严、气质”，用来象征其顶级豪华车的风范。",
+        "zh-TW": "三菱表示，Dignity 意為「尊嚴、氣質」，用來象徵其頂級豪華車的風範。",
+        "ja": "三菱によると、Dignityは英語で「尊厳」「気品」の意味で、最高級車を象徴する名称です。"
+      },
+      "source_language": "ja",
+      "source_title": "ディグニティの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5879?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:lancer-ex",
+      "summary": {
+        "en": "Mitsubishi explains only the “Lancer” part: it means a cavalry soldier armed with a lance; the source does not explain “EX.”",
+        "zh-CN": "三菱只解释了名称中的 Lancer：意为“持长矛的骑兵”；官方资料未说明 EX。",
+        "zh-TW": "三菱只解釋了名稱中的 Lancer：意為「持長矛的騎兵」；官方資料未說明 EX。",
+        "ja": "三菱の説明は名称中の「Lancer」部分のみで、「槍騎兵」の意味です。「EX」については説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "ランサーの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5897?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:3000gt",
+      "summary": {
+        "en": "Mitsubishi's official explanation is for the Japanese-market name GTO: Italian “Gran Turismo Omologata,” a car homologated for GT motorsport.",
+        "zh-CN": "三菱官方解释的是日规名称 GTO：意大利语 Gran Turismo Omologata，指获准参加 GT 赛事类别的车型。",
+        "zh-TW": "三菱官方解釋的是日規名稱 GTO：義大利語 Gran Turismo Omologata，指獲准參加 GT 賽事類別的車型。",
+        "ja": "三菱の説明対象は日本向け名称の「GTO」です。イタリア語「Gran Turismo Omologata」で、GTカテゴリーの公認車を意味します。"
+      },
+      "source_language": "ja",
+      "source_title": "GTOの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5873?site_domain=default",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:mitsubishi:xpander",
+      "summary": {
+        "en": "Mitsubishi says Xpander is coined from “expand,” expressing growth and progress.",
+        "zh-CN": "三菱称，Xpander 由 expand（扩展）演化而来，寓意成长与进步。",
+        "zh-TW": "三菱表示，Xpander 由 expand（擴展）演化而來，寓意成長與進步。",
+        "ja": "三菱によると、Xpanderは「拡大する」を意味するexpandから作られ、成長と進歩を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Mitsubishi Motors FACTS & FIGURES 2019 — Derivation of MMC Major Models Name",
+      "source_url": "https://www.mitsubishi-motors.com/content/dam/com/ir_en/pdf/fact/2019/fact_2019_15.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:rvr",
+      "summary": {
+        "en": "For the first two generations, Mitsubishi says RVR means “Recreational Vehicle Runner,” describing an RV with good driving performance.",
+        "zh-CN": "三菱称，初代与二代 RVR 是 “Recreational Vehicle Runner” 的缩写，意为行驶性能出色的休闲车。",
+        "zh-TW": "三菱表示，初代與二代 RVR 是 “Recreational Vehicle Runner” 的縮寫，意為行駛性能出色的休閒車。",
+        "ja": "三菱によると、初代・2代目RVRは「Recreational Vehicle Runner」の略で、走りのよいRVを意味します。"
+      },
+      "source_language": "ja",
+      "source_title": "RVRの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5858?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:asx",
+      "summary": {
+        "en": "For the Japan-market third-generation RVR, Mitsubishi says the name is a standalone model mark, not an abbreviation; this does not explain the ASX name used in other markets.",
+        "zh-CN": "三菱说明，日本市场第三代 RVR 是一个独立车名，并非缩写；这并未解释其他市场使用的 ASX 名称。",
+        "zh-TW": "三菱說明，日本市場第三代 RVR 是一個獨立車名，並非縮寫；這並未解釋其他市場使用的 ASX 名稱。",
+        "ja": "三菱によると、日本市場向け3代目RVRは略称ではなく、独立した車名です。海外で使われるASXの由来を説明したものではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "RVRの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5858?site_domain=default",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:mitsubishi:355c76a706",
+      "summary": {
+        "en": "Mitsubishi says Zinger refers to “inspiring the spirit” and to a person with vitality.",
+        "zh-CN": "三菱称，Zinger 寓有“鼓舞精神”之意，也指充满活力的人或事物。",
+        "zh-TW": "三菱表示，Zinger 寓有「鼓舞精神」之意，也指充滿活力的人或事物。",
+        "ja": "三菱によると、Zingerは「心を鼓舞すること」や活力に満ちた人を表します。"
+      },
+      "source_language": "en",
+      "source_title": "Mitsubishi Motors FACTS & FIGURES 2007 — Derivation and Meaning",
+      "source_url": "https://www.mitsubishi-motors.com/en/company/ir/library/pdf/fact_2007.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mitsubishi:1d562bab97",
+      "summary": {
+        "en": "Mitsubishi explains “Outlander” as an adventurer heading for far, unknown lands; its source does not explain “Classic.”",
+        "zh-CN": "三菱将 Outlander 解释为“前往遥远未知之地的冒险者”；官方资料未解释 Classic。",
+        "zh-TW": "三菱將 Outlander 解釋為「前往遙遠未知之地的冒險者」；官方資料未解釋 Classic。",
+        "ja": "三菱によると、Outlanderは「遠く未知なる地へ向かう冒険者」を意味します。この資料は「Classic」の由来を説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "アウトランダーPHEVの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5856?site_domain=default",
+      "canonical_name_column": "en",
+      "explained_name_form": "Outlander"
+    },
+    {
+      "id": "model:mitsubishi:mirage-g4",
+      "summary": {
+        "en": "Mitsubishi says “Mirage” means a mirage; its source does not explain “G4.”",
+        "zh-CN": "三菱称 Mirage 意为“海市蜃楼”；官方资料未解释 G4。",
+        "zh-TW": "三菱稱 Mirage 意為「海市蜃樓」；官方資料未解釋 G4。",
+        "ja": "三菱によると、Mirageは英語で「蜃気楼」を意味します。この資料は「G4」の由来を説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "ミラージュの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5895?site_domain=default",
+      "canonical_name_column": "en",
+      "explained_name_form": "Mirage"
+    },
+    {
+      "id": "model:mitsubishi:pajero-sport",
+      "summary": {
+        "en": "Mitsubishi says “Pajero” is the name of a wild cat living in southern Argentina; the source does not explain “Sport.”",
+        "zh-CN": "三菱称 Pajero 是一种生活在阿根廷南部的野猫名称；官方资料未解释 Sport。",
+        "zh-TW": "三菱稱 Pajero 是一種生活在阿根廷南部的野貓名稱；官方資料未解釋 Sport。",
+        "ja": "三菱によると、Pajeroはアルゼンチン南部に生息する野生の猫の名前です。この資料は「Sport」の由来を説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "パジェロの車名の意味・由来を教えてください。",
+      "source_url": "https://faq.mitsubishi-motors.co.jp/faq/show/5888?site_domain=default",
+      "canonical_name_column": "en",
+      "explained_name_form": "Pajero"
+    },
+    {
+      "id": "model:mitsubishi:sigma",
+      "summary": {
+        "en": "Mitsubishi’s history says the third-generation Galant carried the Σ (Sigma) designation, Greek for “summation” or “culmination”; this is the documented scope of the explanation.",
+        "zh-CN": "三菱历史资料称，第三代 Galant 使用 Σ（Sigma）标记，取希腊语“总和、顶点”之意；此处仅说明该历史标记。",
+        "zh-TW": "三菱歷史資料稱，第三代 Galant 使用 Σ（Sigma）標記，取希臘語「總和、頂點」之意；此處僅說明該歷史標記。",
+        "ja": "三菱の歴史資料によると、3代目Galantの「Σ（Sigma）」はギリシャ語で「総和・頂点」を意味する名称です。ここでは資料に記された歴史上の表記のみを説明します。"
+      },
+      "source_language": "en",
+      "source_title": "Car History — History of Mitsubishi Motors",
+      "source_url": "https://www.mitsubishi-motors.com/en/company/history/car/?MID=21",
+      "canonical_name_column": "en",
+      "explained_name_form": "Sigma"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "models": [
+    {
+      "id": "model:roewe:360",
+      "explained_name_form": "360",
+      "summary": {
+        "en": "SAIC says the Roewe 360 was developed around the idea of “360-degree all-round high quality”; it does not explain the digits individually.",
+        "zh-CN": "上汽称，荣威360以“360度全方位高品质”为理念开发；官方未逐位解释数字。",
+        "zh-TW": "上汽表示，榮威360以「360度全方位高品質」為理念開發；官方未逐位解釋數字。",
+        "ja": "上汽によると、Roewe 360は「360度の全方位高品質」という考えに基づいて開発されました。数字を個別に説明してはいません。"
+      },
+      "source_language": "en",
+      "source_title": "ROEWE 360 listed with good quality and cheap price",
+      "source_url": "https://www.saicmotor.com/english/latest_news/roewe/43917.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:roewe:roewe-i6-2",
+      "explained_name_form": "i",
+      "summary": {
+        "en": "SAIC explains the “i” in Roewe i6 as Internet and Innovation, also evoking the Intelligent era; this source does not explain “Classic” or “6.”",
+        "zh-CN": "上汽解释荣威i6中的“i”代表互联网（Internet）与创新（Innovation），也寓意智能（Intelligence）时代；该来源未解释“Classic”或“6”。",
+        "zh-TW": "上汽說明榮威i6中的「i」代表網際網路（Internet）與創新（Innovation），也寓意智慧（Intelligence）時代；該來源未說明「Classic」或「6」。",
+        "ja": "上汽はRoewe i6の「i」をInternetとInnovation、さらにIntelligence（知能）の時代を表すと説明しています。この資料では「Classic」と「6」の由来は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威750停产 全球首款量产互联网家轿定名“荣威i6”将亮相广州车展",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2016/44632.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:roewe:rx5-emax",
+      "explained_name_form": "R/X",
+      "summary": {
+        "en": "SAIC explains “R” and “X” in the Roewe RX5 name: R refers to its internet-SUV positioning and brand idea, while X evokes the unknown and car-internet synergy. The cited materials do not explain “5” or “eMAX.”",
+        "zh-CN": "上汽解释荣威RX5中的“R”和“X”：“R”指其互联网SUV定位并体现品牌理念，“X”寓意未知与汽车、互联网的融合；来源未解释“5”或“eMAX”。",
+        "zh-TW": "上汽說明榮威RX5中的「R」和「X」：「R」指其互聯網SUV定位並體現品牌理念，「X」寓意未知與汽車、互聯網的融合；來源未說明「5」或「eMAX」。",
+        "ja": "上汽はRoewe RX5の「R」をインターネットSUVとしての位置づけとブランド理念、「X」を未知の可能性や自動車とインターネットの融合と説明しています。資料では「5」と「eMAX」の由来は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "上汽全球首款量产互联网汽车命名“荣威RX5” 将亮相北京车展",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2016/44079.shtml",
+      "canonical_name_column": "zh-CN",
+      "supporting_sources": [
+        {
+          "source_title": "6月销量出炉，上汽乘用车逆势而上展现顽强韧性，上半年总销量、新能源、出口均创新高",
+          "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2022/57729.shtml"
+        }
+      ]
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:roewe:750",
+    "model:roewe:clever",
+    "model:roewe:e50",
+    "model:roewe:e550",
+    "model:roewe:e950",
+    "model:roewe:e9c356cbeb",
+    "model:roewe:ei5",
+    "model:roewe:er6",
+    "model:roewe:fd7be99643",
+    "model:roewe:i5",
+    "model:roewe:imax8",
+    "model:roewe:m7-dmh",
+    "model:roewe:marvel-r",
+    "model:roewe:marvel-r-2",
+    "model:roewe:roewe-07",
+    "model:roewe:roewe-350",
+    "model:roewe:roewe-550",
+    "model:roewe:roewe-950",
+    "model:roewe:roewe-d6",
+    "model:roewe:roewe-e6",
+    "model:roewe:roewe-f7",
+    "model:roewe:roewe-r7",
+    "model:roewe:rx3",
+    "model:roewe:rx8",
+    "model:roewe:rx9",
+    "model:roewe:w5"
+  ],
+  "review_note": "从当前 dist 和全部现存 name_origins*.json sidecar 重新计算，Roewe 尚未审查且没有 name_origin 的候选恰为 29 款；本文件以 3 条直接官方释义和 26 个 reviewed_model_ids 覆盖该集合且无重复。仅采纳上汽官方资料明确解释的名称部分：荣威360官方英文新闻稿将其命名理念明确表述为“360 degree all-round high quality”；荣威i6官方定名公告解释“i”为 Internet、Innovation，并寓意 Intelligence 时代；荣威RX5官方定名公告分别解释R与X，官方后续资料确认RX5 eMAX属于RX5系列，因此仅对该条目解释共享的R/X部分，不延伸解释数字5或eMAX。其他候选只在上汽集团官网/新闻稿中找到产品介绍、品牌或产品序列归属、上市沿革等信息，未找到直接车名释义；例如D7发布稿解释D家族概念，但没有把本批D6明确列为该家族成员，故不迁移该解释。未以普通词义、数字规律、动力类型、产品宣传语或第三方说法推导车名来源。"
+}

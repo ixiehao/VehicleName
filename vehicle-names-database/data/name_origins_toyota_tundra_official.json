@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:tundra",
+      "summary": {
+        "en": "Toyota says Tundra is an English word for the Arctic tundra.",
+        "zh-CN": "丰田称，Tundra 是指北极圈冻原的英语单词。",
+        "zh-TW": "豐田表示，Tundra 是指北極圈凍原的英語單字。",
+        "ja": "トヨタによると、Tundraは北極圏のツンドラを指す英単語です。"
+      },
+      "source_language": "ja",
+      "source_title": "【タンドラ】タンドラの車名の由来は何ですか？",
+      "source_url": "https://toyota.jp/faq/show/11858.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:samurai",
+      "summary": {
+        "en": "Suzuki says its Japanese-market name “Jimny” was coined for ease of pronunciation and memorability. This does not explain the export name “Samurai” or “SJ.”",
+        "zh-CN": "铃木说明，日本市场名“Jimny”因易于发音、记忆而创作；该资料不解释出口名“Samurai”或“SJ”。",
+        "zh-TW": "鈴木說明，日本市場名「Jimny」因易於發音、記憶而創作；該資料不解釋出口名「Samurai」或「SJ」。",
+        "ja": "スズキ公式の車名由来一覧では、「ジムニー」は発音しやすく覚えやすいことなどから作られた名称と説明されています。この資料は輸出名「Samurai」や「SJ」の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:suzuki:grand-vitara",
+      "summary": {
+        "en": "Suzuki explains the Japanese-market name “Escudo” as a former currency unit used in Spain, Spanish-speaking Latin America, and Portugal. This does not explain the export name “Grand Vitara.”",
+        "zh-CN": "铃木解释日本市场名“Escudo”源于曾在西班牙、西语拉美国家和葡萄牙使用的货币单位；该资料不解释海外名“Grand Vitara”。",
+        "zh-TW": "鈴木解釋日本市場名「Escudo」源於曾在西班牙、西語拉美國家和葡萄牙使用的貨幣單位；該資料不解釋海外名「Grand Vitara」。",
+        "ja": "スズキは「エスクード」を、かつてスペインやスペイン語圏の中南米諸国、ポルトガルで使われていた通貨単位と説明しています。この資料は海外名「Grand Vitara」の由来は説明していません。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "ja"
+    },
+    {
+      "id": "model:suzuki:fronte-800",
+      "summary": {
+        "en": "Suzuki says “Fronte” comes from “frontier,” invoking a pioneering spirit. The source does not explain “800.”",
+        "zh-CN": "铃木说明，“Fronte”取自“frontier”（前沿），寄托开拓者精神；该资料未解释数字“800”。",
+        "zh-TW": "鈴木說明，「Fronte」取自「frontier」（前沿），寄託開拓者精神；該資料未解釋數字「800」。",
+        "ja": "スズキは「フロンテ」を「フロンティア」から取った名称と説明しています。数字の「800」の由来は説明されていません。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "ja"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:daihatsu:sirion",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Daihatsu says Sirion takes its name from a river in The Lord of the Rings.",
+        "zh-CN": "大发称，Sirion 得名于《指环王》故事中的一条河流。",
+        "zh-TW": "大發稱，Sirion 得名於《魔戒》故事中的一條河流。",
+        "ja": "ダイハツによると、Sirionは『指輪物語』に登場する川の名に由来します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu Introduces the New Sirion in Europe",
+      "source_url": "https://www.daihatsu.com/news/2004/04112901.html"
+    },
+    {
+      "id": "model:daihatsu:sigra",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Daihatsu says Sigra means “quick to respond” in Sanskrit.",
+        "zh-CN": "大发称，Sigra 在梵语中意为“反应迅速”。",
+        "zh-TW": "大發稱，Sigra 在梵語中意為「反應迅速」。",
+        "ja": "ダイハツによると、Sigraはサンスクリット語で「素早く応える」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Daihatsu to Launch New SIGRA Multi-Purpose Passenger Vehicle in Indonesia",
+      "source_url": "https://www.daihatsu.com/news/2016/20160802-2.html"
+    }
+  ]
+}

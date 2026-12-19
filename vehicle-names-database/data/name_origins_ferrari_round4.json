@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:ferrari:12cilindri",
+      "summary": {
+        "en": "Ferrari says the name 12Cilindri points to the car’s V12 engine.",
+        "zh-CN": "法拉利称，12Cilindri 之名指向这款车的 V12 发动机。",
+        "zh-TW": "法拉利表示，12Cilindri 之名指向這款車的 V12 引擎。",
+        "ja": "フェラーリによると、12Cilindriの名はV12エンジンを表しています。"
+      },
+      "source_language": "en",
+      "source_title": "The new V12 icons",
+      "source_url": "https://www.ferrari.com/en-CA/magazine/articles/new-v12-12Cilindri",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:296",
+      "summary": {
+        "en": "Ferrari says “296” reflects the 2.9-litre displacement and six cylinders; on the GTS, “GTS” means Gran Turismo Spider.",
+        "zh-CN": "法拉利称，“296”体现约 2.9 升排量和六缸；GTS 则指 Gran Turismo Spider（旅行敞篷跑车）。",
+        "zh-TW": "法拉利表示，「296」體現約 2.9 升排量與六缸；GTS 則指 Gran Turismo Spider（旅行敞篷跑車）。",
+        "ja": "フェラーリによると「296」は約2.9リッターの排気量と6気筒を表し、GTSはGran Turismo Spiderを意味します。"
+      },
+      "source_language": "en",
+      "source_title": "Summer Fun",
+      "source_url": "https://www.ferrari.com/en-US/magazine/articles/the-296-gts-summer-fun",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:296-gtb",
+      "summary": {
+        "en": "Ferrari says “296” combines 2.992-litre displacement and six cylinders; “GTB” means Gran Turismo Berlinetta.",
+        "zh-CN": "法拉利解释，“296”结合 2.992 升排量与六缸；GTB 是 Gran Turismo Berlinetta（旅行轿跑）。",
+        "zh-TW": "法拉利解釋，「296」結合 2.992 升排量與六缸；GTB 是 Gran Turismo Berlinetta（旅行轎跑）。",
+        "ja": "フェラーリによると「296」は2.992リッターの排気量と6気筒を表し、GTBはGran Turismo Berlinettaの略です。"
+      },
+      "source_language": "en",
+      "source_title": "296 GTB: Defining Fun to Drive",
+      "source_url": "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/CS_296_GTB_final_gbr.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:f8-tributo",
+      "summary": {
+        "en": "Ferrari says F8 Tributo was named to celebrate its V8 engine.",
+        "zh-CN": "法拉利称，F8 Tributo 之名是为了致敬其 V8 发动机。",
+        "zh-TW": "法拉利表示，F8 Tributo 之名是為了致敬其 V8 引擎。",
+        "ja": "フェラーリによると、F8 TributoはV8エンジンへの賛辞として名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "Ferrari F8 Tributo unveiled in Geneva",
+      "source_url": "https://www.ferrari.com/en-CA/magazine/articles/ferrari-f8-tributo-geneva-motorshow-unveil",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:ferrari:gto",
+      "summary": {
+        "en": "Ferrari says the 1984 GTO revived the Gran Turismo Omologato name from the 250 GTO.",
+        "zh-CN": "法拉利称，1984 年的 GTO 重新启用了源自 250 GTO 的 Gran Turismo Omologato 之名。",
+        "zh-TW": "法拉利表示，1984 年的 GTO 重新啟用了源自 250 GTO 的 Gran Turismo Omologato 之名。",
+        "ja": "フェラーリによると、1984年のGTOは250 GTOから受け継いだGran Turismo Omologatoの名を復活させました。"
+      },
+      "source_language": "en",
+      "source_title": "Hypercars – milestones in automotive history",
+      "source_url": "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/pr_90_years_eng_fin.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

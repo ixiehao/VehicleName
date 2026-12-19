@@ -1,0 +1,29 @@
+{
+  "models": [
+    {
+      "id": "model:alfa-romeo:147",
+      "canonical_name_column": "en",
+      "canonical_name_form": "147",
+      "explained_name_form": "147",
+      "summary": {
+        "en": "Alfa Romeo says it traditionally refers to its cars by number; the 147 follows that naming convention.",
+        "zh-CN": "阿尔法·罗密欧官方称，品牌传统上以数字称呼车型；147 沿用这一命名方式。",
+        "zh-TW": "愛快羅密歐官方表示，品牌傳統上以數字稱呼車款；147 沿用這種命名方式。",
+        "ja": "アルファロメオ公式によると、同社は伝統的に車名を数字で表しており、147もその命名方式に沿っています。"
+      },
+      "source_language": "en",
+      "source_title": "ALFA 147",
+      "source_url": "https://www.media.stellantis.com/em-en/alfa-romeo/press/alfa-147-4"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:alfa-romeo:147",
+    "model:alfa-romeo:156",
+    "model:alfa-romeo:159",
+    "model:alfa-romeo:33",
+    "model:alfa-romeo:brera",
+    "model:alfa-romeo:giulia",
+    "model:alfa-romeo:spider"
+  ],
+  "review_note": "2026-10-19：按当前 VehicleName 主车型与此前全部名称释义 sidecar 精确求差，复核本批 7 款 Alfa Romeo 车型。官方 147 发布稿明确说明品牌传统上将车型视为技术设计并以数字称呼，因此仅对 Alfa Romeo 147 记录这一命名惯例，不延伸解释数字本身：https://www.media.stellantis.com/em-en/alfa-romeo/press/alfa-147-4 。另核查 Alfa Romeo 官方百年品牌史，其中记录 156、159、33、Giulia 与 Spider 的车型沿革，但未解释这些名称的具体来源：https://www.media.stellantis.com/uk-en/alfa-romeo/press/alfa-romeo-celebrates-its-100th-anniversary-today 。官方 Brera 首发资料仅确认量产车承接同名设计概念，未说明 Brera 一词的由来：https://www.media.stellantis.com/de-de/alfa-romeo/press/alfa-romeo-brera-weltpremiere-auf-dem-genfer-automobilsalon-2005 。关于 Spider，官方资料解释了非正式昵称 Duetto 的命名竞赛与商标原因，但没有解释正式车名 Spider 的命名来源；由于 Duetto 不是车型正式名称，未把该昵称误挂作正式车名释义：https://www.media.stellantis.com/it-it/alfa-romeo/press/alfa-romeo-spider-duetto-celebra-sessant-anni 。其余车型仅标记为已核查，不依据普通词义、数字联想或同名概念车推断词源。"
+}

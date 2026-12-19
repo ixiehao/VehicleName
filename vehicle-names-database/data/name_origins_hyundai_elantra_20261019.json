@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:elantra",
+      "summary": {
+        "en": "Hyundai describes ELANTRA as embodying a vision of going beyond the imaginable; it gives no literal word origin.",
+        "zh-CN": "现代品牌史文章称，ELANTRA 这个名称承载了“超越想象”的愿景；官方未说明词源。",
+        "zh-TW": "Hyundai 品牌史文章稱，ELANTRA 這個名稱承載了「超越想像」的願景；官方未說明詞源。",
+        "ja": "HyundaiはELANTRAを「想像を超える」という車のビジョンを込めた名前として紹介しています。語源そのものは説明していません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "ELANTRA, the daring venture",
+      "source_url": "https://www.hyundai.com/worldwide/en/brand-journal/heritage/elantra-the-daring-venture"
+    }
+  ]
+}

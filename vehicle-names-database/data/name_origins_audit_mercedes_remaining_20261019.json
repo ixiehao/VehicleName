@@ -1,0 +1,65 @@
+{
+  "models": [
+    {
+      "id": "model:mercedes-benz:citan",
+      "explained_name_form": "Citan",
+      "summary": {
+        "en": "Mercedes-Benz says Citan is a coined name combining “City” and “Titan”; it does not explain any other designation.",
+        "zh-CN": "奔驰官方说明，Citan 是由 “City” 与 “Titan” 组合而成的新造词；该说明不涉及其他型号标记。",
+        "zh-TW": "賓士官方說明，Citan 是由 “City” 與 “Titan” 組合而成的新造詞；此說明不涉及其他型號標記。",
+        "ja": "Mercedes-Benzによると、Citanは「City」と「Titan」を組み合わせた造語です。ほかの型式記号については説明していません。"
+      },
+      "source_language": "fr",
+      "source_title": "Mercedes-Benz Citan, le nouvel utilitaire urbain de livraison à l'étoile",
+      "source_url": "https://media.mercedes-benz.fr/mercedes-benz-citan-le-nouvel-utilitaire-urbain-de-livraison-a-letoile/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mercedes-benz:sl",
+      "explained_name_form": "SL",
+      "summary": {
+        "en": "Mercedes-Benz says the letters SL represent a symbiosis of sportiness, style and comfort; the source does not give a literal expansion of the initials.",
+        "zh-CN": "奔驰官方称，SL 两个字母代表运动性、风格与舒适的融合；该资料没有给出字母的逐字展开。",
+        "zh-TW": "賓士官方表示，SL 兩個字母代表運動性、風格與舒適的融合；該資料沒有提供字母的逐字展開。",
+        "ja": "Mercedes-Benzによると、SLの2文字はスポーティさ、スタイル、快適性の融合を表します。頭文字の逐字展開は示されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Environmental Certificate for the Mercedes-Benz SL-Class",
+      "source_url": "https://group.mercedes-benz.com/documents/sustainability/product/mercedes-benz-environmental-check-mb-sl.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:mercedes-benz:slc",
+      "explained_name_form": "SLC",
+      "summary": {
+        "en": "Mercedes-Benz says the 2016 change from SLK to SLC signalled the roadster’s close relationship with the C-Class; it does not decode the letters.",
+        "zh-CN": "奔驰官方说明，2016 年由 SLK 改名为 SLC，是为了体现这款跑车与 C-Class 的紧密关系；资料没有逐字解释字母。",
+        "zh-TW": "賓士官方說明，2016 年由 SLK 改名為 SLC，是為了體現這款跑車與 C-Class 的密切關係；資料沒有逐字解釋字母。",
+        "ja": "Mercedes-Benzによると、2016年にSLKからSLCへ改名したのは、このロードスターとC-Classの密接な関係を示すためです。各文字の意味は説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "SLC Final Edition startet im März 2019: Let the sun shine in: Sondermodell für einen Kult-Roadster",
+      "source_url": "https://media.mercedes-benz.com/article/bf636e55-11c5-45b2-8919-586016b9428f",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:mercedes-benz:a-class",
+    "model:mercedes-benz:b-class",
+    "model:mercedes-benz:citan",
+    "model:mercedes-benz:cla",
+    "model:mercedes-benz:cle",
+    "model:mercedes-benz:clk",
+    "model:mercedes-benz:cls",
+    "model:mercedes-benz:m-class",
+    "model:mercedes-benz:r-class",
+    "model:mercedes-benz:s-class",
+    "model:mercedes-benz:sl",
+    "model:mercedes-benz:slc",
+    "model:mercedes-benz:sprinter",
+    "model:mercedes-benz:v-class",
+    "model:mercedes-benz:viano",
+    "model:mercedes-benz:x-class"
+  ],
+  "review_note": "2026-10-19：从当前 dist/vehicle-names-database.json 按 brand=Mercedes-Benz 统计 39 款，与 data/models 中该品牌的现行车型记录对照后相同；再排除全部 data/name_origins*.json 的 models 与 reviewed_model_ids，得到 16 个未审 ID，本文件 reviewed_model_ids 与该集合精确一致。逐项检索 Mercedes-Benz 官方媒体、历史及产品资料。只收录三条可直接对应具体名称的说明：Citan 官方稿明确称其为由 City 与 Titan 组成的新造词（https://media.mercedes-benz.fr/mercedes-benz-citan-le-nouvel-utilitaire-urbain-de-livraison-a-letoile/）；SL 官方环境证书称字母 SL 代表 sportiness、style、comfort 的融合，但未逐字展开缩写（https://group.mercedes-benz.com/documents/sustainability/product/mercedes-benz-environmental-check-mb-sl.pdf）；SLC 官方资料明确说 2016 年由 SLK 改名 SLC 是为了体现与 C-Class 的紧密关系，但没有解释字母本身（https://media.mercedes-benz.com/article/bf636e55-11c5-45b2-8919-586016b9428f）。其余 A-Class、B-Class、CLA、CLE、CLK、CLS、M-Class、R-Class、S-Class、Sprinter、V-Class、Viano、X-Class：查到的官方资料仅涉及车系命名体系、车型沿革、定位或产品信息，没有找到这些具体名称的官方语义解释。奔驰官方历史稿确实说明其乘用车命名体系以字母表示级别，但未给出本批各字母的个别含义（https://media.mercedes-benz.com/article/e8cd17bc-742d-4ef5-a784-7057c08b5975）；官方 Sprinter 资料称它是首款采用名称而非字母数字代码的奔驰厢式车，也没有说明为何选用 Sprinter 一词（https://media.mercedes-benz.com/article/274edf9d-731a-4170-8f8c-17f435ce20bc）。CLE 产品资料谈及其与 C/E 级别及技术的关系，但未明确解码名称，因此不推导为 C 与 E 的拼合。未按字母、缩写、普通词义或级别规则猜测车名由来。"
+}

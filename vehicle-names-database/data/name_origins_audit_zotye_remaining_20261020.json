@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "id": "model:zotye:sr7",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "SR7",
+      "summary": {
+        "en": "Zotye says “SR” abbreviates “Sixth Revolutions,” expressing technology and revolution; “7” represents continued exploration of the unknown.",
+        "zh-CN": "众泰官方称，“SR”是“Sixth Revolutions”的缩写，取意“科技与革命”；“7”代表不断探索未知。",
+        "zh-TW": "眾泰官方稱，「SR」是「Sixth Revolutions」的縮寫，取意「科技與革命」；「7」代表不斷探索未知。",
+        "ja": "衆泰の公式説明では、「SR」は「Sixth Revolutions」の略で、テクノロジーと革命を表します。「7」は未知への探求を意味します。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "众泰S系列新车SR7命名发布会隆重举行",
+      "source_url": "https://www.zotye.com/brand/newsinfo/492.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:zotye:100",
+    "model:zotye:2008",
+    "model:zotye:5008",
+    "model:zotye:b40",
+    "model:zotye:damai-x5",
+    "model:zotye:damai-x7",
+    "model:zotye:e20",
+    "model:zotye:e200",
+    "model:zotye:es330",
+    "model:zotye:et450",
+    "model:zotye:fa92660fd0",
+    "model:zotye:m10ev",
+    "model:zotye:m300",
+    "model:zotye:sr9",
+    "model:zotye:t100",
+    "model:zotye:t11",
+    "model:zotye:t200",
+    "model:zotye:t300",
+    "model:zotye:t500",
+    "model:zotye:t600",
+    "model:zotye:t600-coupe",
+    "model:zotye:t700",
+    "model:zotye:t800",
+    "model:zotye:ts5",
+    "model:zotye:v10",
+    "model:zotye:z100",
+    "model:zotye:z200",
+    "model:zotye:z200hb",
+    "model:zotye:z300",
+    "model:zotye:z360",
+    "model:zotye:z500",
+    "model:zotye:z560",
+    "model:zotye:z700",
+    "model:zotye:zotye-tt"
+  ],
+  "review_note": "2026-10-20：以最新 dist/vehicle-names-database.json 和全部 name_origins*.json 的 models / reviewed_model_ids 重新求差，精确审查 35 款当时尚无 name_origin 且未审查的 Zotye 车型；本文件中 1 款有正向官方释义、34 款记入 reviewed_model_ids，二者并集与目标集合完全相等。仅 SR7 找到符合标准的一手解释：众泰官网的命名发布稿明确称 SR 是 Sixth Revolutions 的缩写，取意“科技与革命”，并称 7 代表不断探索未知。官网同文还描述 S 系列面向年轻用户，但没有说明 S 字母单独的含义。官网关于 TS5 的文章只记录 A16 正式定名 TS5 和产品设计理念，没有解释 TS5 的语义；品牌页对“众泰 / ZOTYE”的释义属于品牌名，不延伸为各车型名的来源。大迈、芝麻、云100、江南TT等候选名称在众泰官网车型页、品牌/新能源介绍及官方站内新闻搜索中仅出现为车型名、产品信息或市场宣传，未找到制造商明确解释其命名由来的材料；对字母数字代号也未将类别、定位、发布时间或市场传闻推作词源。主要核查入口：众泰官方网站 https://www.zotye.com/；品牌释义页 https://www.zotye.com/brand/daguo.html；官方车型/品牌介绍页 https://www.zotye.com/brand/summary.html 与 https://www.zotye.com/brand/ne.html；SR7 官方命名发布稿 https://www.zotye.com/brand/newsinfo/492.html；TS5 官方定名稿 https://www.zotye.com/brand/search.html?search=%E5%91%BD%E5%90%8D 。"
+}

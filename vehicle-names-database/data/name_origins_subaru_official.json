@@ -1,0 +1,95 @@
+{
+  "models": [
+    {
+      "id": "model:subaru:tribeca",
+      "summary": {
+        "en": "Subaru says Tribeca comes from a New York neighborhood name, shortened from “Triangle Below Canal St.”",
+        "zh-CN": "SUBARU称，Tribeca 取自纽约街区名，是“Triangle Below Canal St.”（运河街以南三角地带）的缩写。",
+        "zh-TW": "SUBARU稱，Tribeca 取自紐約街區名，是「Triangle Below Canal St.」（運河街以南三角地帶）的縮寫。",
+        "ja": "SUBARUによると、Tribecaはニューヨークの街区名に由来し、「Triangle Below Canal St.」の略です。"
+      },
+      "source_language": "ja",
+      "source_title": "新型クロスオーバー車の名称を「SUBARU B9 TRIBECA」に決定",
+      "source_url": "https://www.subaru.co.jp/news/archives/04_10_12/04_12_17.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:sambar",
+      "summary": {
+        "en": "Subaru's official trivia says Sambar comes from the English name of the sambar deer; why the name was originally chosen is unknown.",
+        "zh-CN": "SUBARU 官方轶闻称，Sambar 取自水鹿的英文名；原先为何选用此名则不详。",
+        "zh-TW": "SUBARU 官方軼聞稱，Sambar 取自水鹿的英文名；最初為何選用此名則不詳。",
+        "ja": "SUBARU公式トリビアによると、サンバーは水鹿の英語名に由来しますが、当初の命名理由は不明です。"
+      },
+      "source_language": "ja",
+      "source_title": "SUBARUトリビア Vol.49 サンバーという車名の由来は「鹿」？",
+      "source_url": "https://members.subaru.jp/with/nakanohito/trivia/49.php",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:vivio",
+      "summary": {
+        "en": "Subaru's official trivia says VIVIO derives from “vivid” and also plays on the kei-car 660 cc class: VI–VI–0.",
+        "zh-CN": "SUBARU 官方轶闻称，VIVIO 源自英文 vivid（鲜活、生动），也以“VI・VI・0”呼应轻型车的 660cc 排量。",
+        "zh-TW": "SUBARU 官方軼聞稱，VIVIO 源自英文 vivid（鮮活、生動），也以「VI・VI・0」呼應輕型車的 660cc 排氣量。",
+        "ja": "SUBARU公式トリビアによると、VIVIOは英語の「VIVID」に由来し、「VI・VI・0」で軽自動車の660ccも表しています。"
+      },
+      "source_language": "ja",
+      "source_title": "SUBARUトリビア Vol.130 VIVIOという文字をよーく見てみると・・・",
+      "source_url": "https://members.subaru.jp/with/nakanohito/trivia/130.php",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:justy",
+      "summary": {
+        "en": "Subaru says JUSTY conveys a “just-size” compact car suited to a wide range of needs.",
+        "zh-CN": "SUBARU 说明，JUSTY 寓意尺寸恰当、能满足多种需求的紧凑型汽车。",
+        "zh-TW": "SUBARU 說明，JUSTY 寓意尺寸恰當、能滿足多種需求的緊湊型汽車。",
+        "ja": "SUBARUによると、JUSTYには幅広いニーズに合う「ちょうどいいサイズのコンパクトカー」という意味が込められています。"
+      },
+      "source_language": "ja",
+      "source_title": "JUSTYの車名の由来を教えてください。",
+      "source_url": "https://faq.subaru.jp/faq/show/2708?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:exiga",
+      "summary": {
+        "en": "Subaru says EXIGA is a coined name combining “EXCITING” and “ACTIVE.”",
+        "zh-CN": "SUBARU 说明，EXIGA 是由 EXCITING 与 ACTIVE 组合而成的造词。",
+        "zh-TW": "SUBARU 說明，EXIGA 是由 EXCITING 與 ACTIVE 組合而成的造詞。",
+        "ja": "SUBARUによると、EXIGAは「EXCITING」と「ACTIVE」を組み合わせた造語です。"
+      },
+      "source_language": "ja",
+      "source_title": "EXIGAの車名の由来を教えてください。",
+      "source_url": "https://faq.subaru.jp/faq/show/10737?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:legacy",
+      "summary": {
+        "en": "Subaru says LEGACY means “heritage” and reflects the brand's wish to create a car that leaves a lasting legacy.",
+        "zh-CN": "SUBARU 说明，LEGACY 意为“传承”，寄托了打造能够留下长久印记之车型的愿望。",
+        "zh-TW": "SUBARU 說明，LEGACY 意為「傳承」，寄託了打造能留下長久印記之車型的願望。",
+        "ja": "SUBARUによると、LEGACYは「遺産・伝承」を意味し、後世に残る車をつくりたいという願いが込められています。"
+      },
+      "source_language": "ja",
+      "source_title": "LEGACYの車名の由来を教えてください。",
+      "source_url": "https://faq.subaru.jp/faq/show/2696?site_domain=default",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:subaru:wrx",
+      "summary": {
+        "en": "Subaru explains WR as “World Rally Championship” and X as the RX designation used for a past sport grade.",
+        "zh-CN": "SUBARU 说明，WR 取自 World Rally Championship（世界拉力锦标赛），X 则对应其曾使用的运动级别名称 RX。",
+        "zh-TW": "SUBARU 說明，WR 取自 World Rally Championship（世界拉力錦標賽），X 則對應其曾使用的運動級別名稱 RX。",
+        "ja": "SUBARUによると、WRは「World Rally Championship」、Xは過去のスポーツグレード「RX」に由来します。"
+      },
+      "source_language": "ja",
+      "source_title": "WRXの車名の由来を教えてください。",
+      "source_url": "https://faq.subaru.jp/faq/show/2700?site_domain=default",
+      "canonical_name_column": "en"
+    }
+  ]
+}

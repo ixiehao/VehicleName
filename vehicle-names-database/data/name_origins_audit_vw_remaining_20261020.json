@@ -1,0 +1,102 @@
+{
+  "models": [
+    {
+      "id": "model:volkswagen:bora",
+      "explained_name_form": "Bora",
+      "summary": {
+        "en": "Volkswagen says Bora was named after a fresh Adriatic wind; the source does not explain the Chinese name 宝来.",
+        "zh-CN": "大众集团称，Bora 得名于亚得里亚海清新的风；来源未解释中文名“宝来”。",
+        "zh-TW": "福斯集團表示，Bora 得名於亞得里亞海清新的風；來源未解釋中文名「寶來」。",
+        "ja": "Volkswagenによると、Boraはアドリア海の爽やかな風にちなむ名前です。中国語名「宝来」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "1992 to 2015 – Globalisation of the Mobility Group",
+      "source_url": "https://www.volkswagen-group.com/en/volkswagen-chronicle-17351/1992-to-2015-globalisation-of-the-mobility-group-17360",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:0d2b26d330",
+      "explained_name_form": "Bora",
+      "summary": {
+        "en": "Volkswagen says the base name Bora comes from a fresh Adriatic wind; it does not explain “Classic” or the Chinese name 宝来经典.",
+        "zh-CN": "大众集团称，基础名称 Bora 得名于亚得里亚海清新的风；来源未解释“Classic”后缀或中文名“宝来经典”。",
+        "zh-TW": "福斯集團表示，基礎名稱 Bora 得名於亞得里亞海清新的風；來源未解釋「Classic」後綴或中文名「寶來經典」。",
+        "ja": "Volkswagenによると、基本名Boraはアドリア海の爽やかな風にちなみます。「Classic」と中国語名「宝来经典」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "1992 to 2015 – Globalisation of the Mobility Group",
+      "source_url": "https://www.volkswagen-group.com/en/volkswagen-chronicle-17351/1992-to-2015-globalisation-of-the-mobility-group-17360",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:62dbfd7604",
+      "explained_name_form": "Bora",
+      "summary": {
+        "en": "Volkswagen says the shared name Bora comes from a fresh Adriatic wind; it does not explain “EV” or the Chinese name 宝来·纯电.",
+        "zh-CN": "大众集团称，共用名称 Bora 得名于亚得里亚海清新的风；来源未解释“EV”或中文名“宝来·纯电”。",
+        "zh-TW": "福斯集團表示，共用名稱 Bora 得名於亞得里亞海清新的風；來源未解釋「EV」或中文名「寶來·純電」。",
+        "ja": "Volkswagenによると、共通名Boraはアドリア海の爽やかな風にちなみます。「EV」と中国語名「宝来·纯电」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "1992 to 2015 – Globalisation of the Mobility Group",
+      "source_url": "https://www.volkswagen-group.com/en/volkswagen-chronicle-17351/1992-to-2015-globalisation-of-the-mobility-group-17360",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:8c1b785494",
+      "explained_name_form": "Teramont",
+      "summary": {
+        "en": "Volkswagen Mexico explains Teramont as a blend of Spanish “montaña” (mountain) and Latin “terra” (earth); the source does not explain 途昂.",
+        "zh-CN": "大众墨西哥官网解释，Teramont 由西班牙语“montaña”（山）与拉丁语“terra”（土地）组合而成；来源未解释中文名“途昂”。",
+        "zh-TW": "福斯墨西哥官網說明，Teramont 由西班牙語「montaña」（山）與拉丁語「terra」（土地）組合而成；來源未解釋中文名「途昂」。",
+        "ja": "Volkswagenメキシコ公式によると、Teramontはスペイン語「montaña」（山）とラテン語「terra」（大地）の組み合わせです。中国語名「途昂」は説明されていません。"
+      },
+      "source_language": "es",
+      "source_title": "Camionetas y SUV Volkswagen y el significado de sus nombres",
+      "source_url": "https://www.vw.com.mx/es/experiencia/cultura/nombres-camionetas-vw.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:volkswagen:california",
+      "explained_name_form": "California",
+      "summary": {
+        "en": "Volkswagen says its California camper was named after the U.S. state; this source does not explain the separate Chinese rendering 大众California.",
+        "zh-CN": "大众官方称，California 露营车以美国加利福尼亚州命名；来源未解释中文写法“大众California”。",
+        "zh-TW": "福斯官方表示，California 露營車以美國加利福尼亞州命名；來源未解釋中文寫法「大眾California」。",
+        "ja": "Volkswagen公式によると、Californiaキャンピングカーは米国カリフォルニア州にちなんで命名されました。中国語表記「大众California」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "California meets California",
+      "source_url": "https://www.volkswagen-vans.co.uk/en/about-us/van-life/california-to-california.html",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:volkswagen:0730b95920",
+    "model:volkswagen:4457fd81fd",
+    "model:volkswagen:4b6165f538",
+    "model:volkswagen:7dfe91a19b",
+    "model:volkswagen:88a9a83a2b",
+    "model:volkswagen:9d75db3ffa",
+    "model:volkswagen:c-trek",
+    "model:volkswagen:crafter",
+    "model:volkswagen:fb680912cf",
+    "model:volkswagen:fcced1be1c",
+    "model:volkswagen:lamando",
+    "model:volkswagen:lavida",
+    "model:volkswagen:magotan",
+    "model:volkswagen:phev",
+    "model:volkswagen:phideon",
+    "model:volkswagen:polo",
+    "model:volkswagen:sagitar",
+    "model:volkswagen:sharan",
+    "model:volkswagen:t-cross",
+    "model:volkswagen:tharu",
+    "model:volkswagen:touran",
+    "model:volkswagen:volkswagen-06",
+    "model:volkswagen:volkswagen-07",
+    "model:volkswagen:volkswagen-08",
+    "model:volkswagen:volkswagen-09"
+  ],
+  "review_note": "Reviewed all 30 current Volkswagen models that had no name_origin and were not present in existing review sidecars. Added only direct OEM explanations: Volkswagen Group explicitly says Bora was named after a fresh Adriatic wind; Volkswagen Mexico explicitly derives Teramont from montaña + terra; Volkswagen Vans UK explicitly says the California camper took its name from the U.S. state. Applied the Bora source only to the Bora base-name variants and explicitly left Classic/EV and Chinese renderings unexplained. No direct official source was found for the remaining 25 names. Touran's detailed explanation appears in Volkswagen AG Self-study Programme 306, but the retrievable PDF is hosted by a third party, so it was excluded under the official-direct-source rule. Common-word meanings, inferred acronyms/suffixes, promotional copy, and third-party claims were not used."
+}

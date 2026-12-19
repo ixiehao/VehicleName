@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:coway:xuanjie",
+      "explained_name_form": "炫界",
+      "summary": {
+        "en": "Kaiyi explains the Chinese name 炫界: 炫 evokes dazzle, color and self-expression; 界 evokes a world without boundaries.",
+        "zh-CN": "凯翼官方释名：“炫”寓意炫酷、炫彩与真实自我；“界”寓意世界、疆界和潮流无界。",
+        "zh-TW": "凱翼官方釋名：「炫」寓意炫酷、炫彩與真我；「界」寓意世界、疆界和潮流無界。",
+        "ja": "Kaiyi公式は、中国語名「炫界」について、「炫」は輝き・彩り・自分らしさ、「界」は世界・境界と枠のない流行を表すと説明しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "凯翼新车FX11正式定名“炫界”",
+      "source_url": "https://www.kaiyihome.com/perspective/all/content_1630.jhtml"
+    },
+    {
+      "id": "model:zx:1949",
+      "explained_name_form": "1949",
+      "summary": {
+        "en": "ZX says its China-market series name “1949” refers to the year its predecessor was founded.",
+        "zh-CN": "中兴官方说明，中国市场系列名“1949”取自企业前身的创立年份。",
+        "zh-TW": "中興官方說明，中國市場系列名「1949」取自企業前身的創立年份。",
+        "ja": "中興汽車公式は、中国市場向けシリーズ名「1949」は同社の前身の創立年にちなむと説明しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大有不同 中兴皮卡闪耀媒体越野试驾品鉴会",
+      "source_url": "https://www.zxauto.com.cn/news_details/116.html"
+    },
+    {
+      "id": "model:zx:1986",
+      "explained_name_form": "1986",
+      "summary": {
+        "en": "ZX says its China-market series name “1986” marks the year China’s first pickup was built at the company.",
+        "zh-CN": "中兴官方说明，中国市场系列名“1986”对应中国首台皮卡在中兴诞生的年份。",
+        "zh-TW": "中興官方說明，中國市場系列名「1986」對應中國首輛皮卡在中興誕生的年份。",
+        "ja": "中興汽車公式は、中国市場向けシリーズ名「1986」は中国初のピックアップが同社で誕生した年を示すと説明しています。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "大有不同 中兴皮卡闪耀媒体越野试驾品鉴会",
+      "source_url": "https://www.zxauto.com.cn/news_details/116.html"
+    }
+  ]
+}

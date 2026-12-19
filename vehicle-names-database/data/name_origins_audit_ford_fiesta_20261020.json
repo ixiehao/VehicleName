@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:ford:fiesta",
+      "summary": {
+        "en": "Ford says Fiesta is Spanish for “party”; Henry Ford II chose it to mark the new production relationship with Spain.",
+        "zh-CN": "福特说明，Fiesta 在西班牙语中意为“节庆”；亨利·福特二世以此纪念福特与西班牙新建立的生产合作关系。",
+        "zh-TW": "福特說明，Fiesta 在西班牙語中意為「節慶」；亨利・福特二世以此紀念福特與西班牙新建立的生產合作關係。",
+        "ja": "Fordによると、Fiestaはスペイン語で「祭り」。Henry Ford IIはスペインとの新たな生産関係を記念してこの名を選びました。"
+      },
+      "source_language": "da",
+      "source_title": "Ford Fiesta fylder 40 år",
+      "source_url": "https://nyheder.ford.dk/pressreleases/ford-fiesta-fylder-40-aar-1566824",
+      "canonical_name_column": "en",
+      "explained_name_form": "Fiesta"
+    }
+  ]
+}

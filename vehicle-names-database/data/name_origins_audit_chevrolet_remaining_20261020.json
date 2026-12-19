@@ -1,0 +1,55 @@
+{
+  "models": [
+    {
+      "id": "model:chevrolet:seeker",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "星",
+      "summary": {
+        "en": "GM China says Seeker’s Chinese name 星迈罗 was selected through a public naming campaign and vote. It explains only 星 as symbolizing accompanying users toward an ideal life and embracing the stars and sea; it does not explain 迈罗 or the English name Seeker.",
+        "zh-CN": "GM中国官方称，中文名“星迈罗”由公开征集与投票产生；仅解释“星”象征陪伴用户追求理想幸福生活、拥抱星辰大海，未解释“迈罗”或英文名 Seeker 的由来。",
+        "zh-TW": "GM中國官方稱，中文名「星邁羅」由公開徵集與投票產生；僅解釋「星」象徵陪伴用戶追求理想幸福生活、擁抱星辰大海，未解釋「邁羅」或英文名 Seeker 的由來。",
+        "ja": "GM Chinaによると、中国語名「星迈罗」は一般公募と投票で選ばれました。「星」は、ユーザーが理想の暮らしを追い、星々と大海へ向かう姿を象徴します。「迈罗」と英語名Seekerの由来は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "雪佛兰全新SUV Seeker命名星迈罗 并开启预售",
+      "source_url": "https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2022/Sept/0901-chevrolet.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:chevrolet:1dca30ad12",
+    "model:chevrolet:34a16a42b3",
+    "model:chevrolet:aveo",
+    "model:chevrolet:bel-air",
+    "model:chevrolet:blazer",
+    "model:chevrolet:bolt-ev",
+    "model:chevrolet:camaro",
+    "model:chevrolet:caprice",
+    "model:chevrolet:captiva",
+    "model:chevrolet:cavalier",
+    "model:chevrolet:chevelle",
+    "model:chevrolet:cobalt",
+    "model:chevrolet:colorado",
+    "model:chevrolet:cruze",
+    "model:chevrolet:epica",
+    "model:chevrolet:equinox",
+    "model:chevrolet:express",
+    "model:chevrolet:impala",
+    "model:chevrolet:lova-rv",
+    "model:chevrolet:malibu",
+    "model:chevrolet:monza",
+    "model:chevrolet:niva",
+    "model:chevrolet:nova",
+    "model:chevrolet:orlando",
+    "model:chevrolet:plus",
+    "model:chevrolet:sail",
+    "model:chevrolet:seeker",
+    "model:chevrolet:sonic",
+    "model:chevrolet:spark",
+    "model:chevrolet:tahoe",
+    "model:chevrolet:trailblazer",
+    "model:chevrolet:traverse",
+    "model:chevrolet:trax",
+    "model:chevrolet:volt"
+  ],
+  "review_note": "2026-10-20：根据当日 dist 与全部 name_origins*.json 中的 models / reviewed_model_ids 重新求差，本批精确审查 34 款尚无释义且尚未审查的 Chevrolet 车型；reviewed_model_ids 完整覆盖该目标集合。仅 Seeker 的中国市场中文名有一项可限定范围的官方说明：GM中国称“星迈罗”经公开征集与投票产生，并明确解释“星”象征陪伴用户追求理想幸福生活、拥抱星辰大海；没有解释“迈罗”或英文 Seeker，因此释义只指向中文名中的“星”。来源：https://news.gm.com.cn/zh/home.detail.html/Pages/news/cn/zh/2022/Sept/0901-chevrolet.html 。其余车型未找到符合标准的直接命名释义。核查入口包括 Chevrolet 官方车型沿革页 https://www.chevrolet.com/content/chevrolet/na/us/en/index/legacy.html?imwidth=1920 及 GM Heritage Archive 车辆资料包目录 https://www.gm.com/heritage/archive/vehicle-information-kits；对照了官方 Camaro 退场稿（仅确认 Panther 是开发代号，并未解释 Camaro 名称：https://news.gm.com/home.detail.html/Pages/news/us/en/2023/mar/0322-camaro.html）、Impala 1994 资料包（说明名称由装饰级别转为独立车型，未说明名称词源：https://news.chevrolet.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/1994-Chevrolet-Impala.pdf）、Malibu 2001 修复资料包（记载车系沿革而非名称由来：https://news.chevrolet.com/content/dam/company/no_search/heritage-archive-docs/vehicle-information-kits/chevrolet/2001-Chevrolet-Malibu.pdf）及 MENLO 畅巡官方预售稿（介绍产品，未说明车辆是否因 Menlo Park 得名：https://www.saicmotor.com/chinese/xwzx/xwk/2019/52736.shtml）。近似线索一：某 Covisint 供应商门户页面载有科鲁泽 MONZA 上市稿，并称 MONZA 一词源自蒙扎赛道（https://sgmsupply.portal.covisint.com/-/-monza-8-99-11-99-?_82_languageId=en_US&_82_redirect=%2Fweb%2Fbuick%2Fsimple-theme&_82_struts_action=%2Flanguage%2Fview&inheritRedirect=true%3Fp_p_id&p_p_col_count=2&p_p_col_id=column-1&p_p_lifecycle=1&p_p_mode=view&p_p_state=normal&p_p_state=normal%3Fp_p_id%3D82）；但无法确认其为可追溯的公开制造商原始新闻页面，且未找到公开 GM/雪佛兰官方新闻站上的规范版本，故不收录。近似线索二：MENLO 官方广告文案提到爱迪生在 MENLO 点亮世界，但未明确说车型名取自 Menlo Park，不能据此推定。普通词义、地名/动物/物理单位联想、开发代号、车型历史、定位和营销口号均不作为名称来源。其余 34 款在 Chevrolet/GM Heritage 历史资料、官方新闻及相关市场车型/上市资料中核对；这些材料主要确认车型、发布时间、产品特征与历史沿革，没有满足“厂商明确说明该名为何命名”的证据。"
+}

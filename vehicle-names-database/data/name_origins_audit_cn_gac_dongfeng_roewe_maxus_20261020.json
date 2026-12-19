@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "id": "model:roewe:d5x",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Roewe D5X",
+      "explained_name_form": "D",
+      "summary": {
+        "en": "SAIC says the “D” in Roewe’s D-family name stands for Digital Empowerment, Durable Development, and Dream for Better Car Life; it identifies D5X as a D-family SUV.",
+        "zh-CN": "上汽将荣威“D家族”中的“D”解释为 Digital Empowerment、Durable Development 和 Dream For Better Car Life；官方将D5X列为D家族SUV。",
+        "zh-TW": "上汽將榮威「D家族」中的「D」解釋為 Digital Empowerment、Durable Development 和 Dream For Better Car Life；官方將D5X列為D家族SUV。",
+        "ja": "上汽は、Roeweの「Dファミリー」における「D」をDigital Empowerment、Durable Development、Dream for Better Car Lifeの略として説明し、D5Xを同ファミリーのSUVと位置づけています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威开启新能源“进取之道” “D家族”首发车型荣威D7今日上市",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2023/59204.shtml",
+      "supporting_sources": [
+        {
+          "source_title": "“入门即享长续航大动力” 荣威D5X DMH限时权益价10.98万起，插混SUV市场迎来“价值王者”",
+          "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2024/59717.shtml"
+        }
+      ]
+    },
+    {
+      "id": "model:roewe:rx5-max",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Roewe RX5 MAX",
+      "explained_name_form": "MAX",
+      "summary": {
+        "en": "SAIC defines “MAX” in the Roewe MAX series as “Make Attitude Xtreme” (“上乘品质，生而极致”); it names RX5 MAX as the series’ earlier model.",
+        "zh-CN": "上汽将荣威MAX系列的“MAX”解释为“Make Attitude Xtreme”，意为“上乘品质，生而极致”；官方称RX5 MAX为该系列的先行车型。",
+        "zh-TW": "上汽將榮威MAX系列的「MAX」解釋為「Make Attitude Xtreme」，意為「上乘品質，生而極致」；官方稱RX5 MAX為該系列的先行車型。",
+        "ja": "上汽はRoeweのMAXシリーズにおける「MAX」を「Make Attitude Xtreme」と説明し、「上質な品質で、極致を目指す」という意味を示しています。RX5 MAXを同シリーズの先行モデルとして挙げています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "荣威新车外观细节图首次曝光，命名荣威i6 MAX！",
+      "source_url": "https://www.saicmotor.com/chinese/xwzx/xwk/2020/53585.shtml"
+    }
+  ]
+}

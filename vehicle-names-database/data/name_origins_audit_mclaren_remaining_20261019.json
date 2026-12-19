@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "model:mclaren:w1",
+      "canonical_name_column": "en",
+      "canonical_name_form": "W1",
+      "explained_name_form": "W1",
+      "summary": {
+        "en": "McLaren says W1 embodies its World Championship mindset and joins the marque’s “1” car lineage; it does not expand the letters as an acronym.",
+        "zh-CN": "迈凯伦官方称，W1 体现品牌的世界冠军理念，并延续“1”系列车型；资料未将字母展开为缩写。",
+        "zh-TW": "麥拉倫官方表示，W1 體現品牌的世界冠軍理念，並延續「1」系列車款；資料未將字母展開為縮寫。",
+        "ja": "マクラーレン公式によると、W1は世界選手権を目指す姿勢を体現し、同社の「1」カーの系譜を継ぐ名称です。頭文字の略語展開は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The new McLaren '1' car: McLaren W1",
+      "source_url": "https://www.mclaren.com/cars/me_en/post/the-new-mclaren-1-car-mclaren-w1"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:mclaren:750s",
+    "model:mclaren:720s",
+    "model:mclaren:artura",
+    "model:mclaren:gt",
+    "model:mclaren:speedtail",
+    "model:mclaren:w1",
+    "model:mclaren:p1",
+    "model:mclaren:mp4-12c",
+    "model:mclaren:570s",
+    "model:mclaren:f1"
+  ],
+  "review_note": "2026-10-19：按当前车型数据及所有名称释义 sidecar 的差集，逐项复核 McLaren 的 10 款未覆盖车型。迈凯伦官方 W1 专题将其与品牌的世界冠军理念及“1”系列车型联系起来，故只记录官方实际说明，不把 W 解释成任何未证实的词语缩写。另核查迈凯伦官方车型档案、Artura、Speedtail 与 570S 产品资料；未直接解释其余车型名称，因此只记为已审，不从车型规格或普通词义推导词源。"
+}

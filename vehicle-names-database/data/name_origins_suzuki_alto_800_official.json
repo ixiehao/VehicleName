@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:suzuki:alto-800",
+      "summary": {
+        "en": "Suzuki says ALTO means “outstanding” or “excellent” in Italian.",
+        "zh-CN": "铃木称，ALTO 在意大利语中意为“出众、优秀”。",
+        "zh-TW": "鈴木稱，ALTO 在義大利語中意為「出眾、優秀」。",
+        "ja": "スズキによると、ALTOはイタリア語で「秀でた」「優れた」という意味。"
+      },
+      "source_language": "ja",
+      "source_title": "スズキ四輪車 車名の由来",
+      "source_url": "https://www.suzuki.co.jp/corporate/faq/car/name.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

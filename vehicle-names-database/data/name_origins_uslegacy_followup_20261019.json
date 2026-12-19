@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:buick:century",
+      "summary": {
+        "en": "GM says Buick named the 1936 Century for its ability to cruise at 100 mph.",
+        "zh-CN": "通用汽车称，1936 年别克 Century 因可巡航 100 英里/小时而得名。",
+        "zh-TW": "通用汽車稱，1936 年別克 Century 因可巡航 100 英里／小時而得名。",
+        "ja": "GMによると、1936年型ビュイックCenturyは時速100マイルで巡航できることから名付けられました。"
+      },
+      "source_language": "en",
+      "source_title": "1955 Buick Century Hardtop",
+      "source_url": "https://www.gm.com/heritage/collection/buick/1955-buick-century-hardtop",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:pontiac:firebird",
+      "summary": {
+        "en": "GM says its Firebird concept program gave the name to Pontiac’s pony cars beginning in 1967.",
+        "zh-CN": "通用汽车称，Firebird 概念车计划自 1967 年起将这个名称用于庞蒂亚克跑车。",
+        "zh-TW": "通用汽車稱，Firebird 概念車計畫自 1967 年起將此名稱用於龐帝克跑車。",
+        "ja": "GMによると、Firebirdコンセプト計画の名は1967年からポンティアックのポニーカーに受け継がれました。"
+      },
+      "source_language": "en",
+      "source_title": "1958 Firebird III",
+      "source_url": "https://www.gm.com/heritage/collection/gm-concept/1958-firebird-III",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:pontiac:gto",
+      "summary": {
+        "en": "GM says Pontiac chose GTO as a bold performance claim against Ferrari’s 250 GTO.",
+        "zh-CN": "通用汽车称，庞蒂亚克采用 GTO 之名，是以法拉利 250 GTO 为标杆，彰显性能主张。",
+        "zh-TW": "通用汽車稱，龐帝克採用 GTO 之名，是以法拉利 250 GTO 為標竿，彰顯性能主張。",
+        "ja": "GMによると、ポンティアックはフェラーリ250 GTOに対抗する性能アピールとしてGTOの名を選びました。"
+      },
+      "source_language": "en",
+      "source_title": "Retro Rides: Muscling into the future with the 1964 Pontiac GTO",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2025/sep/0917-Retro-Rides-Muscling-future-1964-Pontiac-GTO.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:jeep:avenger",
+      "summary": {
+        "en": "Jeep says its Europe-focused Avenger name means “avenger” and had appeared on Dodge and Chrysler models before.",
+        "zh-CN": "Jeep 官方称，面向欧洲的 Avenger 意为“复仇者”，此前也用于 Dodge 和 Chrysler 车型。",
+        "zh-TW": "Jeep 官方稱，面向歐洲的 Avenger 意為「復仇者」，此前也用於 Dodge 和 Chrysler 車型。",
+        "ja": "Jeepによると、欧州向けAvengerは「復讐者」を意味し、以前はDodgeとChryslerの車名にも使われていました。"
+      },
+      "source_language": "pt",
+      "source_title": "A aventura, o espírito de exploração e as lendas nos nomes dos modelos Jeep®",
+      "source_url": "https://www.media.stellantis.com/uploads/pt/attachment/aventuraexploracaoelendanosnomesdajeep-689318a0ded7b.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:jeep:wagoneer",
+      "summary": {
+        "en": "Jeep traces the Wagoneer name to 1963, linking it to U.S. station-wagon heritage and westward pioneers.",
+        "zh-CN": "Jeep 称，Wagoneer 之名始于 1963 年，关联美国旅行车传统与向西迁徙的拓荒者。",
+        "zh-TW": "Jeep 稱，Wagoneer 之名始於 1963 年，連結美國旅行車傳統與向西遷徙的拓荒者。",
+        "ja": "Jeepによると、Wagoneerの名は1963年に始まり、米国のステーションワゴン文化と西進した開拓者に結び付いています。"
+      },
+      "source_language": "pt",
+      "source_title": "A aventura, o espírito de exploração e as lendas nos nomes dos modelos Jeep®",
+      "source_url": "https://www.media.stellantis.com/uploads/pt/attachment/aventuraexploracaoelendanosnomesdajeep-689318a0ded7b.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:jeep:grand-wagoneer",
+      "summary": {
+        "en": "Jeep traces the Wagoneer name component to 1963, linking it to U.S. station-wagon heritage and westward pioneers.",
+        "zh-CN": "Jeep 称，Wagoneer 这一名称部分始于 1963 年，关联美国旅行车传统与向西迁徙的拓荒者。",
+        "zh-TW": "Jeep 稱，Wagoneer 這個名稱部分始於 1963 年，連結美國旅行車傳統與向西遷徙的拓荒者。",
+        "ja": "Jeepによると、車名のWagoneer部分は1963年に始まり、米国のステーションワゴン文化と西進した開拓者に結び付いています。"
+      },
+      "source_language": "pt",
+      "source_title": "A aventura, o espírito de exploração e as lendas nos nomes dos modelos Jeep®",
+      "source_url": "https://www.media.stellantis.com/uploads/pt/attachment/aventuraexploracaoelendanosnomesdajeep-689318a0ded7b.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:jeep:wagoneer-s",
+      "summary": {
+        "en": "Jeep traces the Wagoneer name component to 1963, linking it to U.S. station-wagon heritage and westward pioneers.",
+        "zh-CN": "Jeep 称，Wagoneer 这一名称部分始于 1963 年，关联美国旅行车传统与向西迁徙的拓荒者。",
+        "zh-TW": "Jeep 稱，Wagoneer 這個名稱部分始於 1963 年，連結美國旅行車傳統與向西遷徙的拓荒者。",
+        "ja": "Jeepによると、車名のWagoneer部分は1963年に始まり、米国のステーションワゴン文化と西進した開拓者に結び付いています。"
+      },
+      "source_language": "pt",
+      "source_title": "A aventura, o espírito de exploração e as lendas nos nomes dos modelos Jeep®",
+      "source_url": "https://www.media.stellantis.com/uploads/pt/attachment/aventuraexploracaoelendanosnomesdajeep-689318a0ded7b.pdf",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:gmc:hummer-ev",
+      "summary": {
+        "en": "GMC presents the HUMMER EV as a continuation of the HUMMER nameplate’s 25-year legacy.",
+        "zh-CN": "GMC 将 HUMMER EV 定位为 HUMMER 名称 25 年传承的延续。",
+        "zh-TW": "GMC 將 HUMMER EV 定位為 HUMMER 名稱 25 年傳承的延續。",
+        "ja": "GMCはHUMMER EVを、25年続くHUMMERの名を受け継ぐモデルとして紹介しています。"
+      },
+      "source_language": "en",
+      "source_title": "GMC celebrates 25 years of HUMMER nameplate with limited-run HUMMER EV ICON | 25",
+      "source_url": "https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2026/jul/0715-gmc-celebrates-25-years-hummer.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

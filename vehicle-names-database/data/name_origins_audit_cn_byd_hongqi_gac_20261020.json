@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:byd:fangchengbao-tai-7",
+      "summary": {
+        "en": "In a BYD investor-relations record, the company says “Fangchengbao” expresses using the professional insight and spirit of exploring the digital world to seek personalized change in cars and users’ lives. This explains the brand-name prefix only, not “Tai 7.”",
+        "zh-CN": "比亚迪投资者关系记录称，“方程豹”意在以探索数字世界的专业智慧与精神，求解汽车和用户生活的个性化变革。这里只解释品牌名前缀，不解释“钛7”。",
+        "zh-TW": "比亞迪投資者關係紀錄稱，「方程豹」意在以探索數位世界的專業智慧與精神，求解汽車和用戶生活的個性化變革。此處僅解釋品牌名前綴，不解釋「鈦7」。",
+        "ja": "BYDの投資家向け活動記録によると、「方程豹」にはデジタル世界を探求する専門的な知恵と精神で、自動車とユーザーの暮らしの個性化を切り開く意図があります。ここではブランド名の部分だけを説明し、「钛7」は対象外です。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "比亚迪股份有限公司投资者关系活动记录表（编号：2023-82）",
+      "source_url": "https://static.cninfo.com.cn/finalpage/2023-12-21/1218686298.PDF",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "方程豹"
+    },
+    {
+      "id": "model:byd:yangwang-u8",
+      "summary": {
+        "en": "In an official BYD article, Yangwang’s performance-development manager describes “仰望” as a posture and an action, connecting it to looking up at the stars and exploration. This explains the brand-name prefix only, not “U8.”",
+        "zh-CN": "比亚迪官方文章中，仰望汽车性能开发部经理称“仰望”是一种姿态和动作，并联系到仰望星空与探索。这里只解释品牌名前缀，不解释“U8”。",
+        "zh-TW": "比亞迪官方文章中，仰望汽車性能開發部經理稱「仰望」是一種姿態和動作，並聯繫到仰望星空與探索。此處僅解釋品牌名前綴，不解釋「U8」。",
+        "ja": "BYD公式記事で、仰望の性能開発部門責任者は「仰望」を姿勢であり動作でもあると述べ、星空を見上げることと探求に結び付けています。ここではブランド名の部分だけを説明し、「U8」は対象外です。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "BYD CLUB D-Talk：跨界灵感对话，共同「向上生长」",
+      "source_url": "https://www.byd.com/cn/news/2023/detail482",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "仰望"
+    },
+    {
+      "id": "model:byd:yangwang-u9",
+      "summary": {
+        "en": "In an official BYD article, Yangwang’s performance-development manager describes “仰望” as a posture and an action, connecting it to looking up at the stars and exploration. This explains the brand-name prefix only, not “U9.”",
+        "zh-CN": "比亚迪官方文章中，仰望汽车性能开发部经理称“仰望”是一种姿态和动作，并联系到仰望星空与探索。这里只解释品牌名前缀，不解释“U9”。",
+        "zh-TW": "比亞迪官方文章中，仰望汽車性能開發部經理稱「仰望」是一種姿態和動作，並聯繫到仰望星空與探索。此處僅解釋品牌名前綴，不解釋「U9」。",
+        "ja": "BYD公式記事で、仰望の性能開発部門責任者は「仰望」を姿勢であり動作でもあると述べ、星空を見上げることと探求に結び付けています。ここではブランド名の部分だけを説明し、「U9」は対象外です。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "BYD CLUB D-Talk：跨界灵感对话，共同「向上生长」",
+      "source_url": "https://www.byd.com/cn/news/2023/detail482",
+      "canonical_name_column": "zh-CN",
+      "explained_name_form": "仰望"
+    }
+  ]
+}

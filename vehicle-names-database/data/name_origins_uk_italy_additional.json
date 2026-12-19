@@ -1,0 +1,199 @@
+{
+  "models": [
+    {
+      "id": "model:aston-martin:vantage",
+      "summary": {
+        "en": "Aston Martin first used Vantage for an uprated DB2 engine package in 1950; it became a model designation in 1964.",
+        "zh-CN": "阿斯顿·马丁于 1950 年先将 Vantage 用作 DB2 强化发动机套件名称；1964 年它首次成为车型名称。",
+        "zh-TW": "Aston Martin於1950年先將Vantage用作DB2強化引擎套件名稱；1964年它首次成為車款名稱。",
+        "ja": "Aston Martinは1950年にVantageをDB2の高出力エンジン仕様名として使い始め、1964年に初めて車名に採用しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Introducing new Vantage: Engineered for real drivers",
+      "source_url": "https://media.astonmartin.com/introducing-new-vantage-engineered-for-real-drivers/?lang=eng"
+    },
+    {
+      "id": "model:aston-martin:rapide",
+      "summary": {
+        "en": "Aston Martin says its Rapide models take their name from the heritage Lagonda M45R Rapide.",
+        "zh-CN": "阿斯顿·马丁表示，Rapide 车型沿用了经典车型 Lagonda M45R Rapide 的名称。",
+        "zh-TW": "Aston Martin表示，Rapide車款沿用了經典車型Lagonda M45R Rapide的名稱。",
+        "ja": "Aston Martinによると、Rapideの車名は往年のLagonda M45R Rapideに由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Aston Martin Lagonda Registration Document",
+      "source_url": "https://www.astonmartin.com/-/media/corporate/corporatearchive/documents/aston-martin-lagonda---registration-document---29-08-2018.pdf?rev=008a1953fb804895879137a6478813cf"
+    },
+    {
+      "id": "model:jaguar:xe",
+      "summary": {
+        "en": "Jaguar says XE follows the alphabetical progression of its XF and XJ saloon names.",
+        "zh-CN": "捷豹表示，XE 按字母顺序与 XF、XJ 组成轿车命名序列。",
+        "zh-TW": "Jaguar表示，XE按字母順序與XF、XJ組成房車命名序列。",
+        "ja": "Jaguarによると、XEはXF、XJとアルファベット順に並ぶセダンの車名です。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "捷豹正式公布旗下全新中型豪华运动轿车名称为捷豹XE",
+      "source_url": "https://media.jlr.com/archive-jaguar/zh-cn/news/2014/03/jiebaozhengshigongbuqixiaquanxinzhongxinghaohuayundongjiaochemingchengweijiebaoxe"
+    },
+    {
+      "id": "model:jaguar:f-pace",
+      "summary": {
+        "en": "Jaguar says F-PACE draws on its founding ideals: Grace, Pace and Space.",
+        "zh-CN": "捷豹明确表示，F-PACE 的命名源自品牌理念 Grace、Pace、Space（优雅、速度与空间）。",
+        "zh-TW": "Jaguar明確表示，F-PACE的命名源自品牌理念Grace、Pace、Space（優雅、速度與空間）。",
+        "ja": "Jaguarによると、F-PACEの名称はブランドの理念「Grace, Pace and Space」に由来します。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "捷豹全新跑车型运动多功能车正式命名为F-PACE 将于2016年重磅发布",
+      "source_url": "https://media.jlr.com/jaguar/zh-cn/news/2015/01/jiebaoquanxinpaochexingyundongduogongnengchezhengshimingmingweif-pace"
+    },
+    {
+      "id": "model:land-rover:range-rover",
+      "summary": {
+        "en": "Land Rover says stylist Tony Poole coined the Range Rover name after alternatives including Panther and Leopard were rejected.",
+        "zh-CN": "路虎表示，Panther、Leopard 等备选名称被否决后，设计师 Tony Poole 提出了 Range Rover 之名。",
+        "zh-TW": "Land Rover表示，Panther、Leopard等備選名稱被否決後，設計師Tony Poole提出了Range Rover之名。",
+        "ja": "Land Roverによると、PantherやLeopardなどの候補が退けられた後、デザイナーのTony PooleがRange Roverの名を考案しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Range Rover Celebrates Its 40th Birthday",
+      "source_url": "https://media.jlr.com/range-rover/en-gb/news/2010/06/range-rover-celebrates-its-40th-birthday"
+    },
+    {
+      "id": "model:lamborghini:urus",
+      "summary": {
+        "en": "Lamborghini says Urus comes from Latin urus, referring to the aurochs, an ancestor of modern cattle.",
+        "zh-CN": "兰博基尼称，Urus 源自拉丁语 urus，指欧洲原牛——现代牛类的祖先。",
+        "zh-TW": "藍寶堅尼表示，Urus源自拉丁語urus，指歐洲原牛——現代牛類的祖先。",
+        "ja": "Lamborghiniによると、Urusは現代のウシの祖先であるオーロックスを指すラテン語「urus」に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Lamborghini Super SUVs: From LM002 to Urus SE",
+      "source_url": "https://www.lamborghini.com/jp-en/%E3%83%8B%E3%83%A5%E3%83%BC%E3%82%B9/lamborghini-super-suvs-lm002-urus-se"
+    },
+    {
+      "id": "model:lamborghini:huracan",
+      "summary": {
+        "en": "Lamborghini says Huracán was named after a famous bull celebrated for its courage.",
+        "zh-CN": "兰博基尼称，Huracán 得名于一头以勇猛著称的著名斗牛。",
+        "zh-TW": "藍寶堅尼表示，Huracán得名於一頭以勇猛著稱的著名鬥牛。",
+        "ja": "Lamborghiniによると、Huracánは勇猛さで知られた有名な闘牛にちなんで名付けられました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Huracán (R)evolution: a story of technology and innovation",
+      "source_url": "https://www.lamborghini.com/cn-en/%E6%96%B0%E9%97%BB/huracan-revolution-a-story-of-technology-and-innovation"
+    },
+    {
+      "id": "model:lamborghini:aventador",
+      "summary": {
+        "en": "Lamborghini says the bull Aventador was named most valiant at a 1993 Zaragoza bullfight, inspiring the car's name.",
+        "zh-CN": "兰博基尼称，名为 Aventador 的斗牛在 1993 年萨拉戈萨斗牛赛中被评为最勇猛，这启发了车名。",
+        "zh-TW": "藍寶堅尼表示，名為Aventador的鬥牛在1993年薩拉戈薩鬥牛賽中被評為最勇猛，這啟發了車名。",
+        "ja": "Lamborghiniによると、1993年のサラゴサの闘牛で最も勇敢とされた雄牛Aventadorにちなみ、車名が付けられました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Lamborghini Aventador: 10 innovations in 10 years",
+      "source_url": "https://www.lamborghini.com/ru-en/%D0%BD%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8/lamborghini-aventador-10-innovations-in-10-years"
+    },
+    {
+      "id": "model:lamborghini:gallardo",
+      "summary": {
+        "en": "Lamborghini says Gallardo takes its name from a famous breed of fighting bull.",
+        "zh-CN": "兰博基尼称，Gallardo 的名称取自一种著名的斗牛品种。",
+        "zh-TW": "藍寶堅尼表示，Gallardo的名稱取自一種著名的鬥牛品種。",
+        "ja": "Lamborghiniによると、Gallardoの名は有名な闘牛の品種に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Pre-Owned Lamborghini Gallardo for Sale",
+      "source_url": "https://preowned.lamborghini.com/en_us/models/gallardo"
+    },
+    {
+      "id": "model:lamborghini:countach",
+      "summary": {
+        "en": "Lamborghini says Countach comes from a Piedmontese exclamation expressing amazement and admiration.",
+        "zh-CN": "兰博基尼称，Countach 源自皮埃蒙特语中表达惊叹与赞赏的感叹词。",
+        "zh-TW": "藍寶堅尼表示，Countach源自皮埃蒙特語中表達驚嘆與讚賞的感嘆詞。",
+        "ja": "Lamborghiniによると、Countachは驚きや感嘆を表すピエモンテ語の感動詞に由来します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Milestones",
+      "source_url": "https://www.lamborghini.com/en-en/history/milestones"
+    },
+    {
+      "id": "model:maserati:quattroporte",
+      "summary": {
+        "en": "Maserati explains that Quattroporte is Italian for “four doors.”",
+        "zh-CN": "玛莎拉蒂说明，Quattroporte 在意大利语中意为“四扇门”。",
+        "zh-TW": "Maserati說明，Quattroporte在義大利語中意為「四扇門」。",
+        "ja": "Maseratiによると、Quattroporteはイタリア語で「4つのドア」を意味します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Quattroporte I (First Series)",
+      "source_url": "https://www.maserati.com/us/en/brand/maserati-classic-cars/quattroporte/quattroporte-i-first-series"
+    },
+    {
+      "id": "model:maserati:mc20",
+      "summary": {
+        "en": "Maserati says MC stands for Maserati Corse and 20 refers to 2020, the start of a new phase for the brand.",
+        "zh-CN": "玛莎拉蒂说明，MC 是 Maserati Corse 的缩写，20 指 2020 年，也就是品牌新阶段的起点。",
+        "zh-TW": "Maserati說明，MC是Maserati Corse的縮寫，20指2020年，也就是品牌新階段的起點。",
+        "ja": "Maseratiによると、MCはMaserati Corseの略で、20はブランドの新たな段階が始まった2020年を指します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Maserati MC20 (2020): The new super sports car",
+      "source_url": "https://www.maserati.com/us/en/news/mc20-new-maserati-super-sports-car-2020"
+    },
+    {
+      "id": "model:maserati:mc12",
+      "summary": {
+        "en": "Maserati says MC stands for Maserati Corse and 12 refers to the V12 engine.",
+        "zh-CN": "玛莎拉蒂说明，MC 是 Maserati Corse 的缩写，12 指 V12 发动机。",
+        "zh-TW": "Maserati表示，MC是Maserati Corse的縮寫，12代表V12引擎。",
+        "ja": "Maseratiによると、MCはMaserati Corseの略で、12はV12エンジンを指します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "MC20 Icona & Leggenda Celebrate 20 Years of MC12",
+      "source_url": "https://www.maserati.com/ae/en/brand/stories-of-audacity/mc20-icona-and-mc20-leggenda-celebrate-20-years-of-mc12"
+    },
+    {
+      "id": "model:mini:countryman",
+      "summary": {
+        "en": "MINI says the Countryman name reflects the marque's British roots and revives a versatile classic Mini variant first sold in 1960.",
+        "zh-CN": "MINI 表示，Countryman 之名呼应品牌的英国根源，并延续了 1960 年上市的经典 Mini 多用途车型名称。",
+        "zh-TW": "MINI表示，Countryman之名呼應品牌的英國根源，並延續了1960年上市的經典Mini多用途車款名稱。",
+        "ja": "MINIによると、Countrymanの名はブランドの英国的ルーツを反映し、1960年に登場したクラシックMiniの多用途モデル名を受け継いでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The MINI Countryman",
+      "source_url": "https://www.press.bmwgroup.com/south-africa/article/detail/T0129711EN/the-mini-countryman?language=en"
+    },
+    {
+      "id": "model:rolls-royce:dawn",
+      "summary": {
+        "en": "Rolls-Royce says Dawn was chosen for its associations with new beginnings, fresh opportunities and glorious vistas; it also revives Silver Dawn.",
+        "zh-CN": "劳斯莱斯称，Dawn 因寓意新的开始、崭新机遇与开阔景致而获选，也延续了 Silver Dawn 的名称。",
+        "zh-TW": "Rolls-Royce表示，Dawn因寓意新的開始、嶄新機會與開闊景致而獲選，也延續了Silver Dawn的名稱。",
+        "ja": "Rolls-Royceによると、Dawnは新たな始まりや機会、広がる景色を連想させる名として選ばれ、Silver Dawnの名も受け継いでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "ROLLS-ROYCE DAWN – UNCOMPROMISED DROPHEAD LUXURY",
+      "source_url": "https://www.press.rolls-roycemotorcars.com/rolls-royce-motor-cars-pressclub/article/detail/T0233267EN/rolls-royce-dawn-%E2%80%93-uncompromised-drophead-luxury"
+    }
+  ]
+}

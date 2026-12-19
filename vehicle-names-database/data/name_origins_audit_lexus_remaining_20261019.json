@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:lexus:es",
+      "canonical_name_column": "en",
+      "canonical_name_form": "ES",
+      "explained_name_form": "ES",
+      "summary": {
+        "en": "Lexus says the original ES 250 name meant “Executive Sedan”; 250 referred to its 2.5-liter engine.",
+        "zh-CN": "雷克萨斯官方称，最初的 ES 250 中，ES 指“Executive Sedan”（行政轿车），250 对应 2.5 升发动机。",
+        "zh-TW": "凌志官方表示，最初的 ES 250 中，ES 指「Executive Sedan」（行政房車），250 對應 2.5 升引擎。",
+        "ja": "レクサス公式によると、初代ES 250のESは「Executive Sedan」を意味し、250は2.5リッターエンジンを表していました。"
+      },
+      "source_language": "en",
+      "source_title": "Lexus Celebrates 20 Years In The UK",
+      "source_url": "https://media.lexus.co.uk/lexus-celebrates-20-years-in-the-uk/"
+    },
+    {
+      "id": "model:lexus:lm",
+      "canonical_name_column": "en",
+      "canonical_name_form": "LM",
+      "explained_name_form": "LM",
+      "summary": {
+        "en": "Lexus identifies LM as “Luxury Mover,” its luxury MPV concept.",
+        "zh-CN": "雷克萨斯官方将 LM 解释为“Luxury Mover”，即豪华多用途车型。",
+        "zh-TW": "凌志官方將 LM 解釋為「Luxury Mover」，即豪華多功能車款。",
+        "ja": "レクサス公式はLMを「Luxury Mover」と説明しており、豪華ミニバンの位置づけを示します。"
+      },
+      "source_language": "en",
+      "source_title": "LM - Lexus Media Site",
+      "source_url": "https://media.lexus.co.uk/vehicles/lm-2023-current/"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:lexus:es",
+    "model:lexus:gx",
+    "model:lexus:lc",
+    "model:lexus:lm",
+    "model:lexus:lx",
+    "model:lexus:nx",
+    "model:lexus:rc",
+    "model:lexus:rz",
+    "model:lexus:tx"
+  ],
+  "review_note": "2026-10-19：按当前主车型与全部既有 name_origins*.json 求差，逐项复核 9 款未覆盖的 Lexus 车型。Lexus UK 官方资料称 ES 250 的名称中，ES 是 Executive Sedan，250 对应 2.5 升发动机：https://media.lexus.co.uk/lexus-celebrates-20-years-in-the-uk/ 。Lexus UK 官方 LM 车型页直接将 LM 标注为 Luxury Mover：https://media.lexus.co.uk/vehicles/lm-2023-current/ 。对 GX、LC、LX、NX、RC、RZ、TX，查阅了 Lexus/Toyota 官方车型介绍与发布资料；它们描述了车型级别、产品定位或技术，但没有明确说字母缩写代表什么。尤其 NX 被描述为 nimble urban crossover、LC 被称作 luxury coupe，这些只是车型描述，官方资料未明示为名称展开，故不据此推断缩写。参考官方资料：https://pressroom.lexus.com/all-new-lexus-lc-500-coupe/ 、https://global.toyota/en/newsroom/lexus/37204829.html 、https://global.toyota/en/newsroom/lexus/39292258.html 。"
+}

@@ -1,0 +1,49 @@
+{
+  "models": [
+    {
+      "id": "model:baic:zhixing",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "智行",
+      "explained_name_form": "智",
+      "summary": {
+        "en": "BAIC's project lead says the name was chosen to emphasize “智” (“intelligence”); the source does not explain “行” or give a full etymology.",
+        "zh-CN": "北京汽车智行项目负责人称，采用“智行”这个名字是为了突出“智”；官方资料未说明“行”的命名含义。",
+        "zh-TW": "北京汽車智行項目負責人表示，採用「智行」之名是為了突出「智」；官方資料未說明「行」的命名含義。",
+        "ja": "北京汽車の智行プロジェクト責任者は、名称で「智」（知性）を強調するためだと説明しています。「行」の由来は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "北汽绅宝杨学光：做好自主品牌不能心急，用“智行”推动绅宝前行",
+      "source_url": "https://www.baicmotor.com/wap/news/content/id/170.html"
+    },
+    {
+      "id": "model:faw:t80",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "解放T80",
+      "explained_name_form": "解放",
+      "summary": {
+        "en": "FAW Jiefang's company profile says the “解放” brand was named by Mao Zedong; it does not explain the T80 suffix.",
+        "zh-CN": "一汽解放公司资料称，“解放”品牌由毛泽东主席亲自命名；未解释T80后缀。",
+        "zh-TW": "一汽解放公司資料稱，「解放」品牌由毛澤東主席親自命名；未解釋T80後綴。",
+        "ja": "一汽解放の企業資料によると、ブランド名「解放」は毛沢東主席が命名しました。T80の部分は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "一汽解放集团股份有限公司",
+      "source_url": "https://static.cninfo.com.cn/finalpage/enpage/000800_1.pdf"
+    },
+    {
+      "id": "model:faw:t90",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "解放T90",
+      "explained_name_form": "解放",
+      "summary": {
+        "en": "FAW Jiefang's company profile says the “解放” brand was named by Mao Zedong; it does not explain the T90 suffix.",
+        "zh-CN": "一汽解放公司资料称，“解放”品牌由毛泽东主席亲自命名；未解释T90后缀。",
+        "zh-TW": "一汽解放公司資料稱，「解放」品牌由毛澤東主席親自命名；未解釋T90後綴。",
+        "ja": "一汽解放の企業資料によると、ブランド名「解放」は毛沢東主席が命名しました。T90の部分は説明されていません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "一汽解放集团股份有限公司",
+      "source_url": "https://static.cninfo.com.cn/finalpage/enpage/000800_1.pdf"
+    }
+  ]
+}

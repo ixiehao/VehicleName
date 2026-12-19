@@ -1,0 +1,56 @@
+{
+  "models": [
+    {
+      "id": "model:maxus:maxus-euniq-7",
+      "summary": {
+        "en": "In explaining EUNIQ 5, SAIC MAXUS says EUNIQ combines E and “UNIQ”; here this covers the shared name stem, not the “7.”",
+        "zh-CN": "上汽大通释名 EUNIQ 5 时称，EUNIQ 由 E 与 UNIQ 组成；此处仅解释共用词根，不解释数字“7”。",
+        "zh-TW": "上汽大通解釋 EUNIQ 5 名稱時表示，EUNIQ 由 E 與 UNIQ 組成；此處僅解釋共用詞根，不解釋數字「7」。",
+        "ja": "上汽大通はEUNIQ 5の説明で、EUNIQはEと「UNIQ」の組み合わせとしています。ここでは共通の語幹のみを示し、「7」の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "前瞻科技引领低碳出行 首款纯电动家旅MPV上汽MAXUS EUNIQ 5正式下线",
+      "source_url": "https://www.saicmotor.com/m/xwzx/xwk/2019/52394.shtml",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:foton:7008502ca1",
+      "summary": {
+        "en": "Foton says the “Mars” name represents breaking boundaries and exploring new horizons in life.",
+        "zh-CN": "福田称，“火星”寓意打破边界、探索人生新境界。",
+        "zh-TW": "福田表示，「火星」寓意打破界線、探索人生新境界。",
+        "ja": "福田によると、「火星」の名には、境界を越え、人生の新たな境地を探る意味が込められています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "打破边界，探索人生新境界，火星7引领行业再进化",
+      "source_url": "https://pickup.foton.com.cn/tunland/static/html/G2G1Muje9f5KZ61eY3bEtc.html?navNum=6",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:foton:phev",
+      "summary": {
+        "en": "Foton says the “Mars” name represents breaking boundaries and exploring new horizons in life; the source does not explain “PHEV.”",
+        "zh-CN": "福田称，“火星”寓意打破边界、探索人生新境界；来源未解释“PHEV”。",
+        "zh-TW": "福田表示，「火星」寓意打破界線、探索人生新境界；來源未解釋「PHEV」。",
+        "ja": "福田によると、「火星」には境界を越え、人生の新たな境地を探る意味が込められています。「PHEV」の説明はありません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "打破边界，探索人生新境界，火星7引领行业再进化",
+      "source_url": "https://pickup.foton.com.cn/tunland/static/html/G2G1Muje9f5KZ61eY3bEtc.html?navNum=6",
+      "canonical_name_column": "zh-CN"
+    },
+    {
+      "id": "model:forthing:youting",
+      "summary": {
+        "en": "Dongfeng named the seven-seat family vehicle “Youting” (“Yacht”), linking it to yacht-inspired styling and a more comfortable family-travel experience.",
+        "zh-CN": "东风风行将这款7座家用车命名为“游艇”，并以游艇元素设计和舒适家庭出行体验诠释这一名称。",
+        "zh-TW": "東風風行將這款7座家用車命名為「遊艇」，並以遊艇元素設計和舒適家庭出行體驗詮釋此名稱。",
+        "ja": "東風風行は7人乗りファミリーカーを「游艇（ヨット）」と命名し、ヨットを取り入れたデザインと快適な家族旅行体験に結び付けています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "东风风行全新车型正式命名“风行·游艇”",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20211122_1433.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

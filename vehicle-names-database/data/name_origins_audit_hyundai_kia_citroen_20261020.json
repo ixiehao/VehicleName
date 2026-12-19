@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:festa",
+      "summary": {
+        "en": "Hyundai's Russian newsroom says LAFESTA means “festival” in Italian.",
+        "zh-CN": "现代俄罗斯官网说明，LAFESTA 在意大利语中意为“节日”。",
+        "zh-TW": "現代俄羅斯官網說明，LAFESTA 在義大利語中意為「節日」。",
+        "ja": "ヒョンデのロシア公式ニュースルームによると、LAFESTAはイタリア語で「祭り」を意味します。"
+      },
+      "source_language": "ru",
+      "source_title": "Hyundai Motor представила на Пекинском автосалоне спортивный седан LAFESTA",
+      "source_url": "https://www.hyundai.ru/news/hyundai_motor_predstavila_na_pekinskom_avtosalone_sportivnyj_sedan_lafesta",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "models": [
+    {
+      "id": "model:linian:s1",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "理念S1",
+      "explained_name_form": "理念",
+      "summary": {
+        "en": "Honda says the Li Nian brand name expresses the pursuit of lofty ideals with a challenging spirit. This explains “Li Nian,” not “S1.”",
+        "zh-CN": "本田称，“理念”品牌名寄托了追求崇高理想、勇于挑战的愿望；此释义仅对应“理念”，不解释“S1”。",
+        "zh-TW": "本田稱，「理念」品牌名寄託了追求崇高理想、勇於挑戰的願望；此釋義僅對應「理念」，不解釋「S1」。",
+        "ja": "Hondaによると、中国語ブランド名「理念」には、高い理想を追い、挑戦する精神を込めています。これは「理念」の説明であり、「S1」の由来ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "Guangzhou Honda Reveals New Proprietary Brand -- 理念(LI NIAN)",
+      "source_url": "https://global.honda/en/newsroom/news/2008/4080421-eng.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:linian:s1"
+  ],
+  "review_note": "2026-10-19：本批仅含理念 S1。Honda Global 官方发布稿明确解释自主品牌“理念（LI NIAN）”的命名意图，因此只记录车型中文名中的“理念”部分；官方材料没有说明“S1”的由来，不作推断。"
+}

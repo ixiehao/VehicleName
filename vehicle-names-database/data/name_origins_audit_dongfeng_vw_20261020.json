@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:dongfeng:3f2a679276",
+      "explained_name_form": "东风",
+      "summary": {
+        "en": "Dongfeng says the “Dongfeng” part of 东风皮卡 comes from its brand name, officially adopted in 1975 from Mao Zedong’s “East Wind prevails over West Wind” remark. The source does not explain 皮卡.",
+        "zh-CN": "东风官方回顾称，“东风皮卡”中的“东风”来自东风汽车品牌名；该品牌名于1975年取自毛泽东关于“东风压倒西风”的表述。来源未解释“皮卡”部分。",
+        "zh-TW": "東風官方回顧稱，「東風皮卡」中的「東風」來自東風汽車品牌名；該品牌名於1975年取自毛澤東關於「東風壓倒西風」的表述。來源未解釋「皮卡」部分。",
+        "ja": "東風の公式沿革によると、「東風皮卡」の「東風」は自動車ブランド名に由来し、1975年に毛沢東の「東風が西風を圧倒する」という言葉から採られました。出典は「皮卡」を説明していません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "二汽产品品牌为什么是“东风”？",
+      "source_url": "https://www.dfmc.com.cn/zt/70th/show-236.html",
+      "canonical_name_column": "zh-CN"
+    }
+  ]
+}

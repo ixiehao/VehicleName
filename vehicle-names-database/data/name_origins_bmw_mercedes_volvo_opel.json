@@ -1,0 +1,342 @@
+{
+  "models": [
+    {
+      "id": "model:bmw:2-series",
+      "summary": {
+        "en": "BMW says the “2” in the 2 Series Coupé designation represents supreme sporty flair; this source is specifically about the Coupé.",
+        "zh-CN": "宝马称，2 Series Coupé 名称中的“2”代表突出的运动气质；该来源具体谈的是 Coupé。",
+        "zh-TW": "BMW表示，2 Series Coupé名稱中的「2」代表突出的運動氣質；該來源具體談的是Coupé。",
+        "ja": "BMWは、2 Series Coupéの名称にある「2」が際立ったスポーティさを表すと説明しています。この資料はクーペを対象としています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Supreme sporty flair in M style: BMW M Performance parts for the BMW 2 Series Coupé",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0156366EN/supreme-sporty-flair-in-m-style%3A-bmw-m-performance-parts-for-the-bmw-2-series-coup%C3%A9?language=en"
+    },
+    {
+      "id": "model:bmw:7-series",
+      "summary": {
+        "en": "BMW says the 7 in its model designation symbolizes the car’s prominent status in the luxury segment; the source does not explain the number’s origin beyond that positioning.",
+        "zh-CN": "宝马称，车型名称中的“7”象征其在豪华车市场的旗舰地位；来源未说明数字本身的其他由来。",
+        "zh-TW": "BMW表示，車型名稱中的「7」象徵其在豪華車市場的旗艦地位；來源未說明數字本身的其他由來。",
+        "ja": "BMWによると、車名の「7」はラグジュアリーセグメントにおける上位の位置づけを示します。数字そのものの別の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "A unique variety of exclusive refinement: the BMW model offensive in the luxury segment",
+      "source_url": "https://www.press.bmwgroup.com/global/article/detail/T0299949EN/a-unique-variety-of-exclusive-refinement%3A-the-bmw-model-offensive-in-the-luxury-segment"
+    },
+    {
+      "id": "model:bmw:8-series",
+      "summary": {
+        "en": "BMW says 8 signals a prominent place in its range and is used for highly emotional, exceptionally sporty cars; this explains the digit, not its historical origin.",
+        "zh-CN": "宝马称，“8”代表该车系在产品阵容中的重要位置，并用于情感鲜明、运动感突出的车型；来源没有说明数字的历史由来。",
+        "zh-TW": "BMW表示，「8」代表該車系在產品陣容中的重要位置，並用於情感鮮明、運動感突出的車款；來源沒有說明數字的歷史由來。",
+        "ja": "BMWによると、「8」はラインアップでの重要な位置を示し、感情に訴える非常にスポーティな車に用いられます。数字の歴史的由来は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The new BMW 8 Series Coupe: With maximum dynamics on the way to series production",
+      "source_url": "https://www.press.bmwgroup.com/canada/article/detail/T0280534EN/the-new-bmw-8-series-coupe%3A-with-maximum-dynamics-on-the-way-to-series-production?language=en"
+    },
+    {
+      "id": "model:mercedes-benz:g-class",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:gla",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:glb",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:glc",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:gle",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:gls",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:gl-class",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:glk",
+      "summary": {
+        "en": "Mercedes-Benz says G stands for Geländewagen (off-road vehicle in German) and marks its off-road expertise; this explains only the G prefix.",
+        "zh-CN": "奔驰称，G 源自德语 Geländewagen（越野车），用于标示越野能力；这里只解释 G 前缀。",
+        "zh-TW": "Mercedes-Benz表示，G源自德語Geländewagen（越野車），用於標示越野能力；此處只解釋G前綴。",
+        "ja": "Mercedes-Benzによると、Gはドイツ語のGeländewagen（オフロード車）に由来し、オフロード性能を示します。ここではGの接頭辞のみを説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Daimler Annual Report 2015",
+      "source_url": "https://group.mercedes-benz.com/documents/investors/berichte/geschaeftsberichte/daimler/daimler-ir-annual-report-2015.pdf?r=dai"
+    },
+    {
+      "id": "model:mercedes-benz:300-sl",
+      "summary": {
+        "en": "Mercedes-Benz says the letters SL in the 300 SL abbreviation stand for Sport-Leicht (“sport-light” in German); the source explains the initials, not the numerals.",
+        "zh-CN": "奔驰称，300 SL 名称中的 SL 是德语 Sport-Leicht（运动、轻量）的缩写；来源未解释数字部分。",
+        "zh-TW": "Mercedes-Benz表示，300 SL名稱中的SL是德語Sport-Leicht（運動、輕量）的縮寫；來源未解釋數字部分。",
+        "ja": "Mercedes-Benzによると、300 SLのSLはドイツ語のSport-Leicht（スポーツ・軽量）の略です。数字部分の由来は説明されていません。"
+      },
+      "source_language": "de",
+      "canonical_name_column": "en",
+      "source_title": "Neuanfang nach dem Zweiten Weltkrieg",
+      "source_url": "https://event.media.mercedes-benz.com/article/0ee71ec7-80ea-46c6-a0d4-c41b3f168a96"
+    },
+    {
+      "id": "model:mercedes-benz:vito",
+      "summary": {
+        "en": "Mercedes-Benz says the Vito name comes from Vitoria-Gasteiz, where the van has been built since its launch.",
+        "zh-CN": "奔驰称，Vito 的名称取自其自投产以来一直生产该车型的西班牙城市维多利亚-加斯泰兹（Vitoria-Gasteiz）。",
+        "zh-TW": "Mercedes-Benz表示，Vito的名稱取自其自投產以來一直生產該車型的西班牙城市維多利亞-加斯泰兹（Vitoria-Gasteiz）。",
+        "ja": "Mercedes-Benzによると、Vitoの名称は発売以来この車を生産しているスペインの都市ビトリア＝ガステイス（Vitoria-Gasteiz）に由来します。"
+      },
+      "source_language": "de",
+      "canonical_name_column": "en",
+      "source_title": "Mercedes-Benz feiert 30 Jahre Vito: Der kompakte Dienstleister für Handwerk, Gewerbe und Handel",
+      "source_url": "https://media.mercedes-benz.com/article/b2de31e8-8790-4581-9cf3-fd278217a83c"
+    },
+    {
+      "id": "model:volvo:s40",
+      "summary": {
+        "en": "Volvo says S stands for saloon or sedan; the source explains the letter, not the number 40.",
+        "zh-CN": "沃尔沃称 S 代表 Sedan（轿车）；来源解释的是字母，不是数字 40。",
+        "zh-TW": "Volvo表示S代表Saloon或Sedan（房車）；來源解釋的是字母，不是數字40。",
+        "ja": "Volvoによると、Sはサルーンまたはセダンを表します。資料が説明しているのは文字であり、数字の40ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:s70",
+      "summary": {
+        "en": "Volvo says S stands for saloon or sedan; the source explains the letter, not the number 70.",
+        "zh-CN": "沃尔沃称 S 代表 Sedan（轿车）；来源解释的是字母，不是数字 70。",
+        "zh-TW": "Volvo表示S代表Saloon或Sedan（房車）；來源解釋的是字母，不是數字70。",
+        "ja": "Volvoによると、Sはサルーンまたはセダンを表します。資料が説明しているのは文字であり、数字の70ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:s60",
+      "summary": {
+        "en": "Volvo says S stands for saloon or sedan; the source explains the letter, not the number 60.",
+        "zh-CN": "沃尔沃称 S 代表 Sedan（轿车）；来源解释的是字母，不是数字 60。",
+        "zh-TW": "Volvo表示S代表Saloon或Sedan（房車）；來源解釋的是字母，不是數字60。",
+        "ja": "Volvoによると、Sはサルーンまたはセダンを表します。資料が説明しているのは文字であり、数字の60ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:s90",
+      "summary": {
+        "en": "Volvo says S stands for saloon or sedan; the source explains the letter, not the number 90.",
+        "zh-CN": "沃尔沃称 S 代表 Sedan（轿车）；来源解释的是字母，不是数字 90。",
+        "zh-TW": "Volvo表示S代表Saloon或Sedan（房車）；來源解釋的是字母，不是數字90。",
+        "ja": "Volvoによると、Sはサルーンまたはセダンを表します。資料が説明しているのは文字であり、数字の90ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:s80",
+      "summary": {
+        "en": "Volvo says S stands for saloon or sedan; the source explains the letter, not the number 80.",
+        "zh-CN": "沃尔沃称 S 代表 Sedan（轿车）；来源解释的是字母，不是数字 80。",
+        "zh-TW": "Volvo表示S代表Saloon或Sedan（房車）；來源解釋的是字母，不是數字80。",
+        "ja": "Volvoによると、Sはサルーンまたはセダンを表します。資料が説明しているのは文字であり、数字の80ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:v40",
+      "summary": {
+        "en": "Volvo says V stands for versatility and is used for wagon models; the source explains the letter, not the number 40.",
+        "zh-CN": "沃尔沃称 V 代表 Versatility（多用途），用于旅行车；来源解释的是字母，不是数字 40。",
+        "zh-TW": "Volvo表示V代表Versatility（多用途），用於旅行車；來源解釋的是字母，不是數字40。",
+        "ja": "Volvoによると、VはVersatility（多用途性）を表し、ワゴン車に用いられます。資料が説明しているのは文字であり、数字の40ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:v70",
+      "summary": {
+        "en": "Volvo says V stands for versatility and is used for wagon models; the source explains the letter, not the number 70.",
+        "zh-CN": "沃尔沃称 V 代表 Versatility（多用途），用于旅行车；来源解释的是字母，不是数字 70。",
+        "zh-TW": "Volvo表示V代表Versatility（多用途），用於旅行車；來源解釋的是字母，不是數字70。",
+        "ja": "Volvoによると、VはVersatility（多用途性）を表し、ワゴン車に用いられます。資料が説明しているのは文字であり、数字の70ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:v60",
+      "summary": {
+        "en": "Volvo says V stands for versatility and is used for wagon models; the source explains the letter, not the number 60.",
+        "zh-CN": "沃尔沃称 V 代表 Versatility（多用途），用于旅行车；来源解释的是字母，不是数字 60。",
+        "zh-TW": "Volvo表示V代表Versatility（多用途），用於旅行車；來源解釋的是字母，不是數字60。",
+        "ja": "Volvoによると、VはVersatility（多用途性）を表し、ワゴン車に用いられます。資料が説明しているのは文字であり、数字の60ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:v90",
+      "summary": {
+        "en": "Volvo says V stands for versatility and is used for wagon models; the source explains the letter, not the number 90.",
+        "zh-CN": "沃尔沃称 V 代表 Versatility（多用途），用于旅行车；来源解释的是字母，不是数字 90。",
+        "zh-TW": "Volvo表示V代表Versatility（多用途），用於旅行車；來源解釋的是字母，不是數字90。",
+        "ja": "Volvoによると、VはVersatility（多用途性）を表し、ワゴン車に用いられます。資料が説明しているのは文字であり、数字の90ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:v50",
+      "summary": {
+        "en": "Volvo says V stands for versatility and is used for wagon models; the source explains the letter, not the number 50.",
+        "zh-CN": "沃尔沃称 V 代表 Versatility（多用途），用于旅行车；来源解释的是字母，不是数字 50。",
+        "zh-TW": "Volvo表示V代表Versatility（多用途），用於旅行車；來源解釋的是字母，不是數字50。",
+        "ja": "Volvoによると、VはVersatility（多用途性）を表し、ワゴン車に用いられます。資料が説明しているのは文字であり、数字の50ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:c30",
+      "summary": {
+        "en": "Volvo says C stands for coupé or convertible; the source explains the letter, not the number 30.",
+        "zh-CN": "沃尔沃称 C 代表 Coupé 或 Convertible（轿跑或敞篷车）；来源解释的是字母，不是数字 30。",
+        "zh-TW": "Volvo表示C代表Coupé或Convertible（轎跑或敞篷車）；來源解釋的是字母，不是數字30。",
+        "ja": "Volvoによると、Cはクーペまたはコンバーチブルを表します。資料が説明しているのは文字であり、数字の30ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:volvo:c70",
+      "summary": {
+        "en": "Volvo says C stands for coupé or convertible; the source explains the letter, not the number 70.",
+        "zh-CN": "沃尔沃称 C 代表 Coupé 或 Convertible（轿跑或敞篷车）；来源解释的是字母，不是数字 70。",
+        "zh-TW": "Volvo表示C代表Coupé或Convertible（轎跑或敞篷車）；來源解釋的是字母，不是數字70。",
+        "ja": "Volvoによると、Cはクーペまたはコンバーチブルを表します。資料が説明しているのは文字であり、数字の70ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "VOLVO CARS: 1927-2007",
+      "source_url": "https://www.volvocars.com/us/media/press-releases/B6C0C388A0157722/"
+    },
+    {
+      "id": "model:opel:manta",
+      "summary": {
+        "en": "Opel designer George Gallion recalled that the team wanted to name the 1969 coupé Manta and use the ray’s shape as its emblem; the source gives no further etymology.",
+        "zh-CN": "欧宝设计师 George Gallion 回忆，团队曾想把 1969 年的轿跑命名为 Manta，并以蝠鲼造型作徽记；来源没有给出更深层的词源解释。",
+        "zh-TW": "Opel設計師George Gallion回憶，團隊曾想將1969年的轎跑命名為Manta，並以蝠鱝造型作徽記；來源沒有提供更深層的詞源解釋。",
+        "ja": "OpelのデザイナーGeorge Gallionによると、1969年のクーペをMantaと名付け、エイの形をエンブレムに使う案がありました。語源についての詳しい説明はありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Four decades of top design: The Opel Monza GSE meets the Monza Concept",
+      "source_url": "https://www.media.stellantis.com/em-en/opel/press/four-decades-of-top-design-the-opel-monza-gse-meets-the-monza-concept"
+    }
+  ]
+}

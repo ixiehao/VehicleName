@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:nissan:datsun-truck",
+      "summary": {
+        "en": "Nissan says DAT came from three investors’ initials; DATSON meant “son of DAT,” but became DATSUN because “son” sounds like a word for loss in Japanese and SUN has brighter associations. This explains Datsun only, not Truck.",
+        "zh-CN": "日产官方称，DAT取自三位出资者姓氏首字母；DATSON意为“DAT之子”，后因“son”在日语中与“損”（亏损）同音，改作DATSUN，以“太阳”替代。这里只解释 Datsun，不解释 Truck。",
+        "zh-TW": "日產官方表示，DAT取自三位出資者姓氏的首字母；DATSON意為「DAT之子」，後因「son」在日語中與表示損失的「損」同音，改作DATSUN，以「太陽」替代。此處只解釋 Datsun，不解釋 Truck。",
+        "ja": "日産によると、DATは出資者3人の姓の頭文字で、DATSONは「DATの息子」を意味しましたが、「son」が日本語の「損」と同音のため、太陽を表すSUNに改められました。ここではDatsunのみを説明し、Truckの由来には触れていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Birth of Datsun and origin of the brand name",
+      "source_url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/short_story/en_p05-01.html"
+    },
+    {
+      "id": "model:nissan:datsun-go",
+      "summary": {
+        "en": "Nissan says DAT came from three investors’ initials; DATSON meant “son of DAT,” but became DATSUN because “son” sounds like a word for loss in Japanese and SUN has brighter associations. This explains Datsun only, not Go.",
+        "zh-CN": "日产官方称，DAT取自三位出资者姓氏首字母；DATSON意为“DAT之子”，后因“son”在日语中与“損”（亏损）同音，改作DATSUN，以“太阳”替代。这里只解释 Datsun，不解释 Go。",
+        "zh-TW": "日產官方表示，DAT取自三位出資者姓氏的首字母；DATSON意為「DAT之子」，後因「son」在日語中與表示損失的「損」同音，改作DATSUN，以「太陽」替代。此處只解釋 Datsun，不解釋 Go。",
+        "ja": "日産によると、DATは出資者3人の姓の頭文字で、DATSONは「DATの息子」を意味しましたが、「son」が日本語の「損」と同音のため、太陽を表すSUNに改められました。ここではDatsunのみを説明し、Goの由来には触れていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Birth of Datsun and origin of the brand name",
+      "source_url": "https://www.nissan-global.com/EN/HERITAGE_COLLECTION/short_story/en_p05-01.html"
+    }
+  ]
+}

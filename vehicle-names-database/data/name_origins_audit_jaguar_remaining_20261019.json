@@ -1,0 +1,37 @@
+{
+  "models": [
+    {
+      "id": "model:jaguar:xj220",
+      "canonical_name_column": "en",
+      "canonical_name_form": "XJ220",
+      "explained_name_form": "220",
+      "summary": {
+        "en": "Jaguar says “220” referred to the XJ220’s targeted top speed of 220 mph; it was a development goal, not the production car’s final top speed.",
+        "zh-CN": "捷豹官方称，“220”指 XJ220 设定的 220 英里/小时目标极速；这是开发目标，并非量产车的最终极速。",
+        "zh-TW": "捷豹官方表示，「220」指 XJ220 設定的 220 英里／小時目標極速；這是開發目標，並非量產車的最終極速。",
+        "ja": "ジャガー公式資料によると、「220」はXJ220が目標とした最高速度220mphを指します。これは開発目標であり、市販車の最終最高速度ではありません。"
+      },
+      "source_language": "de",
+      "source_title": "25 Jahre Supersportwagen Jaguar XJ220: Jaguar präsentiert wieder viele klassische und neue Highlights vom 11. – 13. August auf dem Oldtimer Grandprix am Nürburgring",
+      "source_url": "https://media.jlr.com/jaguar/de-de/news/2017/06/25-jahre-supersportwagen-jaguar-xj220-jaguar-praesentiert-wieder-viele-klassische-und"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:jaguar:xf",
+    "model:jaguar:xj",
+    "model:jaguar:x-type",
+    "model:jaguar:s-type",
+    "model:jaguar:f-type",
+    "model:jaguar:e-pace",
+    "model:jaguar:i-pace",
+    "model:jaguar:xk",
+    "model:jaguar:xk8",
+    "model:jaguar:xjs",
+    "model:jaguar:e-type",
+    "model:jaguar:mark-2",
+    "model:jaguar:xj220",
+    "model:jaguar:xel",
+    "model:jaguar:xfl"
+  ],
+  "review_note": "2026-10-19：按当前车型数据与全部名称释义 sidecar 的差集，逐项复核 Jaguar 的 15 款未覆盖车型。捷豹官方新闻资料明确说明 XJ220 名称中的“220”是目标极速 220 英里/小时；释义仅覆盖数字部分，不把开发目标误写成量产车极速。另核查捷豹官方 E-PACE、I-PACE 与品牌历史资料；它们说明车型定位、历史或技术，但未直接解释其余名称的由来，因此其余车型只记录已审，不推测字母、缩写或数字含义。"
+}

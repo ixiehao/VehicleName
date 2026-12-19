@@ -1,0 +1,69 @@
+{
+  "models": [
+    {
+      "id": "model:nissan:350z",
+      "summary": {
+        "en": "Nissan says the “Z” in Fairlady Z symbolizes possibility and dreams.",
+        "zh-CN": "日产称，Fairlady Z 中的 “Z” 象征未知的可能性与梦想。",
+        "zh-TW": "日產稱，Fairlady Z 中的「Z」象徵未知的可能性與夢想。",
+        "ja": "日産によると、フェアレディZの「Z」は未知への可能性と夢を意味します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "Nissan Fact File 2001-2002",
+      "source_url": "https://www.nissan-global.com/PDF/ff_fy01j.pdf"
+    },
+    {
+      "id": "model:nissan:370z",
+      "summary": {
+        "en": "Nissan says the “Z” in Fairlady Z symbolizes possibility and dreams.",
+        "zh-CN": "日产称，Fairlady Z 中的 “Z” 象征未知的可能性与梦想。",
+        "zh-TW": "日產稱，Fairlady Z 中的「Z」象徵未知的可能性與夢想。",
+        "ja": "日産によると、フェアレディZの「Z」は未知への可能性と夢を意味します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "Nissan Fact File 2001-2002",
+      "source_url": "https://www.nissan-global.com/PDF/ff_fy01j.pdf"
+    },
+    {
+      "id": "model:nissan:b19701155d",
+      "summary": {
+        "en": "Nissan says “Bluebird” was named after Maeterlinck’s fairy tale The Blue Bird.",
+        "zh-CN": "日产称，Bluebird（蓝鸟）之名取自梅特林克的童话《青鸟》。",
+        "zh-TW": "日產稱，Bluebird（藍鳥）之名取自梅特林克的童話《青鳥》。",
+        "ja": "日産によると、ブルーバードの名はメーテルリンクの童話『青い鳥』にちなみます。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "en",
+      "source_title": "Nissan Fact File 2001-2002",
+      "source_url": "https://www.nissan-global.com/PDF/ff_fy01j.pdf"
+    },
+    {
+      "id": "model:nissan:leopard",
+      "summary": {
+        "en": "Nissan says the Japanese-market name Leopard means “leopard.”",
+        "zh-CN": "日产称，日本市场名称 レパード（Leopard）意为“豹”。",
+        "zh-TW": "日產稱，日本市場名稱 レパード（Leopard）意為「豹」。",
+        "ja": "日産によると、日本市場名の「レパード」は豹を意味します。"
+      },
+      "source_language": "ja",
+      "canonical_name_column": "ja",
+      "source_title": "車名の由来を教えて。",
+      "source_url": "https://faq2.nissan.co.jp/faq/show/24967?category_id=13&site_domain=default"
+    },
+    {
+      "id": "model:nissan:rogue",
+      "summary": {
+        "en": "Nissan says Rogue was chosen to reflect an independent spirit.",
+        "zh-CN": "日产称，Rogue 之名旨在体现独立自主的定位。",
+        "zh-TW": "日產稱，Rogue 之名旨在體現獨立自主的定位。",
+        "ja": "日産によると、Rogueの名は自立した姿勢を表すために選ばれました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2008 NISSAN ROGUE CROSSOVER SUV OFFERS BOLD STYLING",
+      "source_url": "https://uk.nissannews.com/en-GB/releases/2008-nissan-rogue-crossover-suv-offers-bold-styling"
+    }
+  ]
+}

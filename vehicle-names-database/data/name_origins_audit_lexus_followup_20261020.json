@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:lexus:gs-f",
+      "summary": {
+        "en": "Toyota explains the “GS” part as “Grand Sedan”; its source does not explain the added “F”.",
+        "zh-CN": "丰田官方将“GS”解释为 Grand Sedan（大型轿车）；该来源没有解释后缀“F”。",
+        "zh-TW": "豐田官方將「GS」解釋為 Grand Sedan（大型轎車）；該來源沒有解釋後綴「F」。",
+        "ja": "トヨタ公式資料では「GS」はGrand Sedanの略と説明されています。追加された「F」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Data: Origin of a car's name",
+      "source_url": "https://www.toyota.co.jp/jpn/company/history/75years/data/automotive_business/products_technology/vehicle_lineage_chart/origin/index.html",
+      "canonical_name_column": "en",
+      "explained_name_form": "GS"
+    }
+  ]
+}

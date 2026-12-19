@@ -1,0 +1,32 @@
+{
+  "models": [
+    {
+      "id": "model:citroen:spacetourer",
+      "summary": {
+        "en": "Citroën introduced “SpaceTourer” as the official name for its van family and said the name evokes generous space and life without limits.",
+        "zh-CN": "雪铁龙将“SpaceTourer”定为厢式车家族的正式名称，并称这一名称寓意宽敞空间与无拘无束的生活。",
+        "zh-TW": "雪鐵龍將「SpaceTourer」定為廂式車家族的正式名稱，並稱這個名稱寓意寬敞空間與無拘無束的生活。",
+        "ja": "シトロエンはバンファミリーの正式名称を「SpaceTourer」とし、その名が広々とした空間と限りない暮らしを表すと説明しています。"
+      },
+      "source_language": "de",
+      "source_title": "Genfer Automobilsalon - Citroën präsentiert den neuen Berlingo und unterstreicht seine Produktoffensive mit einem konsequent erneuerten, kohärenten Modellangebot",
+      "source_url": "https://www.media.stellantis.com/at-de/citroen/press/genfer-automobilsalon-citroen-prasentiert-den-neuen-berlingo-und-unterstreicht-seine-produktoffensive-mit-einem-konsequent-erneuerten-koharenten-modellangebot",
+      "canonical_name_column": "en",
+      "explained_name_form": "SpaceTourer"
+    },
+    {
+      "id": "model:hyundai:b0b63678e1",
+      "summary": {
+        "en": "Hyundai states that “LAFESTA” means “festival” in Italian; this explains the LAFESTA name element, not the EV suffix.",
+        "zh-CN": "现代官方称“LAFESTA”在意大利语中意为“节日”；此处仅解释“LAFESTA”部分，不包括“EV”后缀。",
+        "zh-TW": "現代官方稱「LAFESTA」在義大利語中意為「節慶」；此處僅解釋「LAFESTA」部分，不包括「EV」後綴。",
+        "ja": "ヒョンデは「LAFESTA」がイタリア語で「祭り」を意味すると説明しています。ここでは「LAFESTA」の部分のみを説明し、「EV」接尾辞は含みません。"
+      },
+      "source_language": "ru",
+      "source_title": "Hyundai Motor представила на Пекинском автосалоне спортивный седан LAFESTA",
+      "source_url": "https://www.hyundai.ru/news/hyundai_motor_predstavila_na_pekinskom_avtosalone_sportivnyj_sedan_lafesta",
+      "canonical_name_column": "en",
+      "explained_name_form": "LAFESTA"
+    }
+  ]
+}

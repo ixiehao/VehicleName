@@ -1,0 +1,82 @@
+{
+  "models": [
+    {
+      "id": "model:audi:q3-sportback",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not Sportback.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 Sportback。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 Sportback。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、Sportbackには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:sq2",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not S.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 S。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 S。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、Sには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:sq5",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not S.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 S。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 S。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、Sには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:sq5-sportback",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not S or Sportback.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 S 或 Sportback。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 S 或 Sportback。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、SとSportbackには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:sq7",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not S.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 S。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 S。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、Sには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:sq8",
+      "summary": {
+        "en": "Audi's nomenclature uses Q for high-floor vehicles; this explains only Q, not S.",
+        "zh-CN": "奥迪官方命名规则中，Q 表示高地板车型；此处仅解释名称中的 Q，不涉及 S。",
+        "zh-TW": "奧迪官方命名規則中，Q 代表高底板車型；此處僅解釋名稱中的 Q，不涉及 S。",
+        "ja": "Audiの公式命名規則では、Qはハイフロア車を示します。ここではQのみを説明し、Sには触れません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    }
+  ]
+}

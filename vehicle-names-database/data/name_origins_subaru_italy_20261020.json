@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:subaru:leone",
+      "summary": {
+        "en": "Subaru Italia's official history says Leone derives from the Italian word leone (“lion”).",
+        "zh-CN": "Subaru 意大利官方品牌史说明，Leone 源自意大利语 leone，意为“狮子”。",
+        "zh-TW": "Subaru 義大利官方品牌史說明，Leone 源自義大利語 leone，意為「獅子」。",
+        "ja": "スバル・イタリアの公式ブランド史によると、Leoneはイタリア語の leone（「ライオン」）に由来します。"
+      },
+      "source_language": "it",
+      "source_title": "La storia del mondo Subaru, dal 1950 ad oggi",
+      "source_url": "https://www.subaru.it/mondo-subaru/storia/",
+      "canonical_name_column": "en"
+    }
+  ]
+}

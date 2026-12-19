@@ -1,0 +1,355 @@
+{
+  "models": [
+    {
+      "id": "model:geely:zeekr-001",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not the model number or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释车型编号或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋車型編號或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、車名の数字や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-007",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not the model number or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释车型编号或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋車型編號或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、車名の数字や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-009",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not the model number or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释车型编号或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋車型編號或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、車名の数字や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-x",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not the model suffix or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释车型后缀或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋車型後綴或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、車名の文字や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-7x",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not the model suffix or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释车型后缀或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋車型後綴或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、車名の文字や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-mix",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not “MIX” or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释“MIX”或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋「MIX」或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、「MIX」や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:zeekr-007-gt",
+      "summary": {
+        "en": "Geely Holding says the “Z” in Zeekr represents Generation Z and the rest derives from “geek,” a technology enthusiast. This explains only the Zeekr prefix, not “007 GT” or the Chinese name 极氪.",
+        "zh-CN": "吉利控股官方称，Zeekr 的“Z”代表 Z 世代，其余部分源自 geek（科技爱好者）。此释义仅解释英文名中的 Zeekr 前缀，不解释“007 GT”或中文名“极氪”。",
+        "zh-TW": "吉利控股官方表示，Zeekr 的「Z」代表 Z 世代，其餘部分源自 geek（科技愛好者）。此釋義僅解釋英文名中的 Zeekr 前綴，不解釋「007 GT」或中文名「極氪」。",
+        "ja": "吉利控股の公式説明では、Zeekrの「Z」はZ世代を表し、残りはテクノロジーに詳しい人を指す「geek」に由来します。説明の対象は英語名のZeekr部分のみで、「007 GT」や中国語名「极氪」は対象外です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "What is a Zeekr?",
+      "source_url": "https://zgh.com/media-center/story/what-is-a-zeekr/?lang=en"
+    },
+    {
+      "id": "model:geely:emgrand",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This is an official brand interpretation, not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这是官方品牌意象说明，并非词源解释。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。這是官方品牌意象說明，並非詞源解釋。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。公式のブランドイメージ説明であり、語源の説明ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:emgrand-gl",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not GL, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 GL；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 GL；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、GLは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:ec8",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not EC8, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 EC8；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 EC8；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、EC8は説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:emgrand-gs",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not GS, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 GS；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 GS；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、GSは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:emgrand-l",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not L, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 L；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 L；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、Lは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:emgrand-l-hip",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not L HiP, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 L HiP；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 L HiP；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、L HiPは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:emgrand-s",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not S, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 S；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 S；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、Sは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:gse",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not GSe, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 GSe；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 GSe；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、GSeは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:ead4930f97",
+      "summary": {
+        "en": "Geely Automobile Holdings’ 2009 interim report says the Emgrand brand symbolizes luxury, solidity, and power. This explains only the Emgrand prefix, not Methanol, and is not an etymology.",
+        "zh-CN": "吉利汽车控股《2009年中期报告》称，Emgrand 品牌象征“奢华、坚实与力量”。这里只解释 Emgrand 前缀，不解释 Methanol；这不是词源说明。",
+        "zh-TW": "吉利汽車控股《2009年中期報告》稱，Emgrand 品牌象徵「奢華、堅實與力量」。此處僅解釋 Emgrand 前綴，不解釋 Methanol；這不是詞源說明。",
+        "ja": "吉利汽車控股の2009年中間報告では、Emgrandブランドは「豪華さ・堅実さ・力強さ」を象徴すると説明されています。対象はEmgrandの接頭部のみで、Methanolは説明されておらず、語源の説明でもありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Geely Automobile Holdings Limited - Interim Report 2009",
+      "source_url": "https://www.geelyauto.com.hk/core/files/financial/en/2009-01.pdf"
+    },
+    {
+      "id": "model:geely:galaxy-e5",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain E5.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 E5 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 E5 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、E5の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-e8",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain E8.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 E8 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 E8 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、E8の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-l7",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain L7.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 L7 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 L7 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、L7の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-a7",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain A7 EM.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 A7 EM 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 A7 EM 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、A7 EMの意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-l6",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain L6.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 L6 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 L6 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、L6の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-m9",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain M9.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 M9 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 M9 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、M9の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:galaxy-starship-7",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain Starship 7.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释“星舰7”后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋「星艦7」後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、「Starship 7」の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:a7-ev",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain A7 EV.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 A7 EV 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 A7 EV 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、A7 EVの意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:geely-m7",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain M7.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 M7 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 M7 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、M7の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:geely-tt",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain TT.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 TT 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 TT 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、TTの意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    },
+    {
+      "id": "model:geely:v900",
+      "summary": {
+        "en": "Geely Galaxy’s official brand introduction frames “Galaxy” as the sky people look up to and something beautiful they aspire to. This is brand imagery; it does not explain V900.",
+        "zh-CN": "吉利银河官网品牌介绍把“银河”描述为“每个人仰望的星空”与“每个人向往的美好”。这是品牌意象，不解释 V900 后缀。",
+        "zh-TW": "吉利銀河官網品牌介紹把「銀河」描述為「每個人仰望的星空」與「每個人嚮往的美好」。這是品牌意象，不解釋 V900 後綴。",
+        "ja": "吉利銀河の公式ブランド紹介では、「銀河」を人々が見上げる星空、そして憧れる美しさとして表現しています。ブランドイメージの説明であり、V900の意味は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "品牌介绍板块-新能源架构造车引领者-吉利银河官方网站",
+      "source_url": "https://www.galaxy-geely.com/brandworldsector"
+    }
+  ]
+}

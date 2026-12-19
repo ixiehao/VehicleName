@@ -1,0 +1,18 @@
+{
+  "models": [
+    {
+      "id": "model:lotus:emeya",
+      "summary": {
+        "en": "Lotus says it chose the name Emeya to embody its ambition and commitment for this vehicle; the release does not give a word-origin etymology.",
+        "zh-CN": "路特斯表示，Emeya 之名旨在体现品牌对这款车的抱负与投入；公告未说明该词的词源。",
+        "zh-TW": "路特斯表示，Emeya 之名旨在體現品牌對這款車的抱負與投入；公告未說明該詞的詞源。",
+        "ja": "ロータスは、Emeyaという名称にこの車への意欲と決意を込めたと説明しています。語源そのものは説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "Lotus unveils Emeya, its first Hyper-GT",
+      "source_url": "https://media.lotuscars.com/en/news-articles/lotus-unveils-emeya%2C-its-first-hyper-gt.html",
+      "canonical_name_column": "en",
+      "explained_name_form": "Emeya"
+    }
+  ]
+}

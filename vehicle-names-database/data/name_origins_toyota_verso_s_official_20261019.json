@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:toyota:verso-s",
+      "summary": {
+        "en": "Toyota Finland explains the “S” in Verso-S as “Small, Spacious, Smart.”",
+        "zh-CN": "丰田芬兰说明，Verso-S 中的 “S” 代表 “Small, Spacious, Smart”（小巧、宽敞、聪慧）。",
+        "zh-TW": "豐田芬蘭說明，Verso-S 中的 “S” 代表 “Small, Spacious, Smart”（小巧、寬敞、聰慧）。",
+        "ja": "トヨタ・フィンランドは、Verso-Sの「S」を「Small, Spacious, Smart」の頭文字と説明しています。"
+      },
+      "source_language": "fi",
+      "source_title": "Verso-S on pieni päältä, hienostunut sisältä",
+      "source_url": "https://www.toyota.fi/content/dam/toyota/nmsc/finland/toyota-way/pdf-arkisto/ToyotaPlus_2011_01.pdf",
+      "canonical_name_column": "en"
+    }
+  ]
+}

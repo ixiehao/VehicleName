@@ -1,0 +1,798 @@
+{
+  "models": [
+    {
+      "id": "model:audi:a1",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:a2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:a3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:a5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:a7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:q3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:q7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:q8",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:q6",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says A and Q distinguish low-floor from high-floor models, while numbers 1–8 classify size and positioning. The source does not explain the origin of each specific number.",
+        "zh-CN": "奥迪说明，A 与 Q 区分低底盘和高底盘车型，数字 1–8 用于表示尺寸与定位；来源没有解释具体数字的由来。",
+        "zh-TW": "Audi 表示，A 與 Q 區分低底盤與高底盤車型，數字 1–8 用於表示尺寸與定位；來源沒有解釋個別數字的由來。",
+        "ja": "Audiによると、AとQは低床／高床モデルを区別し、数字1〜8はサイズと位置づけを示します。個々の数字の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Audi heightens clarity for customers through global standardization of model names",
+      "source_url": "https://www.audi.com/en/press-releases/audi-heightens-clarity-for-customers-through-global-standardization-of-model-names-16482"
+    },
+    {
+      "id": "model:audi:a4",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a6",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a7l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a8",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q2",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q5",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a5l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a6l-e-tron",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:a6l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q2l-e-tron",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q6l-sportback-e-tron",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q6l-e-tron",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q2l",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:q5l-sportback",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi says the suffix L signals an extended-wheelbase version, used for China-specific models. The source does not explain other suffixes.",
+        "zh-CN": "奥迪明确说明，后缀 L 表示加长轴距版本，用于中国市场车型；来源没有解释名称中的其他后缀。",
+        "zh-TW": "Audi 明確說明，後綴 L 代表長軸距版本，用於中國市場車型；來源沒有解釋名稱中的其他後綴。",
+        "ja": "Audiによると、接尾辞Lは中国市場向けのロングホイールベース仕様を示します。他の接尾辞の意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "L is for long-distance – Audi Q6L e-tron",
+      "source_url": "https://www.audi.com/en/press-releases/l-is-for-long-distance-audi-q6l-e-tron-16004"
+    },
+    {
+      "id": "model:audi:rs-3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-q3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-q8",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:tt-rs",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-4",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:rs-6",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says RS is a code reserved for its sportiest models. This official page does not spell out the initials as a longer German phrase.",
+        "zh-CN": "奥迪说明，RS 是专用于其最具运动性能车型的标记；该官方页面没有进一步展开这两个字母。",
+        "zh-TW": "Audi 表示，RS 是專用於其最具運動性能車型的標記；該官方頁面沒有進一步展開這兩個字母。",
+        "ja": "Audiによると、RSは最もスポーティなモデルに限って使われる記号です。この公式ページでは略称の綴りまでは説明していません。"
+      },
+      "source_language": "de",
+      "source_title": "Audi Sport GmbH",
+      "source_url": "https://www.audi.com/de/audi-sport-gmbh-2946"
+    },
+    {
+      "id": "model:audi:a6-e-tron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:q4-e-tron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:q6-e-tron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:e-tron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:e-tron-gt",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:q5-e-tron",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:sq6-e-tron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi uses e-tron to identify battery-electric models. This official page describes the designation but does not give a word-by-word origin.",
+        "zh-CN": "奥迪用 e-tron 标识纯电动车型；这份官方资料说明了它的用途，但没有交代词源。",
+        "zh-TW": "Audi 以 e-tron 標示純電動車型；此官方資料說明其用途，但未交代詞源。",
+        "ja": "Audiはe-tronをバッテリーEVの識別に用いています。この公式資料は用途を説明していますが、語源には触れていません。"
+      },
+      "source_language": "en",
+      "source_title": "#e-tron | Audi",
+      "source_url": "https://www.audi.com/en/tags/e-tron-327"
+    },
+    {
+      "id": "model:audi:tts",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Audi says TT recalls the Isle of Man Tourist Trophy and the sporty NSU TT of the 1960s. This explains the TT component only, not the S suffix.",
+        "zh-CN": "奥迪称 TT 令人联想到曼岛 Tourist Trophy 摩托车赛，也呼应 20 世纪 60 年代的 NSU TT；此处只解释 TT，不解释 S 后缀。",
+        "zh-TW": "Audi 表示 TT 令人聯想到曼島 Tourist Trophy 摩托車賽，也呼應 1960 年代的 NSU TT；此處只解釋 TT，不解釋 S 後綴。",
+        "ja": "Audiによると、TTはマン島のTourist Trophyと1960年代のスポーティなNSU TTを想起させます。説明されているのはTT部分で、Sの意味ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "A timeless design icon: The Audi TT turns 25",
+      "source_url": "https://www.audi.com/en/press-releases/a-timeless-design-icon-the-audi-tt-turns-25-15317"
+    },
+    {
+      "id": "model:volkswagen:tiguan-allspace",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tiguan combines “tiger” and “iguana”; the source does not explain Allspace, L Plug-in Hybrid, or X.",
+        "zh-CN": "大众说明，Tiguan 由 tiger（老虎）与 iguana（鬣蜥）组合而成；来源没有解释 Allspace、L Plug-in Hybrid 或 X。",
+        "zh-TW": "Volkswagen 說明，Tiguan 由 tiger（老虎）與 iguana（鬣蜥）組合而成；來源沒有解釋 Allspace、L Plug-in Hybrid 或 X。",
+        "ja": "Volkswagenによると、Tiguanは“tiger”と“iguana”を組み合わせた名前です。Allspace、L Plug-in Hybrid、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:volkswagen-l-2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tiguan combines “tiger” and “iguana”; the source does not explain Allspace, L Plug-in Hybrid, or X.",
+        "zh-CN": "大众说明，Tiguan 由 tiger（老虎）与 iguana（鬣蜥）组合而成；来源没有解释 Allspace、L Plug-in Hybrid 或 X。",
+        "zh-TW": "Volkswagen 說明，Tiguan 由 tiger（老虎）與 iguana（鬣蜥）組合而成；來源沒有解釋 Allspace、L Plug-in Hybrid 或 X。",
+        "ja": "Volkswagenによると、Tiguanは“tiger”と“iguana”を組み合わせた名前です。Allspace、L Plug-in Hybrid、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:volkswagen-x-2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tiguan combines “tiger” and “iguana”; the source does not explain Allspace, L Plug-in Hybrid, or X.",
+        "zh-CN": "大众说明，Tiguan 由 tiger（老虎）与 iguana（鬣蜥）组合而成；来源没有解释 Allspace、L Plug-in Hybrid 或 X。",
+        "zh-TW": "Volkswagen 說明，Tiguan 由 tiger（老虎）與 iguana（鬣蜥）組合而成；來源沒有解釋 Allspace、L Plug-in Hybrid 或 X。",
+        "ja": "Volkswagenによると、Tiguanは“tiger”と“iguana”を組み合わせた名前です。Allspace、L Plug-in Hybrid、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:1c6b487103",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Golf is the German word for the Gulf Stream; its article also notes a manager's horse may have been the actual inspiration.",
+        "zh-CN": "大众说明 Golf 是德语中“墨西哥湾流”的词；文章同时指出，一位经理的马名可能才是真正灵感来源。",
+        "zh-TW": "Volkswagen 表示 Golf 是德語中「墨西哥灣流」的詞；文章也指出，一位經理的馬名可能才是真正靈感來源。",
+        "ja": "Volkswagenによると、Golfは湾流を表すドイツ語です。同社の記事は、実際の着想はある幹部の馬の名前だった可能性も記しています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:503d3c927f",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Golf is the German word for the Gulf Stream; its article also notes a manager's horse may have been the actual inspiration.",
+        "zh-CN": "大众说明 Golf 是德语中“墨西哥湾流”的词；文章同时指出，一位经理的马名可能才是真正灵感来源。",
+        "zh-TW": "Volkswagen 表示 Golf 是德語中「墨西哥灣流」的詞；文章也指出，一位經理的馬名可能才是真正靈感來源。",
+        "ja": "Volkswagenによると、Golfは湾流を表すドイツ語です。同社の記事は、実際の着想はある幹部の馬の名前だった可能性も記しています。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:b298aaa581",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Passat takes its name from German “Passatwinde,” meaning trade winds. It does not explain the PHEV suffix.",
+        "zh-CN": "大众说明，Passat 的名称取自德语 Passatwinde（信风）；来源没有解释 PHEV 后缀。",
+        "zh-TW": "Volkswagen 說明，Passat 的名稱取自德語 Passatwinde（信風）；來源沒有解釋 PHEV 後綴。",
+        "ja": "Volkswagenによると、Passatは貿易風を意味するドイツ語“Passatwinde”に由来します。PHEVの意味は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "The history of Volkswagen names",
+      "source_url": "https://www.vw.com/en/newsroom/lifestyle-and-heritage/vw-names.html"
+    },
+    {
+      "id": "model:volkswagen:caddy",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says the European model was named Caddy (“shopping trolley”). This source does not explain later name additions.",
+        "zh-CN": "大众说明，这款欧洲车型以 Caddy（购物手推车）命名；来源没有解释后续名称附加部分。",
+        "zh-TW": "Volkswagen 表示，這款歐洲車型以 Caddy（購物手推車）命名；來源沒有解釋後續名稱附加部分。",
+        "ja": "Volkswagenによると、欧州向けモデルはCaddy（ショッピングカート）と名付けられました。後続の名称要素は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Caddy I (1982–1992)",
+      "source_url": "https://www.volkswagen-newsroom.com/en/caddy-i-19821992-19678"
+    },
+    {
+      "id": "model:volkswagen:santana",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Santana was inspired by the Santa Ana winds in California. The source does not explain Zhijun or Classic.",
+        "zh-CN": "大众说明，Santana 的命名灵感来自加利福尼亚的 Santa Ana 风；来源没有解释 Zhijun 或 Classic。",
+        "zh-TW": "Volkswagen 表示，Santana 的命名靈感來自加利福尼亞的 Santa Ana 風；來源沒有解釋 Zhijun 或 Classic。",
+        "ja": "Volkswagenによると、Santanaの名前はカリフォルニアのSanta Ana風に着想を得ています。ZhijunとClassicの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Santana (1981–1984)",
+      "source_url": "https://www.volkswagen-newsroom.com/en/santana-19811984-19710"
+    },
+    {
+      "id": "model:volkswagen:538aa28178",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Santana was inspired by the Santa Ana winds in California. The source does not explain Zhijun or Classic.",
+        "zh-CN": "大众说明，Santana 的命名灵感来自加利福尼亚的 Santa Ana 风；来源没有解释 Zhijun 或 Classic。",
+        "zh-TW": "Volkswagen 表示，Santana 的命名靈感來自加利福尼亞的 Santa Ana 風；來源沒有解釋 Zhijun 或 Classic。",
+        "ja": "Volkswagenによると、Santanaの名前はカリフォルニアのSanta Ana風に着想を得ています。ZhijunとClassicの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Santana (1981–1984)",
+      "source_url": "https://www.volkswagen-newsroom.com/en/santana-19811984-19710"
+    },
+    {
+      "id": "model:volkswagen:9533f0bac9",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Santana was inspired by the Santa Ana winds in California. The source does not explain Zhijun or Classic.",
+        "zh-CN": "大众说明，Santana 的命名灵感来自加利福尼亚的 Santa Ana 风；来源没有解释 Zhijun 或 Classic。",
+        "zh-TW": "Volkswagen 表示，Santana 的命名靈感來自加利福尼亞的 Santa Ana 風；來源沒有解釋 Zhijun 或 Classic。",
+        "ja": "Volkswagenによると、Santanaの名前はカリフォルニアのSanta Ana風に着想を得ています。ZhijunとClassicの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Santana (1981–1984)",
+      "source_url": "https://www.volkswagen-newsroom.com/en/santana-19811984-19710"
+    },
+    {
+      "id": "model:volkswagen:tayron",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tayron blends “tiger” and “iron.” The source does not explain the GTE, L PHEV, or X suffixes.",
+        "zh-CN": "大众明确说明，Tayron 是 tiger（老虎）与 iron（铁）的组合；来源没有解释 GTE、L PHEV 或 X 后缀。",
+        "zh-TW": "Volkswagen 明確說明，Tayron 是 tiger（老虎）與 iron（鐵）的組合；來源沒有解釋 GTE、L PHEV 或 X 後綴。",
+        "ja": "Volkswagenによると、Tayronは“tiger”と“iron”を組み合わせた名前です。GTE、L PHEV、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Volkswagen brand drives SUV strategy in China further forward and creates complete offer for all classes",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-drives-suv-strategy-in-china-further-forward-and-creates-complete-offer-for-all-classes-4391"
+    },
+    {
+      "id": "model:volkswagen:gte",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tayron blends “tiger” and “iron.” The source does not explain the GTE, L PHEV, or X suffixes.",
+        "zh-CN": "大众明确说明，Tayron 是 tiger（老虎）与 iron（铁）的组合；来源没有解释 GTE、L PHEV 或 X 后缀。",
+        "zh-TW": "Volkswagen 明確說明，Tayron 是 tiger（老虎）與 iron（鐵）的組合；來源沒有解釋 GTE、L PHEV 或 X 後綴。",
+        "ja": "Volkswagenによると、Tayronは“tiger”と“iron”を組み合わせた名前です。GTE、L PHEV、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Volkswagen brand drives SUV strategy in China further forward and creates complete offer for all classes",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-drives-suv-strategy-in-china-further-forward-and-creates-complete-offer-for-all-classes-4391"
+    },
+    {
+      "id": "model:volkswagen:l-phev",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tayron blends “tiger” and “iron.” The source does not explain the GTE, L PHEV, or X suffixes.",
+        "zh-CN": "大众明确说明，Tayron 是 tiger（老虎）与 iron（铁）的组合；来源没有解释 GTE、L PHEV 或 X 后缀。",
+        "zh-TW": "Volkswagen 明確說明，Tayron 是 tiger（老虎）與 iron（鐵）的組合；來源沒有解釋 GTE、L PHEV 或 X 後綴。",
+        "ja": "Volkswagenによると、Tayronは“tiger”と“iron”を組み合わせた名前です。GTE、L PHEV、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Volkswagen brand drives SUV strategy in China further forward and creates complete offer for all classes",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-drives-suv-strategy-in-china-further-forward-and-creates-complete-offer-for-all-classes-4391"
+    },
+    {
+      "id": "model:volkswagen:volkswagen-x",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says Tayron blends “tiger” and “iron.” The source does not explain the GTE, L PHEV, or X suffixes.",
+        "zh-CN": "大众明确说明，Tayron 是 tiger（老虎）与 iron（铁）的组合；来源没有解释 GTE、L PHEV 或 X 后缀。",
+        "zh-TW": "Volkswagen 明確說明，Tayron 是 tiger（老虎）與 iron（鐵）的組合；來源沒有解釋 GTE、L PHEV 或 X 後綴。",
+        "ja": "Volkswagenによると、Tayronは“tiger”と“iron”を組み合わせた名前です。GTE、L PHEV、Xの由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Volkswagen brand drives SUV strategy in China further forward and creates complete offer for all classes",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/volkswagen-brand-drives-suv-strategy-in-china-further-forward-and-creates-complete-offer-for-all-classes-4391"
+    },
+    {
+      "id": "model:volkswagen:id4",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says the ID. designation stands for intelligent design, identity, and visionary technologies. The source does not explain the model number or other name elements.",
+        "zh-CN": "大众说明，ID. 代表 intelligent design（智能设计）、identity（品牌身份）与 visionary technologies（前瞻科技）；来源没有解释车型数字或其他名称部分。",
+        "zh-TW": "Volkswagen 表示，ID. 代表 intelligent design（智慧設計）、identity（品牌身分）與 visionary technologies（前瞻科技）；來源沒有解釋車型數字或其他名稱部分。",
+        "ja": "Volkswagenによると、ID.はintelligent design、identity、visionary technologiesを表します。モデル番号や他の名称要素の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "First member of the ID. family is called ID.3",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/first-member-of-the-id-family-is-called-id3-4955"
+    },
+    {
+      "id": "model:volkswagen:id5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says the ID. designation stands for intelligent design, identity, and visionary technologies. The source does not explain the model number or other name elements.",
+        "zh-CN": "大众说明，ID. 代表 intelligent design（智能设计）、identity（品牌身份）与 visionary technologies（前瞻科技）；来源没有解释车型数字或其他名称部分。",
+        "zh-TW": "Volkswagen 表示，ID. 代表 intelligent design（智慧設計）、identity（品牌身分）與 visionary technologies（前瞻科技）；來源沒有解釋車型數字或其他名稱部分。",
+        "ja": "Volkswagenによると、ID.はintelligent design、identity、visionary technologiesを表します。モデル番号や他の名称要素の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "First member of the ID. family is called ID.3",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/first-member-of-the-id-family-is-called-id3-4955"
+    },
+    {
+      "id": "model:volkswagen:id6",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volkswagen says the ID. designation stands for intelligent design, identity, and visionary technologies. The source does not explain the model number or other name elements.",
+        "zh-CN": "大众说明，ID. 代表 intelligent design（智能设计）、identity（品牌身份）与 visionary technologies（前瞻科技）；来源没有解释车型数字或其他名称部分。",
+        "zh-TW": "Volkswagen 表示，ID. 代表 intelligent design（智慧設計）、identity（品牌身分）與 visionary technologies（前瞻科技）；來源沒有解釋車型數字或其他名稱部分。",
+        "ja": "Volkswagenによると、ID.はintelligent design、identity、visionary technologiesを表します。モデル番号や他の名称要素の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "First member of the ID. family is called ID.3",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/first-member-of-the-id-family-is-called-id3-4955"
+    },
+    {
+      "id": "model:volkswagen:id7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Volkswagen says the ID. designation stands for intelligent design, identity, and visionary technologies. The source does not explain the model number or other name elements.",
+        "zh-CN": "大众说明，ID. 代表 intelligent design（智能设计）、identity（品牌身份）与 visionary technologies（前瞻科技）；来源没有解释车型数字或其他名称部分。",
+        "zh-TW": "Volkswagen 表示，ID. 代表 intelligent design（智慧設計）、identity（品牌身分）與 visionary technologies（前瞻科技）；來源沒有解釋車型數字或其他名稱部分。",
+        "ja": "Volkswagenによると、ID.はintelligent design、identity、visionary technologiesを表します。モデル番号や他の名称要素の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "First member of the ID. family is called ID.3",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/first-member-of-the-id-family-is-called-id3-4955"
+    },
+    {
+      "id": "model:volkswagen:id-aura-t6",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volkswagen says ID. is its designation for advanced technologies and electric mobility. The source does not explain AURA, ERA, or the individual model suffixes.",
+        "zh-CN": "大众说明，ID. 是其代表前沿科技与电动出行的车型前缀；来源没有解释 AURA、ERA 或各车型后缀的含义。",
+        "zh-TW": "Volkswagen 表示，ID. 是其代表先進科技與電動移動的車型前綴；來源沒有解釋 AURA、ERA 或各車型後綴的含義。",
+        "ja": "Volkswagenによると、ID.は先進技術と電動モビリティを示す呼称です。AURA、ERA、各モデルの接尾辞の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "New naming strategy at Volkswagen: The ID. 2all show car will become the ID. Polo in series production – more models to follow",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/new-naming-strategy-at-volkswagen-the-id-2all-show-car-will-become-the-id-polo-in-series-production-more-models-to-follow-19784"
+    },
+    {
+      "id": "model:volkswagen:id-era-5s",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volkswagen says ID. is its designation for advanced technologies and electric mobility. The source does not explain AURA, ERA, or the individual model suffixes.",
+        "zh-CN": "大众说明，ID. 是其代表前沿科技与电动出行的车型前缀；来源没有解释 AURA、ERA 或各车型后缀的含义。",
+        "zh-TW": "Volkswagen 表示，ID. 是其代表先進科技與電動移動的車型前綴；來源沒有解釋 AURA、ERA 或各車型後綴的含義。",
+        "ja": "Volkswagenによると、ID.は先進技術と電動モビリティを示す呼称です。AURA、ERA、各モデルの接尾辞の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "New naming strategy at Volkswagen: The ID. 2all show car will become the ID. Polo in series production – more models to follow",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/new-naming-strategy-at-volkswagen-the-id-2all-show-car-will-become-the-id-polo-in-series-production-more-models-to-follow-19784"
+    },
+    {
+      "id": "model:volkswagen:id-era-8x",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volkswagen says ID. is its designation for advanced technologies and electric mobility. The source does not explain AURA, ERA, or the individual model suffixes.",
+        "zh-CN": "大众说明，ID. 是其代表前沿科技与电动出行的车型前缀；来源没有解释 AURA、ERA 或各车型后缀的含义。",
+        "zh-TW": "Volkswagen 表示，ID. 是其代表先進科技與電動移動的車型前綴；來源沒有解釋 AURA、ERA 或各車型後綴的含義。",
+        "ja": "Volkswagenによると、ID.は先進技術と電動モビリティを示す呼称です。AURA、ERA、各モデルの接尾辞の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "New naming strategy at Volkswagen: The ID. 2all show car will become the ID. Polo in series production – more models to follow",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/new-naming-strategy-at-volkswagen-the-id-2all-show-car-will-become-the-id-polo-in-series-production-more-models-to-follow-19784"
+    },
+    {
+      "id": "model:volkswagen:id-era-9x",
+      "canonical_name_column": "zh-CN",
+      "summary": {
+        "en": "Volkswagen says ID. is its designation for advanced technologies and electric mobility. The source does not explain AURA, ERA, or the individual model suffixes.",
+        "zh-CN": "大众说明，ID. 是其代表前沿科技与电动出行的车型前缀；来源没有解释 AURA、ERA 或各车型后缀的含义。",
+        "zh-TW": "Volkswagen 表示，ID. 是其代表先進科技與電動移動的車型前綴；來源沒有解釋 AURA、ERA 或各車型後綴的含義。",
+        "ja": "Volkswagenによると、ID.は先進技術と電動モビリティを示す呼称です。AURA、ERA、各モデルの接尾辞の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "New naming strategy at Volkswagen: The ID. 2all show car will become the ID. Polo in series production – more models to follow",
+      "source_url": "https://www.volkswagen-newsroom.com/en/press-releases/new-naming-strategy-at-volkswagen-the-id-2all-show-car-will-become-the-id-polo-in-series-production-more-models-to-follow-19784"
+    }
+  ]
+}
+

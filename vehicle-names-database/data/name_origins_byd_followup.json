@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:byd:denza-n7",
+      "summary": {
+        "en": "Denza says the N-series “N” stands for “Nth power” and “NEXT”; 7 is a lucky number, and together they express the possibilities and aspirations of all-scenario driving. This explains N7 only, not the Denza name.",
+        "zh-CN": "腾势官方称，N系列的“N”代表“N次方”和“NEXT”；“7”是幸运数字，合起来寓意全场景驾驭的可能与期许。此释义仅针对N7，不解释“腾势”品牌名。",
+        "zh-TW": "騰勢官方表示，N系列的「N」代表「N次方」與「NEXT」；「7」是幸運數字，合起來寓意全場景駕馭的可能與期許。此釋義僅針對N7，不解釋「騰勢」品牌名。",
+        "ja": "騰勢（DENZA）は、Nシリーズの「N」は「N乗」と「NEXT」を表し、「7」は幸運の数字で、N7はあらゆるシーンでの可能性と期待を表すと説明しています。ここではN7のみを説明し、騰勢のブランド名の由来には触れていません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "腾势汽车举行2023沟通会——N系列车型拉开SUV序章",
+      "source_url": "https://www.denza.com/cn/denza-voice/detail12.html"
+    }
+  ]
+}

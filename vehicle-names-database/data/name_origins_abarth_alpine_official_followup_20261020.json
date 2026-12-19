@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:abarth:124-spider",
+      "explained_name_form": "Spider",
+      "summary": {
+        "en": "Abarth says 124 Spider revives the historic Spider name, the natural heir to the original launched in 1972; it does not explain “124.”",
+        "zh-CN": "Abarth称，124 Spider承接了1972年问世的经典Spider车名；官方没有解释“124”的含义。",
+        "zh-TW": "Abarth 表示，124 Spider 承接了 1972 年問世的經典 Spider 車名；官方沒有說明「124」的含義。",
+        "ja": "Abarthは、124 Spiderが1972年登場の初代に連なるSpiderの名を受け継ぐと説明しています。「124」の意味は説明していません。"
+      },
+      "source_language": "en",
+      "source_title": "INTRODUCING THE MOST SOPHISTICATED AND REFINED ABARTH EVER BUILT, AND THE RETURN OF THE REVERED ‘SPIDER’ BADGE",
+      "source_url": "https://www.media.stellantis.com/uk-en/abarth/press/introducing-the-most-sophisticated-and-refined-abarth-ever-built-and-the-return-of-the-revered-spider-badge",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:abarth:punto",
+      "explained_name_form": "Evo",
+      "summary": {
+        "en": "Abarth says “Evo” marks an evolution of the Abarth Grande Punto; it does not explain “Punto.”",
+        "zh-CN": "Abarth称，“Evo”表示这款车是Abarth Grande Punto的进化版；官方没有解释“Punto”。",
+        "zh-TW": "Abarth 表示，「Evo」代表這款車是 Abarth Grande Punto 的進化版；官方沒有說明「Punto」的由來。",
+        "ja": "Abarthによると、「Evo」はAbarth Grande Puntoからの進化を表します。「Punto」の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "ABARTH PUNTO EVO: THE LEGEND BUILDS (PRESS PACK)",
+      "source_url": "https://www.media.stellantis.com/uk-en/abarth/press/abarth-punto-evo-the-legend-builds-press-pack",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:alpine:a110",
+      "explained_name_form": "A110",
+      "summary": {
+        "en": "Alpine says the 2017 A110 name reflects the compactness, light weight and agility associated with the Berlinette.",
+        "zh-CN": "Alpine称，2017年新A110之名体现Berlinette一贯的紧凑、轻量与灵活理念。",
+        "zh-TW": "Alpine 表示，2017 年新 A110 之名體現 Berlinette 一貫的緊湊、輕量與靈活理念。",
+        "ja": "Alpineは、2017年の新型A110の名に、Berlinetteを成功に導いたコンパクトさ、軽さ、俊敏性を込めたと説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Alpine reveals the first images of its new production car : the new A110",
+      "source_url": "https://media.alpinecars.com/alpine-reveals-the-first-images-of-its-new-production-car-the-new-a110/?lang=fra",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "models": [
+    {
+      "id": "model:hawtai:hawtai-2",
+      "explained_name_form": "Santa Fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the city in New Mexico. This explains only the shared Santa Fe name, not Hawtai's “2” suffix.",
+        "zh-CN": "现代官方说明，Santa Fe 之名取自美国新墨西哥州的城市。此说明仅涉及“圣达菲”这一名称部分，不解释华泰车型的“2”后缀。",
+        "zh-TW": "現代官方說明，Santa Fe 之名取自美國新墨西哥州的城市。此說明僅涉及「聖達菲」這一名稱部分，不解釋華泰車型的「2」後綴。",
+        "ja": "Hyundai公式によると、Santa Feの名はニューメキシコ州の都市に由来します。説明されているのは共通するSanta Feの部分のみで、Hawtaiの「2」は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor Europe",
+      "source_url": "https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hawtai:hawtai-5-2",
+      "explained_name_form": "Santa Fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the city in New Mexico. This explains only the shared Santa Fe name, not Hawtai's “5” suffix.",
+        "zh-CN": "现代官方说明，Santa Fe 之名取自美国新墨西哥州的城市。此说明仅涉及“圣达菲”这一名称部分，不解释华泰车型的“5”后缀。",
+        "zh-TW": "現代官方說明，Santa Fe 之名取自美國新墨西哥州的城市。此說明僅涉及「聖達菲」這一名稱部分，不解釋華泰車型的「5」後綴。",
+        "ja": "Hyundai公式によると、Santa Feの名はニューメキシコ州の都市に由来します。説明されているのは共通するSanta Feの部分のみで、Hawtaiの「5」は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor Europe",
+      "source_url": "https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hawtai:hawtai-7-2",
+      "explained_name_form": "Santa Fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the city in New Mexico. This explains only the shared Santa Fe name, not Hawtai's “7” suffix.",
+        "zh-CN": "现代官方说明，Santa Fe 之名取自美国新墨西哥州的城市。此说明仅涉及“圣达菲”这一名称部分，不解释华泰车型的“7”后缀。",
+        "zh-TW": "現代官方說明，Santa Fe 之名取自美國新墨西哥州的城市。此說明僅涉及「聖達菲」這一名稱部分，不解釋華泰車型的「7」後綴。",
+        "ja": "Hyundai公式によると、Santa Feの名はニューメキシコ州の都市に由来します。説明されているのは共通するSanta Feの部分のみで、Hawtaiの「7」は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor Europe",
+      "source_url": "https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hawtai:santa-fe",
+      "explained_name_form": "Santa Fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the city in New Mexico. The source explains the shared Santa Fe name, not Hawtai's branding or model history.",
+        "zh-CN": "现代官方说明，Santa Fe 之名取自美国新墨西哥州的城市。该来源解释的是华泰车型共用的“圣达菲”名称，并非华泰品牌或车型历史。",
+        "zh-TW": "現代官方說明，Santa Fe 之名取自美國新墨西哥州的城市。該來源解釋的是華泰車型共用的「聖達菲」名稱，並非華泰品牌或車型歷史。",
+        "ja": "Hyundai公式によると、Santa Feの名はニューメキシコ州の都市に由来します。これはHawtaiのブランドや車種の歴史ではなく、共通するSanta Feの名称についての説明です。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor Europe",
+      "source_url": "https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:hawtai:santa-fe-classic",
+      "explained_name_form": "Santa Fe",
+      "summary": {
+        "en": "Hyundai says the Santa Fe name comes from the city in New Mexico. This explains only the shared Santa Fe name, not Hawtai's “Classic” suffix.",
+        "zh-CN": "现代官方说明，Santa Fe 之名取自美国新墨西哥州的城市。此说明仅涉及“圣达菲”这一名称部分，不解释华泰车型的“经典”后缀。",
+        "zh-TW": "現代官方說明，Santa Fe 之名取自美國新墨西哥州的城市。此說明僅涉及「聖達菲」這一名稱部分，不解釋華泰車型的「經典」後綴。",
+        "ja": "Hyundai公式によると、Santa Feの名はニューメキシコ州の都市に由来します。説明されているのは共通するSanta Feの部分のみで、Hawtaiの「Classic」は説明されていません。"
+      },
+      "source_language": "en",
+      "source_title": "Heritage | Hyundai Motor Europe",
+      "source_url": "https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:hawtai:b11",
+    "model:hawtai:boliger",
+    "model:hawtai:dd5b1a39f4",
+    "model:hawtai:e80",
+    "model:hawtai:ev160b",
+    "model:hawtai:ev160r",
+    "model:hawtai:hawtai-2",
+    "model:hawtai:hawtai-5-2",
+    "model:hawtai:hawtai-7-2",
+    "model:hawtai:hawtai-s1",
+    "model:hawtai:hawtai-s5",
+    "model:hawtai:iev230",
+    "model:hawtai:lusheng-e70",
+    "model:hawtai:santa-fe",
+    "model:hawtai:santa-fe-classic",
+    "model:hawtai:xev260"
+  ],
+  "review_note": "2026-10-19：以当前 dist/vehicle-names-database.json 的 models.list 按 brand=Hawtai 得到 16 款，并与 data/models/cn_hawtai.json 对照，车型 ID 集合完全一致；再与全部 data/name_origins*.json 中 models 的 id 及 reviewed_model_ids 求差，本批精确审查 16 个此前未覆盖 ID。逐项检索华泰汽车官网/历史官网与公司债券发行人材料，并针对宝利格、圣达菲、路盛、特拉卡、B11、EV160、iEV230、XEV260及各数字/字母后缀查询命名、含义、由来、寓意。未找到可直接引用的华泰一手命名说明；媒体转述虽称宝利格源自意大利Bolgheri、路盛寓意“幸福之路，盛大启程”，但不作为一手来源，未采纳。唯一可用的相关一手资料是现代汽车欧洲官方品牌历史页（https://www1.hyundai.com/eu/en/about-hyundai/brand/heritage.html），明确称Hyundai SANTA FE以新墨西哥州城市命名。华泰圣达菲系列沿用Santa Fe名称，故仅记录名称中可对应的“Santa Fe/圣达菲”词形；对Santa Fe 2、Santa Fe 5、Santa Fe 7和Santa Fe Classic，明确不解释数字及Classic后缀。其余11款未找到符合标准的直接官方释名来源，均仅记为已审。"
+}

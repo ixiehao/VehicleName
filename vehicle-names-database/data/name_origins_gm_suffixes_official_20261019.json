@@ -1,0 +1,30 @@
+{
+  "models": [
+    {
+      "id": "model:buick:encore-gx",
+      "summary": {
+        "en": "Buick says “GX” stands for “Grand Crossover,” highlighting Encore GX’s larger size; this explains the suffix, not “Encore.”",
+        "zh-CN": "别克官方说明，“GX”是“Grand Crossover”的缩写，突出 Encore GX 尺寸更大；此释义仅针对后缀，不解释“Encore”。",
+        "zh-TW": "別克官方說明，「GX」是「Grand Crossover」的縮寫，突顯 Encore GX 尺寸較大；此釋義僅針對後綴，不解釋「Encore」。",
+        "ja": "ビュイックによると「GX」は「Grand Crossover」の略で、Encore GXの大きさを示します。これは接尾部の説明で、「Encore」の由来ではありません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2026 Buick Encore GX | Small SUV | Buick",
+      "source_url": "https://www.buick.com/suvs/encore-gx"
+    },
+    {
+      "id": "model:cadillac:lyriq",
+      "summary": {
+        "en": "Cadillac says its “IQ” EV designation debuted on LYRIQ and signals a different kind of EV; it does not explain the full name “LYRIQ.”",
+        "zh-CN": "凯迪拉克称，其“IQ”电动车命名标记首次用于 LYRIQ，意在表达一种不同类型的电动车；官方未解释“LYRIQ”全名的由来。",
+        "zh-TW": "凱迪拉克稱，其「IQ」電動車命名標記首次用於 LYRIQ，意在表達一種不同類型的電動車；官方未解釋「LYRIQ」全名的由來。",
+        "ja": "キャデラックによると、EVを示す「IQ」の命名はLYRIQで初めて採用され、新しいタイプのEVを表します。ただし「LYRIQ」全体の由来は説明されていません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Cadillac Announces ESCALADE IQ: The first all-electric Escalade",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/news/us/en/2023/may/0522-escalade.html"
+    }
+  ]
+}

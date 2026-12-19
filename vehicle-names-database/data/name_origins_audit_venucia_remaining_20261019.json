@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "id": "model:venucia:v",
+      "canonical_name_column": "zh-CN",
+      "canonical_name_form": "启辰大V",
+      "explained_name_form": "大V",
+      "summary": {
+        "en": "Dongfeng says “Venucia Grand V” was chosen through a public naming campaign. It explains “Grand V” as both the car and its people: being at one with the car and becoming the best version of oneself.",
+        "zh-CN": "东风官方称，“启辰大V”经全网征名选出；“大V”既指车，也指车主，寓意人车合一、做自己的大V。",
+        "zh-TW": "東風官方稱，「啟辰大V」經全網徵名選出；「大V」既指車，也指車主，寓意人車合一、做自己的大V。",
+        "ja": "東風の公式発表によると、「啓辰大V」はオンライン公募で選ばれました。「大V」は車とそのユーザーの双方を指し、車との一体感や自分らしく活躍することを表しています。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "年轻潮力量 “V”你而来——东风日产“启辰大V”9.9元开启盲订",
+      "source_url": "https://www.dfmc.com.cn/news/company/news_20210823_1059.html"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:venucia:d50",
+    "model:venucia:d60",
+    "model:venucia:m50v",
+    "model:venucia:r30",
+    "model:venucia:r50",
+    "model:venucia:r50x",
+    "model:venucia:t60",
+    "model:venucia:t70",
+    "model:venucia:t70x",
+    "model:venucia:t90",
+    "model:venucia:v",
+    "model:venucia:d60ev",
+    "model:venucia:t60ev",
+    "model:venucia:vx6",
+    "model:venucia:e30",
+    "model:venucia:v-dd-i",
+    "model:venucia:venucia-v",
+    "model:venucia:38399683eb"
+  ],
+  "review_note": "2026-10-19：由当前车型清单与全部 name_origins*.json 的释义/已审记录求差，精确复核 Venucia 18 款未审车型；本批 1 条名称说明与 18 个审查 ID 并集等于目标集且无重复。东风汽车集团官方稿《年轻潮力量 “V”你而来》记载新车名经全网共创征名选出，并明确解释“何为大V”：既是车，也是人；人车合一即为大V，并进一步将其与年轻人做自己的大V联系起来。因此只对中文名“启辰大V”记录这条命名过程和寓意，不把它推广到其他带 V 的车型，也不推断 D/R/T 等字母及数字。其余车型核查了启辰/东风官方车型与发布资料，未发现明确解释具体车型名称由来的直接证据；不以品牌“启辰”或英文品牌名 Venucia 的来历代替车型释义。来源：https://www.dfmc.com.cn/news/company/news_20210823_1059.html"
+}

@@ -1,0 +1,277 @@
+{
+  "models": [
+    {
+      "id": "model:peugeot:408",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:406",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:407",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:607",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:107",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:108",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:205",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:206",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:207",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:4008",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation; this covers the number only.",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代；这里只解释数字编号。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代；此處僅解釋數字編號。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。ここでは数字部分のみを説明します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:5008-2",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation; this covers the number only, not “Classic.”",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代；这里只解释数字，不解释“Classic”。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代；此處僅解釋數字，不解釋「Classic」。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。数字のみの説明で、「Classic」は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:508l",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation; this covers 508 only, not “L” or “New Energy.”",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代；这里只解释508，不解释“L”或“新能源”。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代；此處僅解釋508，不解釋「L」或「新能源」。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。説明対象は508のみで、「L」や「New Energy」は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:e-208",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation; this explains the 208 code, not the “E-” prefix.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代；这里只解释208，不解释“E-”前缀。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代；此處僅解釋208，不解釋「E-」前綴。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。説明対象は208で、「E-」の接頭辞は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:307-2",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:308s",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation; this explains 308 only, not “S.”",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代；这里只解释308，不解释“S”。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代；此處僅解釋308，不解釋「S」。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。説明対象は308のみで、「S」は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:4007",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation.",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:408x",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation; this explains 408 only, not “X.”",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代；这里只解释408，不解释“X”。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代；此處僅解釋408，不解釋「X」。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。説明対象は408のみで、「X」は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:6008",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation.",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:608",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central zero as a link, and the final digit for the generation.",
+        "zh-CN": "标致说明，其数字命名以首位表示车型级别、中间的0连接编号、末位表示世代。",
+        "zh-TW": "標緻說明，其數字命名以首位表示車型級別、中間的0連接編號、末位表示世代。",
+        "ja": "プジョーの数字による命名では、先頭の数字が車格、中央の0が数字をつなぎ、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:807",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation.",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:peugeot:e2008",
+      "summary": {
+        "en": "Peugeot's numbering uses the first digit for the model family, a central double zero for a high-bodied model, and the final digit for the generation; this explains 2008 only, not “e-.”",
+        "zh-CN": "标致说明，首位表示车型级别，中间双0用于高车身车型，末位表示世代；这里只解释2008，不解释“e-”。",
+        "zh-TW": "標緻說明，首位表示車型級別，中間雙0用於高車身車型，末位表示世代；此處僅解釋2008，不解釋「e-」。",
+        "ja": "プジョーの命名では、先頭の数字が車格、中央の00が背の高い車種、末尾が世代を示します。説明対象は2008で、「e-」は含みません。"
+      },
+      "source_language": "de-AT",
+      "source_title": "Peugeot Modellbezeichnungen – Die Löwenmarke feiert 80 Jahre numerisches System",
+      "source_url": "https://www.media.stellantis.com/at-de/peugeot/press/peugeot-modellbezeichnungen-die-lowenmarke-feiert-80-jahre-numerisches-system",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "models": [
+    {
+      "id": "model:changan:qiyuan-a05",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the A05 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及A05车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 A05 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。A05の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:qiyuan-a07",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the A07 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及A07车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 A07 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。A07の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:qiyuan-q05",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the Q05 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及Q05车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 Q05 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。Q05の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:a05l",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the A05L code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及A05L车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 A05L 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。A05Lの型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:a05-2",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the A05 model code or Classic trim.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及A05车型代号或“经典”版本名。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 A05 車型代號或「經典」版本名稱。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。A05の型式コードや「クラシック」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:a06",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the A06 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及A06车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 A06 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。A06の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:e07",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the E07 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及E07车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 E07 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。E07の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:q05-2",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the Q05 model code or Classic trim.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及Q05车型代号或“经典”版本名。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 Q05 車型代號或「經典」版本名稱。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。Q05の型式コードや「クラシック」の由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:q06",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the Q06 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及Q06车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 Q06 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。Q06の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    },
+    {
+      "id": "model:changan:q07",
+      "summary": {
+        "en": "Changan’s official Qiyuan page presents 启源 as “inheriting Changan’s spirit and unlocking the source of wisdom.” This explains the series name, not the Q07 code.",
+        "zh-CN": "长安官方以“传承长安之魂，开启智慧之源”介绍“启源”系列名；该说明不涉及Q07车型代号。",
+        "zh-TW": "長安官方以「傳承長安之魂，開啟智慧之源」介紹「啟源」系列名稱；此說明不涉及 Q07 車型代號。",
+        "ja": "長安公式は「啓源」シリーズを「長安の精神を受け継ぎ、知恵の源を開く」と紹介しています。Q07の型式コードの由来は説明していません。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "zh-CN",
+      "source_title": "长安启源 | 长安汽车全球官网",
+      "source_url": "https://www.globalchangan.com/cn/nevo.html"
+    }
+  ]
+}

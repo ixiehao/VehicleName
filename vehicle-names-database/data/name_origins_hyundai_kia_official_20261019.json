@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:hyundai:9c6e7db9ee",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the Chinese localized name.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文/全球名 ELANTRA，不解释“领动插电混动”等中文本地名称。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文／全球名稱 ELANTRA，不解釋「領動插電混動」等中文在地名稱。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。これは英語／グローバル名ELANTRAの説明であり、中国語の現地名は対象外です。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:hyundai:hyundai-ev",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the EV suffix or the Chinese localized name.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文名中的 ELANTRA，不解释 EV 后缀或“伊兰特EV”这一中文名称。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文名稱中的 ELANTRA，不解釋 EV 後綴或「伊蘭特EV」這個中文名稱。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。説明の対象は英語名のELANTRA部分のみで、EVの接尾辞や中国語名は含みません。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:hyundai:langdong",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the Chinese localized name 朗动.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文/全球名 ELANTRA，不解释中文名“朗动”。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文／全球名稱 ELANTRA，不解釋中文名稱「朗動」。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。これは英語／グローバル名の説明であり、中国語名「朗动」は対象外です。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:hyundai:lingdong",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the Chinese localized name 领动.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文/全球名 ELANTRA，不解释中文名“领动”。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文／全球名稱 ELANTRA，不解釋中文名稱「領動」。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。これは英語／グローバル名の説明であり、中国語名「领动」は対象外です。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:hyundai:yixing",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the Chinese localized name 逸行.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文/全球名 ELANTRA，不解释中文名“逸行”。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文／全球名稱 ELANTRA，不解釋中文名稱「逸行」。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。これは英語／グローバル名の説明であり、中国語名「逸行」は対象外です。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:hyundai:yuedong",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Hyundai says ELANTRA was a name carrying the car's vision of going beyond the imaginable. This explains the English/global name only, not the Chinese localized name 悦动.",
+        "zh-CN": "现代官方称，ELANTRA 这一名称承载了“超越想象”的车型愿景。此解释仅适用于英文/全球名 ELANTRA，不解释中文名“悦动”。",
+        "zh-TW": "現代官方表示，ELANTRA 這個名稱承載了「超越想像」的車款願景。此解釋僅適用於英文／全球名稱 ELANTRA，不解釋中文名稱「悅動」。",
+        "ja": "Hyundai公式は、ELANTRAという名称に「想像を超える」という車のビジョンが込められていると説明しています。これは英語／グローバル名の説明であり、中国語名「悦动」は対象外です。"
+      },
+      "source_language": "ko",
+      "source_title": "대담한 모험, 아반떼",
+      "source_url": "https://org.hyundai.com/worldwide/ko/brand-journal/heritage/elantra-the-daring-venture"
+    },
+    {
+      "id": "model:kia:xceed-2",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia France says XCeed is pronounced like “exceed,” meaning to surpass customers’ expectations for this model.",
+        "zh-CN": "起亚法国官方称，XCeed 读音近似 exceed（超越），在该车型名中寓意“超越客户期待”。",
+        "zh-TW": "起亞法國官方表示，XCeed 的讀音近似 exceed（超越），在此車名中寓意「超越客戶期待」。",
+        "ja": "Kiaフランス公式によると、XCeedは英語のexceed（超える）と同じ発音で、このモデルでは「顧客の期待を超える」意味を込めています。"
+      },
+      "source_language": "fr",
+      "source_title": "Le nouveau crossover Kia XCeed, une alternative élégante et expressive aux SUV traditionnels",
+      "source_url": "https://press.kia.com/fr/fr/home/press-releases/2019/nouveau-crossover-Kia-XCeed-une-alternative-elegante-et-expressive-aux-SUV-traditionnels.html"
+    },
+    {
+      "id": "model:kia:kx3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia's official regional FAQ says the name Seltos draws on the Celtos legend and that its adapted “S” suggests speed and sportiness. This covers only the Seltos part of this entry, not KX3 or the Chinese name 傲跑.",
+        "zh-CN": "起亚官网 FAQ 说明，Seltos 名称取意于 Celtos 传说，改写名称中的“S”寓意速度与运动感。此解释只适用于本条目英文复合名称中的 Seltos，不解释 KX3 或中文名“傲跑”。",
+        "zh-TW": "起亞官網 FAQ 說明，Seltos 名稱取意於 Celtos 傳說，改寫名稱中的「S」寓意速度與運動感。此解釋僅適用於本條目英文複合名稱中的 Seltos，不解釋 KX3 或中文名稱「傲跑」。",
+        "ja": "Kiaの公式FAQによると、SeltosはCeltosの伝説に着想を得ており、変形した名称の「S」はスピードとスポーティさを表します。この説明は項目名中のSeltos部分のみで、KX3や中国語名「傲跑」には適用しません。"
+      },
+      "source_language": "en",
+      "source_title": "What does Kia Seltos mean?",
+      "source_url": "https://www.kia.com/ua/discover-kia/ask/what-does-kia-seltos-mean.html"
+    },
+    {
+      "id": "model:kia:e44f02c285",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Kia South Africa's official vehicle-naming article says Sonet derives from the Old Occitan word sonnet, meaning “little song.”",
+        "zh-CN": "起亚南非官方的车型命名文章称，Sonet 源自古奥克语 sonnet，意为“小歌”。",
+        "zh-TW": "起亞南非官方的車名文章表示，Sonet 源自古奧克語 sonnet，意為「小歌」。",
+        "ja": "Kia南アフリカ公式の車名解説によると、Sonetは古オック語のsonnetに由来し、「小さな歌」を意味します。"
+      },
+      "source_language": "en",
+      "source_title": "How does Kia name its vehicles",
+      "source_url": "https://www.kia.co.za/blog/how-does-kia-name-its-vehicles"
+    }
+  ]
+}

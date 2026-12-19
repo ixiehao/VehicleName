@@ -1,0 +1,76 @@
+{
+  "models": [
+    {
+      "id": "model:koenigsegg:agera",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Agera",
+      "explained_name_form": "Agera",
+      "summary": {
+        "en": "Koenigsegg says Agera means “to take action.”",
+        "zh-CN": "Koenigsegg 官方称，Agera 意为“采取行动”。",
+        "zh-TW": "Koenigsegg 官方表示，Agera 意為「採取行動」。",
+        "ja": "Koenigsegg公式によると、Ageraは「行動を起こす」という意味です。"
+      },
+      "source_language": "en",
+      "source_title": "History | Koenigsegg",
+      "source_url": "https://www.koenigsegg.com/index.php/history"
+    },
+    {
+      "id": "model:koenigsegg:cc8s",
+      "canonical_name_column": "en",
+      "canonical_name_form": "CC8S",
+      "explained_name_form": "CC8S",
+      "summary": {
+        "en": "Koenigsegg says CC8S stands for Competition Coupe V8 Supercharged.",
+        "zh-CN": "Koenigsegg 官方称，CC8S 是 Competition Coupe V8 Supercharged 的缩写。",
+        "zh-TW": "Koenigsegg 官方表示，CC8S 是 Competition Coupe V8 Supercharged 的縮寫。",
+        "ja": "Koenigsegg公式によると、CC8SはCompetition Coupe V8 Superchargedの略称です。"
+      },
+      "source_language": "en",
+      "source_title": "History | Koenigsegg",
+      "source_url": "https://www.koenigsegg.com/index.php/history"
+    },
+    {
+      "id": "model:koenigsegg:jesko",
+      "canonical_name_column": "en",
+      "canonical_name_form": "Jesko",
+      "explained_name_form": "Jesko",
+      "summary": {
+        "en": "Founder Christian von Koenigsegg says Jesko was named to honour his father.",
+        "zh-CN": "创始人 Christian von Koenigsegg 表示，Jesko 以其父亲的名字命名，以示敬意。",
+        "zh-TW": "創辦人 Christian von Koenigsegg 表示，Jesko 以其父親之名命名，以示敬意。",
+        "ja": "創業者のChristian von Koenigseggは、父に敬意を表してJeskoと名付けたと説明しています。"
+      },
+      "source_language": "en",
+      "source_title": "Sadair's Spear | Koenigsegg",
+      "source_url": "https://www.koenigsegg.com/model/sadairs-spear"
+    },
+    {
+      "id": "model:koenigsegg:one-1",
+      "canonical_name_column": "en",
+      "canonical_name_form": "One:1",
+      "explained_name_form": "One:1",
+      "summary": {
+        "en": "Koenigsegg says the name refers to its 1:1 horsepower-to-weight ratio.",
+        "zh-CN": "Koenigsegg 官方称，One:1 指其马力与车重达到 1:1。",
+        "zh-TW": "Koenigsegg 官方表示，One:1 指其馬力與車重達到 1:1。",
+        "ja": "Koenigsegg公式によると、車名は出力と車重の比率が1:1であることを表します。"
+      },
+      "source_language": "en",
+      "source_title": "One:1 | Koenigsegg",
+      "source_url": "https://www.koenigsegg.com/model/one1"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:koenigsegg:agera",
+    "model:koenigsegg:cc850",
+    "model:koenigsegg:cc8s",
+    "model:koenigsegg:ccr",
+    "model:koenigsegg:ccx",
+    "model:koenigsegg:gemera",
+    "model:koenigsegg:jesko",
+    "model:koenigsegg:one-1",
+    "model:koenigsegg:regera"
+  ],
+  "review_note": "2026-10-19：按当前主车型与全部既有名称释义 sidecar 精确求差，逐项复核 9 款 Koenigsegg 车型。官方品牌史明确说明 Agera 意为“to take action”，CC8S 是 Competition Coupe V8 Supercharged 的简称：https://www.koenigsegg.com/index.php/history 。创始人 Christian von Koenigsegg 在品牌官网表示 Jesko 以其父亲之名命名，以示敬意：https://www.koenigsegg.com/model/sadairs-spear 。官方 One:1 车型页说明其 1:1 马力/车重比例“hence the name”：https://www.koenigsegg.com/model/one1 。官方资料虽提及 CC850 也有 1:1 马力/车重比例，但未说明 CC850 这一车名来源；CCR、CCX、Gemera、Regera 的已查官方车型页/品牌史同样未明确解释这些正式车名的由来，因此仅标记已审核，不作缩写展开、词义联想或推测。"
+}

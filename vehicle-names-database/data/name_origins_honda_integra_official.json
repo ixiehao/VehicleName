@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:honda:integra",
+      "summary": {
+        "en": "Honda says INTEGRA derives from the English “integrate,” reflecting a car that brings styling, comfort and driving performance together through Honda technology.",
+        "zh-CN": "本田说明，INTEGRA 源自英语 integrate（整合），寓意以本田技术将造型、居住性与行驶性能融为一体。",
+        "zh-TW": "本田說明，INTEGRA 源自英語 integrate（整合），寓意以本田技術將造型、乘坐舒適性與行駛性能融為一體。",
+        "ja": "Hondaによると、INTEGRAの語源は英語の「integrate（統合する）」です。スタイリング、居住性、走りをHondaの技術で高い水準にまとめた車を表します。"
+      },
+      "source_language": "ja",
+      "source_title": "全車DOHCエンジン搭載　流麗なスタイリングの「ホンダ クイント インテグラ」を発売",
+      "source_url": "https://global.honda/jp/news/1985/4850219.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

@@ -1,0 +1,134 @@
+{
+  "models": [
+    {
+      "id": "model:chery:jetour-traveller",
+      "summary": {
+        "en": "JETOUR's official site says its name combines “JET” and “TOUR” to mean “convenient journey.” This explains the JETOUR prefix only, not “Traveller.”",
+        "zh-CN": "捷途官方说明，JETOUR 由“JET+TOUR”组合而来，意为“便捷旅程”。此释义只解释 JETOUR 前缀，不解释 Traveller。",
+        "zh-TW": "捷途官方說明，JETOUR 由「JET+TOUR」組合而來，意為「便捷旅程」。此釋義僅解釋 JETOUR 前綴，不解釋 Traveller。",
+        "ja": "JETOUR公式サイトによると、名称は「JET」と「TOUR」の組み合わせで、「便利な旅」を意味します。説明の対象はJETOURの部分のみで、「Traveller」は含みません。"
+      },
+      "source_language": "es",
+      "source_title": "JETOUR Marca",
+      "source_url": "https://jetourglobal.com/spain/about/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:jetour-x70",
+      "summary": {
+        "en": "JETOUR's official site says its name combines “JET” and “TOUR” to mean “convenient journey.” This explains the JETOUR prefix only, not “X70.”",
+        "zh-CN": "捷途官方说明，JETOUR 由“JET+TOUR”组合而来，意为“便捷旅程”。此释义只解释 JETOUR 前缀，不解释 X70。",
+        "zh-TW": "捷途官方說明，JETOUR 由「JET+TOUR」組合而來，意為「便捷旅程」。此釋義僅解釋 JETOUR 前綴，不解釋 X70。",
+        "ja": "JETOUR公式サイトによると、名称は「JET」と「TOUR」の組み合わせで、「便利な旅」を意味します。説明の対象はJETOURの部分のみで、「X70」は含みません。"
+      },
+      "source_language": "es",
+      "source_title": "JETOUR Marca",
+      "source_url": "https://jetourglobal.com/spain/about/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:jetour-x90",
+      "summary": {
+        "en": "JETOUR's official site says its name combines “JET” and “TOUR” to mean “convenient journey.” This explains the JETOUR prefix only, not “X90.”",
+        "zh-CN": "捷途官方说明，JETOUR 由“JET+TOUR”组合而来，意为“便捷旅程”。此释义只解释 JETOUR 前缀，不解释 X90。",
+        "zh-TW": "捷途官方說明，JETOUR 由「JET+TOUR」組合而來，意為「便捷旅程」。此釋義僅解釋 JETOUR 前綴，不解釋 X90。",
+        "ja": "JETOUR公式サイトによると、名称は「JET」と「TOUR」の組み合わせで、「便利な旅」を意味します。説明の対象はJETOURの部分のみで、「X90」は含みません。"
+      },
+      "source_language": "es",
+      "source_title": "JETOUR Marca",
+      "source_url": "https://jetourglobal.com/spain/about/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:jetour-dasheng",
+      "summary": {
+        "en": "JETOUR's official site says its name combines “JET” and “TOUR” to mean “convenient journey.” This explains the JETOUR prefix only, not “Dasheng.”",
+        "zh-CN": "捷途官方说明，JETOUR 由“JET+TOUR”组合而来，意为“便捷旅程”。此释义只解释 JETOUR 前缀，不解释 Dasheng。",
+        "zh-TW": "捷途官方說明，JETOUR 由「JET+TOUR」組合而來，意為「便捷旅程」。此釋義僅解釋 JETOUR 前綴，不解釋 Dasheng。",
+        "ja": "JETOUR公式サイトによると、名称は「JET」と「TOUR」の組み合わせで、「便利な旅」を意味します。説明の対象はJETOURの部分のみで、「Dasheng」は含みません。"
+      },
+      "source_language": "es",
+      "source_title": "JETOUR Marca",
+      "source_url": "https://jetourglobal.com/spain/about/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:jetour-ziyouzhe",
+      "summary": {
+        "en": "JETOUR's official site says its name combines “JET” and “TOUR” to mean “convenient journey.” This explains the JETOUR prefix only, not “Ziyouzhe.”",
+        "zh-CN": "捷途官方说明，JETOUR 由“JET+TOUR”组合而来，意为“便捷旅程”。此释义只解释 JETOUR 前缀，不解释 Ziyouzhe。",
+        "zh-TW": "捷途官方說明，JETOUR 由「JET+TOUR」組合而來，意為「便捷旅程」。此釋義僅解釋 JETOUR 前綴，不解釋 Ziyouzhe。",
+        "ja": "JETOUR公式サイトによると、名称は「JET」と「TOUR」の組み合わせで、「便利な旅」を意味します。説明の対象はJETOURの部分のみで、「Ziyouzhe」は含みません。"
+      },
+      "source_language": "es",
+      "source_title": "JETOUR Marca",
+      "source_url": "https://jetourglobal.com/spain/about/",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:exeed-yaoguang",
+      "summary": {
+        "en": "Chery Holding says EXEED is derived from “EXCEED,” expressing continued exploration and self-surpassing. This explains the EXEED prefix only, not “Yaoguang.”",
+        "zh-CN": "奇瑞控股说明，EXEED 源自英文“EXCEED”，寓意不断探索、超越自我。此释义只解释 EXEED 前缀，不解释 Yaoguang（瑶光）。",
+        "zh-TW": "奇瑞控股說明，EXEED 源自英文「EXCEED」，寓意不斷探索、超越自我。此釋義僅解釋 EXEED 前綴，不解釋 Yaoguang（瑤光）。",
+        "ja": "奇瑞控股によると、EXEEDは英語の「EXCEED」に由来し、探求と自己超越を表します。説明の対象はEXEEDの部分のみで、「Yaoguang（瑶光）」は含みません。"
+      },
+      "source_language": "en",
+      "source_title": "Industry Sectors",
+      "source_url": "https://en.cheryholding.com/article/category/plate.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:exeed-lanyue",
+      "summary": {
+        "en": "Chery Holding says EXEED is derived from “EXCEED,” expressing continued exploration and self-surpassing. This explains the EXEED prefix only, not “Lanyue.”",
+        "zh-CN": "奇瑞控股说明，EXEED 源自英文“EXCEED”，寓意不断探索、超越自我。此释义只解释 EXEED 前缀，不解释 Lanyue（揽月）。",
+        "zh-TW": "奇瑞控股說明，EXEED 源自英文「EXCEED」，寓意不斷探索、超越自我。此釋義僅解釋 EXEED 前綴，不解釋 Lanyue（攬月）。",
+        "ja": "奇瑞控股によると、EXEEDは英語の「EXCEED」に由来し、探求と自己超越を表します。説明の対象はEXEEDの部分のみで、「Lanyue（揽月）」は含みません。"
+      },
+      "source_language": "en",
+      "source_title": "Industry Sectors",
+      "source_url": "https://en.cheryholding.com/article/category/plate.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:exeed-lingyun",
+      "summary": {
+        "en": "Chery Holding says EXEED is derived from “EXCEED,” expressing continued exploration and self-surpassing. This explains the EXEED prefix only, not “Lingyun.”",
+        "zh-CN": "奇瑞控股说明，EXEED 源自英文“EXCEED”，寓意不断探索、超越自我。此释义只解释 EXEED 前缀，不解释 Lingyun（凌云）。",
+        "zh-TW": "奇瑞控股說明，EXEED 源自英文「EXCEED」，寓意不斷探索、超越自我。此釋義僅解釋 EXEED 前綴，不解釋 Lingyun（凌雲）。",
+        "ja": "奇瑞控股によると、EXEEDは英語の「EXCEED」に由来し、探求と自己超越を表します。説明の対象はEXEEDの部分のみで、「Lingyun（凌云）」は含みません。"
+      },
+      "source_language": "en",
+      "source_title": "Industry Sectors",
+      "source_url": "https://en.cheryholding.com/article/category/plate.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:exeed-zhufeng",
+      "summary": {
+        "en": "Chery Holding says EXEED is derived from “EXCEED,” expressing continued exploration and self-surpassing. This explains the EXEED prefix only, not “Zhufeng.”",
+        "zh-CN": "奇瑞控股说明，EXEED 源自英文“EXCEED”，寓意不断探索、超越自我。此释义只解释 EXEED 前缀，不解释 Zhufeng（追风）。",
+        "zh-TW": "奇瑞控股說明，EXEED 源自英文「EXCEED」，寓意不斷探索、超越自我。此釋義僅解釋 EXEED 前綴，不解釋 Zhufeng（追風）。",
+        "ja": "奇瑞控股によると、EXEEDは英語の「EXCEED」に由来し、探求と自己超越を表します。説明の対象はEXEEDの部分のみで、「Zhufeng（追风）」は含みません。"
+      },
+      "source_language": "en",
+      "source_title": "Industry Sectors",
+      "source_url": "https://en.cheryholding.com/article/category/plate.html",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:chery:omoda-5",
+      "summary": {
+        "en": "Chery Holding says OMODA comes from Latin roots: “O” means “new,” and “MODA” means “fashion trend.” This explains the OMODA name only, not the number 5 or the Chinese rendering 欧萌达.",
+        "zh-CN": "奇瑞控股说明，OMODA 源自拉丁语词根：“O”表示“全新”，“MODA”意为“时尚潮流”。此释义只解释 OMODA，不解释数字 5 或中文译名“欧萌达”。",
+        "zh-TW": "奇瑞控股說明，OMODA 源自拉丁語詞根：「O」表示「全新」，「MODA」意為「時尚潮流」。此釋義僅解釋 OMODA，不解釋數字 5 或中文譯名「歐萌達」。",
+        "ja": "奇瑞控股によると、OMODAはラテン語の語根に由来し、「O」は「新しさ」、「MODA」は「ファッショントレンド」を意味します。説明の対象はOMODAのみで、数字の5や中国語表記「欧萌达」は含みません。"
+      },
+      "source_language": "zh-CN",
+      "source_title": "奇瑞发布全新产品系列 首款力作OMODA 5广州车展重磅首发",
+      "source_url": "https://www.cheryholding.com/article/896.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

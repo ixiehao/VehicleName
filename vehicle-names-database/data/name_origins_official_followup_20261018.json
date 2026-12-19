@@ -1,0 +1,173 @@
+{
+  "models": [
+    {
+      "id": "model:ford:mustang-mach-e",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Ford says “Mustang” was first proposed as a tribute to the P-51 fighter and was also inspired by the American West’s wild horse; this explains “Mustang,” not “Mach-E.”",
+        "zh-CN": "福特称，“Mustang”最初被建议用来致敬 P-51 战机，也受到美国西部野马启发；此说明仅涉及 Mustang，不解释 Mach-E。",
+        "zh-TW": "福特表示，「Mustang」最初被提議用來致敬 P-51 戰機，也受美國西部野馬啟發；此說明僅涉及 Mustang，不解釋 Mach-E。",
+        "ja": "Fordによると「Mustang」は当初P-51戦闘機への敬意として提案され、アメリカ西部の小柄で俊敏な野生馬にも着想を得ました。説明対象はMustangで、Mach-Eの由来ではありません。"
+      },
+      "source_language": "en",
+      "source_title": "50 Years of Ford Mustang Milestones",
+      "source_url": "https://media.ford.com/content/dam/fordmedia/North%20America/US/2013/12/05/Mustang_Milestones.pdf"
+    },
+    {
+      "id": "model:bmw:i3",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the “i” in the BMW i sub-brand stands for “innovation”; this explains only the i prefix, not the model number.",
+        "zh-CN": "宝马称，BMW i 子品牌中的“i”代表 innovation（创新）；此说明仅涉及 i 前缀，不解释车型数字。",
+        "zh-TW": "BMW 表示，BMW i 子品牌中的「i」代表 innovation（創新）；此說明僅涉及 i 前綴，不解釋車型數字。",
+        "ja": "BMWによると、サブブランドBMW iの「i」はinnovation（革新）を表します。説明対象はiの接頭辞で、数字の由来ではありません。"
+      },
+      "source_language": "es",
+      "source_title": "La lógica detrás del nombre de un BMW",
+      "source_url": "https://www.press.bmwgroup.com/mexico/article/detail/T0438226ES/la-l%C3%B3gica-detr%C3%A1s-del-nombre-de-un-bmw?language=es"
+    },
+    {
+      "id": "model:bmw:i4",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the “i” in the BMW i sub-brand stands for “innovation”; this explains only the i prefix, not the model number.",
+        "zh-CN": "宝马称，BMW i 子品牌中的“i”代表 innovation（创新）；此说明仅涉及 i 前缀，不解释车型数字。",
+        "zh-TW": "BMW 表示，BMW i 子品牌中的「i」代表 innovation（創新）；此說明僅涉及 i 前綴，不解釋車型數字。",
+        "ja": "BMWによると、サブブランドBMW iの「i」はinnovation（革新）を表します。説明対象はiの接頭辞で、数字の由来ではありません。"
+      },
+      "source_language": "es",
+      "source_title": "La lógica detrás del nombre de un BMW",
+      "source_url": "https://www.press.bmwgroup.com/mexico/article/detail/T0438226ES/la-l%C3%B3gica-detr%C3%A1s-del-nombre-de-un-bmw?language=es"
+    },
+    {
+      "id": "model:bmw:i5",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the “i” in the BMW i sub-brand stands for “innovation”; this explains only the i prefix, not the model number.",
+        "zh-CN": "宝马称，BMW i 子品牌中的“i”代表 innovation（创新）；此说明仅涉及 i 前缀，不解释车型数字。",
+        "zh-TW": "BMW 表示，BMW i 子品牌中的「i」代表 innovation（創新）；此說明僅涉及 i 前綴，不解釋車型數字。",
+        "ja": "BMWによると、サブブランドBMW iの「i」はinnovation（革新）を表します。説明対象はiの接頭辞で、数字の由来ではありません。"
+      },
+      "source_language": "es",
+      "source_title": "La lógica detrás del nombre de un BMW",
+      "source_url": "https://www.press.bmwgroup.com/mexico/article/detail/T0438226ES/la-l%C3%B3gica-detr%C3%A1s-del-nombre-de-un-bmw?language=es"
+    },
+    {
+      "id": "model:bmw:i7",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the “i” in the BMW i sub-brand stands for “innovation”; this explains only the i prefix, not the model number.",
+        "zh-CN": "宝马称，BMW i 子品牌中的“i”代表 innovation（创新）；此说明仅涉及 i 前缀，不解释车型数字。",
+        "zh-TW": "BMW 表示，BMW i 子品牌中的「i」代表 innovation（創新）；此說明僅涉及 i 前綴，不解釋車型數字。",
+        "ja": "BMWによると、サブブランドBMW iの「i」はinnovation（革新）を表します。説明対象はiの接頭辞で、数字の由来ではありません。"
+      },
+      "source_language": "es",
+      "source_title": "La lógica detrás del nombre de un BMW",
+      "source_url": "https://www.press.bmwgroup.com/mexico/article/detail/T0438226ES/la-l%C3%B3gica-detr%C3%A1s-del-nombre-de-un-bmw?language=es"
+    },
+    {
+      "id": "model:bmw:i8",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "BMW says the “i” in the BMW i sub-brand stands for “innovation”; this explains only the i prefix, not the model number.",
+        "zh-CN": "宝马称，BMW i 子品牌中的“i”代表 innovation（创新）；此说明仅涉及 i 前缀，不解释车型数字。",
+        "zh-TW": "BMW 表示，BMW i 子品牌中的「i」代表 innovation（創新）；此說明僅涉及 i 前綴，不解釋車型數字。",
+        "ja": "BMWによると、サブブランドBMW iの「i」はinnovation（革新）を表します。説明対象はiの接頭辞で、数字の由来ではありません。"
+      },
+      "source_language": "es",
+      "source_title": "La lógica detrás del nombre de un BMW",
+      "source_url": "https://www.press.bmwgroup.com/mexico/article/detail/T0438226ES/la-l%C3%B3gica-detr%C3%A1s-del-nombre-de-un-bmw?language=es"
+    },
+    {
+      "id": "model:ferrari:575m",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Ferrari says the “M” suffix means “modified/changed”; this explains only the M in 575M, not the number 575.",
+        "zh-CN": "法拉利称后缀“M”意为“改进、变化”；此说明仅涉及 575M 中的 M，不解释数字 575。",
+        "zh-TW": "Ferrari 表示後綴「M」意為「改進、變化」；此說明僅涉及 575M 中的 M，不解釋數字 575。",
+        "ja": "Ferrariによると、接尾辞「M」は「改良・変更」を意味します。説明対象は575MのMのみで、575の由来ではありません。"
+      },
+      "source_language": "de",
+      "source_title": "Die Weiterentwicklung der Perfektion",
+      "source_url": "https://www.ferrari.com/de-DE/magazine/articles/portofino-m"
+    },
+    {
+      "id": "model:renault:arkana",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Renault says Arkana derives from Latin “arcanum” (“secret”); the name is meant to evoke mystery, uniqueness, and magnetism.",
+        "zh-CN": "雷诺称 Arkana 源自拉丁语 arcanum（“秘密”），意在传达神秘感、独特性与吸引力。",
+        "zh-TW": "Renault 表示 Arkana 源自拉丁文 arcanum（「秘密」），意在傳達神秘感、獨特性與吸引力。",
+        "ja": "Renaultによると、Arkanaはラテン語の「arcanum」（秘密）に由来し、神秘性・独自性・魅力を表します。"
+      },
+      "source_language": "en",
+      "source_title": "ARKANA, Renault’s new distinctive crossover",
+      "source_url": "https://media.renault.com/arkana-renaults-new-distinctive-crossover/?lang=fra"
+    },
+    {
+      "id": "model:renault:duster",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Renault’s naming-strategy lead says “Duster” comes from “dust,” evoking dusty roads the vehicle can travel and its robust, adventurous character.",
+        "zh-CN": "雷诺命名策略负责人称，Duster 来自英文 dust（尘土），呼应其能行驶的尘土道路，以及车辆坚韧、富有冒险精神的特质。",
+        "zh-TW": "Renault 命名策略負責人表示，Duster 來自英文 dust（塵土），呼應其能行駛的塵土道路，以及車輛強韌、冒險的特質。",
+        "ja": "Renaultのネーミング戦略責任者によると、「Duster」は英語のdustに由来し、走破できる砂ぼこりの道と、頑丈で冒険的な性格を想起させます。"
+      },
+      "source_language": "en",
+      "source_title": "Renault brand announces the grand return to India of its iconic model: Duster",
+      "source_url": "https://media.renault.com/renault-brand-announces-the-grand-return-to-india-of-its-iconic-model-duster/?lang=fra"
+    },
+    {
+      "id": "model:renault:twingo",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Renault says “Twingo” is a contraction of the dance names Twist, Swing, and Tango.",
+        "zh-CN": "雷诺称，Twingo 是三种舞蹈名称 Twist、Swing 与 Tango 的缩合。",
+        "zh-TW": "Renault 表示，Twingo 是三種舞蹈名稱 Twist、Swing 與 Tango 的縮合。",
+        "ja": "Renaultによると、「Twingo」はダンス名のTwist、Swing、Tangoを組み合わせた造語です。"
+      },
+      "source_language": "en",
+      "source_title": "Twingo",
+      "source_url": "https://theoriginals.renault.com/en/twingo"
+    },
+    {
+      "id": "model:peugeot:rcz",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Peugeot says RCZ marked a break in its naming convention: it was the first Peugeot passenger car without a one- or two-zero number in the middle; this does not decode the letters R-C-Z.",
+        "zh-CN": "标致称 RCZ 打破了其命名惯例：它是首款名称中间不含一位或两位“0”的标致乘用车；官方未解释 R-C-Z 三个字母的含义。",
+        "zh-TW": "Peugeot 表示 RCZ 打破了其命名慣例：它是首款名稱中間不含一位或兩位「0」的 Peugeot 乘用車；官方未解釋 R-C-Z 三個字母的含義。",
+        "ja": "Peugeotによると、RCZは車名の中央に1桁または2桁の「0」を含まない初の乗用車で、命名慣例上の例外です。R・C・Z各文字の意味は説明されていません。"
+      },
+      "source_language": "de",
+      "source_title": "Peugeot RCZ - Pure Emotion",
+      "source_url": "https://www.media.stellantis.com/de-de/peugeot/press/peugeot-rcz-pure-emotion"
+    },
+    {
+      "id": "model:peugeot:rifter",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Peugeot says the short, impactful name “Rifter” is intended to evoke the outdoors; the source gives no literal word origin.",
+        "zh-CN": "标致称，Rifter 这个简短有力的名称意在让人联想到户外；官方没有说明其词源。",
+        "zh-TW": "Peugeot 表示，Rifter 這個簡短有力的名稱意在讓人聯想到戶外；官方未說明其詞源。",
+        "ja": "Peugeotによると、短く印象的な「Rifter」という名称はアウトドアの世界を想起させる意図です。語源は説明されていません。"
+      },
+      "source_language": "fr",
+      "source_title": "Nouveau PEUGEOT RIFTER : Action !",
+      "source_url": "https://www.media.stellantis.com/ch-fr/peugeot/press/nouveau-peugeot-rifter-action"
+    },
+    {
+      "id": "model:mazda:mx-30",
+      "canonical_name_column": "en",
+      "summary": {
+        "en": "Mazda says it uses “MX” for products that challenge automotive conventions and create new value; this explains the MX prefix, not “30.”",
+        "zh-CN": "马自达称，MX 用于不拘泥于时代汽车常识、致力于创造新价值的产品；此说明解释 MX 前缀，不解释“30”。",
+        "zh-TW": "Mazda 表示，MX 用於不拘泥於汽車常規、挑戰創造新價值的產品；此說明解釋 MX 前綴，不解釋「30」。",
+        "ja": "Mazdaは、既存のクルマの常識にとらわれず新しい価値に挑む製品に「MX」を冠すると説明しています。説明対象はMXの接頭辞で、「30」の由来ではありません。"
+      },
+      "source_language": "ja",
+      "source_title": "「MAZDA MX-30」オンライン発表会　社長スピーチ",
+      "source_url": "https://newsroom.mazda.com/ja/about/speech/10152/index.html"
+    }
+  ]
+}

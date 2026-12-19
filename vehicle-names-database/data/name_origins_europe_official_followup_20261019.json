@@ -1,0 +1,108 @@
+{
+  "models": [
+    {
+      "id": "model:renault:scenic",
+      "summary": {
+        "en": "Renault says Scenic is short for “Safety Concept Embodied in a New Innovative Car.”",
+        "zh-CN": "Renault 官方说明，Scenic 是 “Safety Concept Embodied in a New Innovative Car” 的缩写。",
+        "zh-TW": "Renault 官方說明，Scenic 是 “Safety Concept Embodied in a New Innovative Car” 的縮寫。",
+        "ja": "Renault公式によると、Scenicは「Safety Concept Embodied in a New Innovative Car」の略称です。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The All-new Renault Scenic E-Tech electric: the first more sustainably designed all-electric family vehicle",
+      "source_url": "https://media.renault.com/the-all-new-renault-scenic-e-tech-electric-the-first-more-sustainably-designed-all-electric-family-vehicle/?lang=eng"
+    },
+    {
+      "id": "model:renault:talisman",
+      "summary": {
+        "en": "Renault says it chose Talisman to evoke protection and power, and notes that it is easy to pronounce internationally.",
+        "zh-CN": "Renault 称选择 Talisman，是为了唤起“守护”与“力量”的联想；并指出这个名字便于各地发音。",
+        "zh-TW": "Renault 表示選用 Talisman，是為了喚起「守護」與「力量」的聯想；並指出這個名字容易在各地發音。",
+        "ja": "RenaultはTalismanという名称に、保護と力強さを連想させる意図があり、世界各地で発音しやすいと説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Renault Talisman unveiled",
+      "source_url": "https://www.press.renault.co.uk/releases/1285"
+    },
+    {
+      "id": "model:fiat:uno",
+      "summary": {
+        "en": "Fiat quotes the dictionary senses of Uno as “One. Unique. Singular. Individual.”",
+        "zh-CN": "Fiat 引用词典对 Uno 的释义：“One（一个）、Unique（独特）、Singular（独一无二）、Individual（个体）”。",
+        "zh-TW": "Fiat 引用字典對 Uno 的釋義：「One（一個）、Unique（獨特）、Singular（獨一無二）、Individual（個體）」。",
+        "ja": "FiatはUnoの辞書的な意味として「One（1つ）、Unique（唯一の）、Singular（単独の）、Individual（個人）」を挙げています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "New Uno. New Everything",
+      "source_url": "https://www.media.stellantis.com/br-en/fiat/press/new-uno-new-everything"
+    },
+    {
+      "id": "model:fiat:500l",
+      "summary": {
+        "en": "Fiat says the “L” in 500L stands for Large, Light and Loft, and also refers to its L0 MPV segment.",
+        "zh-CN": "Fiat 说明 500L 的“L”代表 Large（宽敞）、Light（易用与环保科技）和 Loft（明亮现代的空间），也对应 MPV 的 L0 级别。",
+        "zh-TW": "Fiat 說明 500L 的「L」代表 Large（寬敞）、Light（易用與環保科技）和 Loft（明亮現代的空間），也對應 MPV 的 L0 級別。",
+        "ja": "Fiatによると、500Lの「L」はLarge、Light、Loftを表し、MPVのL0セグメントにも対応します。"
+      },
+      "source_language": "de",
+      "canonical_name_column": "en",
+      "source_title": "Der Neue Fiat 500L",
+      "source_url": "https://www.media.stellantis.com/de-de/fiat/press/der-neue-fiat-500l"
+    },
+    {
+      "id": "model:fiat:500x",
+      "summary": {
+        "en": "Fiat says the “X” represents change and transformation, and a crossroads between segments for this crossover.",
+        "zh-CN": "Fiat 称 “X” 象征变化与转型，也代表这款跨界车连接不同汽车类别的交汇点。",
+        "zh-TW": "Fiat 表示「X」象徵變化與轉型，也代表這款跨界車連結不同汽車類別的交會點。",
+        "ja": "Fiatによると「X」は変化と変革を表し、このクロスオーバーが異なる車両セグメントの交差点に位置することも示します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Fiat 500X and Dynamo, the stars of the “The Power of X” European Experience",
+      "source_url": "https://www.media.stellantis.com/em-en/fiat/press/the-fiat-500x-and-dynamo-the-stars-of-the-the-power-of-x-european-experience"
+    },
+    {
+      "id": "model:fiat:freemont",
+      "summary": {
+        "en": "Fiat says the name Freemont evokes freedom and the ability to face everyday situations.",
+        "zh-CN": "Fiat 称 Freemont 这个名字意在唤起自由感，以及应对日常各种情况的能力。",
+        "zh-TW": "Fiat 表示 Freemont 這個名字意在喚起自由感，以及應對日常各種情況的能力。",
+        "ja": "FiatはFreemontという名前が、自由と日常のさまざまな状況に向き合う力を想起させると説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Fiat Freemont",
+      "source_url": "https://www.media.stellantis.com/em-en/fiat/press/fiat-freemont-1"
+    },
+    {
+      "id": "model:fiat:viaggio",
+      "summary": {
+        "en": "Fiat says Viaggio means “voyage” in English; it also explains the Chinese name Fei Xiang as “flying.”",
+        "zh-CN": "Fiat 官方说明，Viaggio 在英语中意为 “voyage（旅程）”；并称中文名“菲翔”（Fei Xiang）意为“飞翔”。",
+        "zh-TW": "Fiat 官方表示，Viaggio 在英語中意為「voyage（旅程）」；並稱中文名「菲翔」（Fei Xiang）意為「飛翔」。",
+        "ja": "Fiat公式によると、Viaggioは英語の「voyage（旅）」に当たり、中国語名Fei Xiangは「空を飛ぶ」を意味します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "FIAT VIAGGIO: WORLD PREVIEW AT THE BEIJING INTERNATIONAL AUTO SHOW",
+      "source_url": "https://www.media.stellantis.com/uk-en/fiat/press/fiat-viaggio-world-preview-at-the-beijing-international-auto-show"
+    },
+    {
+      "id": "model:citroen:c5-x",
+      "summary": {
+        "en": "Citroën says the “X” in C5 X pays homage to BX, CX, XM and Xantia, and signals a car that blends several body styles rather than fitting one category.",
+        "zh-CN": "Citroën 称 C5 X 中的 “X” 向 BX、CX、XM、Xantia 等车型致敬，也表示它融合多种车身形态、不拘于单一类别。",
+        "zh-TW": "Citroën 表示 C5 X 中的「X」向 BX、CX、XM、Xantia 等車款致敬，也代表它融合多種車身形式、不拘於單一類別。",
+        "ja": "Citroënによると、C5 Xの「X」はBX、CX、XM、Xantiaへのオマージュであり、単一のカテゴリーに収まらず複数のボディスタイルを融合することを示します。"
+      },
+      "source_language": "es",
+      "canonical_name_column": "en",
+      "source_title": "CITROËN C5 X, LA FILOSOFÍA INNOVADORA DE CITROËN SALTA DE NIVEL",
+      "source_url": "https://www.media.stellantis.com/es-es/citroen/press/citroen-c5-x-la-filosofia-innovadora-de-citroen-salta-de-nivel"
+    }
+  ]
+}

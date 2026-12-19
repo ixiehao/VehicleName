@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:mazda:millenia",
+      "summary": {
+        "en": "Mazda says Millenia is coined from “millennium” and conveys happiness reaching a thousand years.",
+        "zh-CN": "马自达称，Millenia 是由英语 millennium 构成的造词，寓意“千年幸福”。",
+        "zh-TW": "Mazda 表示，Millenia 是由英語 millennium 構成的新造詞，寓意「千年幸福」。",
+        "ja": "マツダによると、Millenia は英語の “millennium” から作った名称で、「千年に至る幸せ」を表します。"
+      },
+      "source_language": "ja",
+      "source_title": "「ユーノス800」の車名を「ミレーニア」に変更",
+      "source_url": "https://newsroom.mazda.com/ja/publicity/release/1997/9707/970724.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}

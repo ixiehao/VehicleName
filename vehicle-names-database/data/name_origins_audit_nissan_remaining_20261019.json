@@ -1,0 +1,46 @@
+{
+  "models": [
+    {
+      "id": "model:nissan:nv300",
+      "explained_name_form": "NV",
+      "summary": {
+        "en": "Nissan says the NV badge in NV300 stands for “Nissan Van.” This note covers only “NV”; the source does not explain “300.”",
+        "zh-CN": "日产官方说明，NV300 中的 NV 代表“Nissan Van”（日产厢式车）。此处只解释“NV”，官方资料未说明“300”的含义。",
+        "zh-TW": "日產官方說明，NV300 中的 NV 代表「Nissan Van」（日產廂式車）。此處僅解釋「NV」，官方資料未說明「300」的含義。",
+        "ja": "日産公式によると、NV300の「NV」は「Nissan Van」を表します。ここでは「NV」のみを注記し、「300」の意味は公式資料で確認できません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Nissan confirms Primastar successor: the Nissan NV300",
+      "source_url": "https://europe.nissannews.com/en-GB/releases/nissan-confirms-primastar-successor-the-nissan-nv300"
+    },
+    {
+      "id": "model:nissan:nv3500",
+      "explained_name_form": "NV",
+      "summary": {
+        "en": "Nissan’s press kit identifies the NV in its North American van range as “Nissan Van” and lists the NV3500 HD in that range. This note covers only “NV”; it does not infer a meaning for “3500.”",
+        "zh-CN": "日产官方资料将北美厢式车系列中的 NV 解释为“Nissan Van”（日产厢式车），并列出 NV3500 HD。此处只解释“NV”，不推断“3500”的含义。",
+        "zh-TW": "日產官方資料將北美廂式車系列中的 NV 解釋為「Nissan Van」（日產廂式車），並列出 NV3500 HD。此處僅解釋「NV」，不推斷「3500」的含義。",
+        "ja": "日産公式資料は、北米向けバンのNVを「Nissan Van」と説明し、同系列にNV3500 HDを掲載しています。ここでは「NV」のみを注記し、「3500」の意味は推測しません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "2012 Nissan NV Press Kit",
+      "source_url": "https://usa.nissannews.com/en-US/releases/release-5f902986fe90418f8cde576e6396c928-us-2012-nissan-nv-press-kit"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:nissan:d22",
+    "model:nissan:e97300071d",
+    "model:nissan:frontier",
+    "model:nissan:frontier-pro",
+    "model:nissan:frontier-pro-phev",
+    "model:nissan:livina",
+    "model:nissan:nissan-n6",
+    "model:nissan:nissan-n7",
+    "model:nissan:nissan-zn",
+    "model:nissan:nx8",
+    "model:nissan:patrol"
+  ],
+  "review_note": "2026-10-19：按当前 data/models/*.json 与此前全部 data/name_origins*.json 的 models / reviewed_model_ids 重新求差，Nissan 本批精确覆盖 13 个未审 ID。2 项有可限定范围的官方说明：日产欧洲官方发布稿针对 NV300 明确说明 NV 是 Nissan Van；日产北美官方 NV press kit 将 NV 称为 Nissan Van，并在同一系列列出 NV3500 HD。两处均只注释 NV，不解释或推断 300、3500。日产官方车名由来 FAQ（https://faq2.nissan.co.jp/faq/show/24967?site_domain=default）提供日本国内车型释义，但未给本批其余车型明确词源；日产 Heritage 的 Patrol 资料只说该名长期用于海外车型（https://www2.nissan.co.jp/HERITAGE/DETAIL/?id=315），不解释名称来源。日产中国和东风日产关于 Frontier Pro、N6、N7、NX8 的官方产品新闻，以及日产印尼的 Livina 产品资料，只介绍车型与产品信息，未说明这些名称的由来。D22、ZN Van 等资料中的编号或标记不作为词源。其余 11 款均记为已审、未找到符合标准的直接官方释义；普通词义、车型/市场代号、排量或载重数字，以及由相似命名方式作出的延伸，均不推断。官方命名来源：https://www.nissan.co.jp/MUSEUM/CARNAME/index.html；NV300：https://europe.nissannews.com/en-GB/releases/nissan-confirms-primastar-successor-the-nissan-nv300；NV3500：https://usa.nissannews.com/en-US/releases/release-5f902986fe90418f8cde576e6396c928-us-2012-nissan-nv-press-kit。"
+}

@@ -1,0 +1,43 @@
+{
+  "models": [
+    {
+      "id": "model:ford:thunderbird",
+      "summary": {
+        "en": "Ford says stylist Alden Giberson recommended “Thunderbird” from roughly 5,000 name suggestions.",
+        "zh-CN": "福特称，设计师 Alden Giberson 从约 5,000 个提名中推荐了“Thunderbird”这个名字。",
+        "zh-TW": "福特表示，設計師 Alden Giberson 從約 5,000 個提名中推薦了「Thunderbird」這個名字。",
+        "ja": "Fordによると、デザイナーのAlden Gibersonが約5,000件の候補から「Thunderbird」を推薦しました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Ford Thunderbird",
+      "source_url": "https://corporate.ford.com/articles/history/thunderbird/"
+    },
+    {
+      "id": "model:chevrolet:suburban",
+      "summary": {
+        "en": "GM says early vehicles carrying railway passengers and luggage to city suburbs were called “suburbans”; Chevrolet designed its Carryall for that role.",
+        "zh-CN": "GM Heritage 称，早期将铁路乘客和行李送往城市近郊的车辆被称为“suburbans”；雪佛兰 Carryall 正是为此用途设计。",
+        "zh-TW": "GM Heritage 表示，早期將鐵路乘客和行李送往城市近郊的車輛被稱為「suburbans」；雪佛蘭 Carryall 正是為此用途設計。",
+        "ja": "GM Heritageによると、駅から都市郊外へ乗客と荷物を運ぶ初期の車両は「suburbans」と呼ばれ、シボレーCarryallもその用途向けに設計されました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "1936 Chevrolet Suburban",
+      "source_url": "https://www.gm.com/heritage/collection/chevrolet-trucks/1936-chevrolet-suburban"
+    },
+    {
+      "id": "model:chevrolet:silverado",
+      "summary": {
+        "en": "GM says Silverado was a top C/K pickup trim in 1975 and became the name of Chevrolet’s full-size pickup line in 1999.",
+        "zh-CN": "通用汽车称，Silverado 于 1975 年作为 C/K 皮卡的顶级配置出现，后于 1999 年成为雪佛兰全尺寸皮卡系列的车型名。",
+        "zh-TW": "通用汽車表示，Silverado 於 1975 年作為 C/K 皮卡的頂級配置出現，後於 1999 年成為雪佛蘭全尺寸皮卡系列的車型名。",
+        "ja": "GMによると、Silveradoは1975年にC/Kピックアップの最上位グレード名として登場し、1999年にシボレーのフルサイズピックアップの車名になりました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Celebrating 50 years of Chevrolet Silverado pickup trucks",
+      "source_url": "https://news.gm.com/home.detail.html/Pages/topic/us/en/2024/dec/1216-silverado.html"
+    }
+  ]
+}

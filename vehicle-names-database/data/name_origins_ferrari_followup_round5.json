@@ -1,0 +1,121 @@
+{
+  "models": [
+    {
+      "id": "model:ferrari:288-gto",
+      "summary": {
+        "en": "Ferrari says the GTO’s 2.8-litre V8 gave it the informal “288” nickname, distinguishing it from the 250 GTO.",
+        "zh-CN": "法拉利称，GTO 的 2.8 升 V8 让它获得“288”这一非正式昵称，以区别于 250 GTO。",
+        "zh-TW": "Ferrari 表示，GTO 的 2.8 升 V8 令它獲得「288」這個非正式暱稱，以區別於 250 GTO。",
+        "ja": "Ferrariによると、2.8リッターV8を搭載したGTOは、250 GTOと区別するため「288」の通称で呼ばれました。"
+      },
+      "source_language": "zh-CN",
+      "canonical_name_column": "en",
+      "source_title": "向传奇车款致敬",
+      "source_url": "https://www.ferrari.com/zh-CN/magazine/zh-CN/articles/honouring-a-legend-the-ferrari-gto?amp=true"
+    },
+    {
+      "id": "model:ferrari:f50",
+      "summary": {
+        "en": "Ferrari presents the F50 as its anniversary model, created to celebrate the marque’s 50th year.",
+        "zh-CN": "法拉利将 F50 定位为品牌 50 周年纪念车型。",
+        "zh-TW": "Ferrari 將 F50 定位為品牌 50 週年紀念車款。",
+        "ja": "FerrariはF50を、創業50周年を記念するアニバーサリーモデルとして紹介しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Magic of Fifty",
+      "source_url": "https://www.ferrari.com/ko-KR/magazine/articles/magic-fifty-for-the-magazine"
+    },
+    {
+      "id": "model:ferrari:j50",
+      "summary": {
+        "en": "Ferrari links the J50 to 50 years of Ferrari in Japan; it does not separately decode the letters and number.",
+        "zh-CN": "法拉利将 J50 与品牌进入日本市场 50 周年相联系；官方资料未单独解释字母和数字各自的含义。",
+        "zh-TW": "Ferrari 將 J50 與品牌進入日本市場 50 週年相連結；官方資料未個別解釋字母與數字的含義。",
+        "ja": "FerrariはJ50を日本での50周年と結び付けていますが、文字と数字の個別の意味は説明していません。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "The Magic of Fifty",
+      "source_url": "https://www.ferrari.com/ko-KR/magazine/articles/magic-fifty-for-the-magazine"
+    },
+    {
+      "id": "model:ferrari:458",
+      "summary": {
+        "en": "Ferrari links 458 Italia’s number to engine capacity; the car has a 4.5-litre V8.",
+        "zh-CN": "法拉利称，458 Italia 中的数字与发动机排量有关；该车搭载 4.5 升 V8 发动机。",
+        "zh-TW": "Ferrari 表示，458 Italia 中的數字與引擎排氣量有關；該車搭載 4.5 升 V8 引擎。",
+        "ja": "Ferrariは458 Italiaの数字がエンジン排気量に関係すると説明しており、同車は4.5リッターV8を搭載します。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Benchmark Car: Ferrari History",
+      "source_url": "https://www.ferrari.com/en-CL/history/moments/2009/benchmark-car/more"
+    },
+    {
+      "id": "model:ferrari:ff",
+      "summary": {
+        "en": "Ferrari explains FF as “Ferrari Four”: it refers to both four-wheel drive and four seats.",
+        "zh-CN": "法拉利将 FF 解释为“Ferrari Four”，既指四轮驱动，也指四个座位。",
+        "zh-TW": "法拉利將 FF 解釋為「Ferrari Four」，兼指四輪驅動與四個座位。",
+        "ja": "FerrariはFFを「Ferrari Four」と説明し、四輪駆動と4座の両方を指しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "FF for Every Condition",
+      "source_url": "https://www.ferrari.com/en-HR/history/moments/2011/ff-for-every-condition/more"
+    },
+    {
+      "id": "model:ferrari:monza-sp1",
+      "summary": {
+        "en": "Ferrari says the Monza name draws inspiration from its historic 750 Monza and 860 Monza.",
+        "zh-CN": "法拉利称，Monza SP1 的名称取意于历史上的 750 Monza 与 860 Monza。",
+        "zh-TW": "法拉利表示，Monza SP1 的名稱取意於歷史上的 750 Monza 與 860 Monza。",
+        "ja": "Ferrariによると、Monzaの名称は歴代の750 Monzaと860 Monzaに着想を得ています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ferrari Monza SP1 and SP2: the First in a New Concept of Limited Series ‘Icona’ Cars",
+      "source_url": "https://www.ferrari.com/en-BO/corporate/articles/ferrari-monza-sp1-and-sp2-the-first-in-a-new-concept-of-limited-series-icona-cars"
+    },
+    {
+      "id": "model:ferrari:gtc4lusso",
+      "summary": {
+        "en": "Ferrari says GTC4Lusso recalls the historic 330 GT 2+2 and 250 GT Berlinetta Lusso.",
+        "zh-CN": "法拉利称，GTC4Lusso 的命名呼应了 330 GT 2+2 与 250 GT Berlinetta Lusso 等历史车型。",
+        "zh-TW": "法拉利表示，GTC4Lusso 的命名呼應了 330 GT 2+2 與 250 GT Berlinetta Lusso 等歷史車型。",
+        "ja": "Ferrariによると、GTC4Lussoの名称は330 GT 2+2や250 GT Berlinetta Lussoなどの歴代車にちなんでいます。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ferrari Prospectus – Final Version (2016)",
+      "source_url": "https://cdn.ferrari.com/cms/network/media/pdf/ferrari_prospectus_-_final_version_-_14.3.2016.pdf"
+    },
+    {
+      "id": "model:ferrari:laferrari",
+      "summary": {
+        "en": "Ferrari says the name implies a quintessential car from Maranello.",
+        "zh-CN": "法拉利称，这个名字意在表达一款代表马拉内罗品牌精髓的车型。",
+        "zh-TW": "Ferrari 表示，這個名稱意在表達一款代表馬拉內羅品牌精髓的車型。",
+        "ja": "Ferrariは、この名前がマラネッロのブランドを体現する究極の一台であることを示すと説明しています。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "Ferrari 90th-Anniversary Press Material",
+      "source_url": "https://www.ferrari.com/content/dam/ferrari-fcom/old/pdf/pr_90_years_eng_fin.pdf"
+    },
+    {
+      "id": "model:ferrari:testarossa",
+      "summary": {
+        "en": "Ferrari traces the Testarossa name to the red cam covers of its 1956 racing engines; the name later returned on the 1984 road car.",
+        "zh-CN": "法拉利称，Testarossa 之名源自 1956 年赛车发动机的红色凸轮室盖，后来用于 1984 年公路车型。",
+        "zh-TW": "法拉利表示，Testarossa 之名源自 1956 年賽車引擎的紅色凸輪室蓋，後來用於 1984 年公路車型。",
+        "ja": "Ferrariによると、Testarossaの名は1956年のレーシングエンジンの赤いカムカバーに由来し、1984年のロードカーにも受け継がれました。"
+      },
+      "source_language": "en",
+      "canonical_name_column": "en",
+      "source_title": "849 Testarossa",
+      "source_url": "https://www.ferrari.com/content/dam/ferrari-fcom/news/corporate/2025/09/pdf/CS_849_Testarossa_gbr.pdf"
+    }
+  ]
+}

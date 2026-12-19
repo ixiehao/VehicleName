@@ -1,0 +1,152 @@
+{
+  "models": [
+    {
+      "id": "model:fiat:5e41c4ca7b",
+      "explained_name_form": "Siena",
+      "summary": {
+        "en": "Fiat says the Siena name pays homage to the Tuscan city of Siena.",
+        "zh-CN": "菲亚特官方称，Siena 之名是向托斯卡纳大区的锡耶纳城致敬。",
+        "zh-TW": "飛雅特官方表示，Siena 之名是向托斯卡納大區的錫耶納致敬。",
+        "ja": "FIATは、Sienaの名はトスカーナ州の都市シエナへのオマージュだと説明しています。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Meio italiano, mezzo brasileiro: Fiat relembra sua origem no Dia Nacional do Imigrante Italiano",
+      "source_url": "https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:brava",
+      "explained_name_form": "Brava",
+      "summary": {
+        "en": "Fiat Brasil lists Brava among model names inspired by the Italian language; it gives no more specific derivation.",
+        "zh-CN": "菲亚特巴西官方将 Brava 列为受意大利语启发的车型名之一，但未说明更具体的取名来源。",
+        "zh-TW": "飛雅特巴西官方將 Brava 列為受義大利語啟發的車名之一，但未說明更具體的命名來源。",
+        "ja": "FIATブラジルは、Bravaをイタリア語に着想を得た車名の一つに挙げていますが、具体的な由来までは説明していません。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Meio italiano, mezzo brasileiro: Fiat relembra sua origem no Dia Nacional do Imigrante Italiano",
+      "source_url": "https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:bravo",
+      "explained_name_form": "Bravo",
+      "summary": {
+        "en": "Fiat Brasil lists Bravo among model names inspired by the Italian language; it gives no more specific derivation.",
+        "zh-CN": "菲亚特巴西官方将 Bravo 列为受意大利语启发的车型名之一，但未说明更具体的取名来源。",
+        "zh-TW": "飛雅特巴西官方將 Bravo 列為受義大利語啟發的車名之一，但未說明更具體的命名來源。",
+        "ja": "FIATブラジルは、Bravoをイタリア語に着想を得た車名の一つに挙げていますが、具体的な由来までは説明していません。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Meio italiano, mezzo brasileiro: Fiat relembra sua origem no Dia Nacional do Imigrante Italiano",
+      "source_url": "https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:doblo",
+      "explained_name_form": "Doblò",
+      "summary": {
+        "en": "Fiat Brasil says Doblò is among its model names originating from old Italian coins; it does not identify a specific coin.",
+        "zh-CN": "菲亚特巴西官方称，Doblò 属于源自意大利古代钱币的车型名；未指出具体是哪一种钱币。",
+        "zh-TW": "飛雅特巴西官方表示，Doblò 屬於源自義大利古代錢幣的車名；未指出具體是哪一種錢幣。",
+        "ja": "FIATブラジルによると、Doblòはイタリアの古い貨幣に由来する車名の一つです。特定の貨幣名までは示されていません。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Meio italiano, mezzo brasileiro: Fiat relembra sua origem no Dia Nacional do Imigrante Italiano",
+      "source_url": "https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:ducato",
+      "explained_name_form": "Ducato",
+      "summary": {
+        "en": "Fiat Brasil says Ducato is among its model names originating from old Italian coins; it does not identify a specific coin.",
+        "zh-CN": "菲亚特巴西官方称，Ducato 属于源自意大利古代钱币的车型名；未指出具体是哪一种钱币。",
+        "zh-TW": "飛雅特巴西官方表示，Ducato 屬於源自義大利古代錢幣的車名；未指出具體是哪一種錢幣。",
+        "ja": "FIATブラジルによると、Ducatoはイタリアの古い貨幣に由来する車名の一つです。特定の貨幣名までは示されていません。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Meio italiano, mezzo brasileiro: Fiat relembra sua origem no Dia Nacional do Imigrante Italiano",
+      "source_url": "https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:fiorino",
+      "explained_name_form": "Fiorino",
+      "summary": {
+        "en": "Fiat Professional says the Fiorino series was named after a Florentine gold coin.",
+        "zh-CN": "菲亚特 Professional 官方称，Fiorino 车系以佛罗伦萨金币命名。",
+        "zh-TW": "Fiat Professional 官方表示，Fiorino 車系以佛羅倫斯金幣命名。",
+        "ja": "FIAT Professionalによると、Fiorinoシリーズはフィレンツェの金貨にちなんで名付けられました。"
+      },
+      "source_language": "de-DE",
+      "source_title": "Fiorino – ein Traditionsname",
+      "source_url": "https://www.media.stellantis.com/de-de/fiat-professional/press/fiorino-ein-traditionsname",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:multipla",
+      "explained_name_form": "Multipla",
+      "summary": {
+        "en": "Fiat says Multipla is named for how the car “multiplies” the possible uses and configurations of its interior space.",
+        "zh-CN": "菲亚特官方称，Multipla 之名呼应车内空间可灵活组合、拓展多种用途。",
+        "zh-TW": "飛雅特官方表示，Multipla 之名呼應車內空間可靈活組合、拓展多種用途。",
+        "ja": "FIATによると、Multiplaの名は、室内空間の使い方や構成を多様に変えられることに由来します。"
+      },
+      "source_language": "en",
+      "source_title": "MULTIPLA: IN BRIEF",
+      "source_url": "https://www.media.stellantis.com/em-en/fiat/press/multipla-in-brief",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:stilo",
+      "explained_name_form": "Stilo",
+      "summary": {
+        "en": "Fiat says Stilo evokes the idea of “style” and was chosen as a fluid, Italian-sounding name that is easy to pronounce across languages.",
+        "zh-CN": "菲亚特官方称，Stilo 呼应“风格”概念；这个意大利语感的名字流畅易读，便于不同语言发音。",
+        "zh-TW": "飛雅特官方表示，Stilo 呼應「風格」概念；這個帶有義大利語感的名稱流暢易讀，便於不同語言發音。",
+        "ja": "FIATによると、Stiloは「スタイル」の概念を想起させ、各言語で発音しやすい、イタリア語らしい響きの名前です。"
+      },
+      "source_language": "it-IT",
+      "source_title": "Fiat Stilo",
+      "source_url": "https://www.media.stellantis.com/it-it/fiat/press/fiat-stilo",
+      "canonical_name_column": "en"
+    },
+    {
+      "id": "model:fiat:tipo",
+      "explained_name_form": "Tipo",
+      "summary": {
+        "en": "Fiat says the original Tipo deliberately used the name alone to emphasize the model’s substantive novelty and maturity of content.",
+        "zh-CN": "菲亚特官方回顾称，初代 Tipo 特意只用这一名称，以突出车型内容的崭新与成熟。",
+        "zh-TW": "飛雅特官方回顧表示，初代 Tipo 特意只用這個名稱，以凸顯車款內容的嶄新與成熟。",
+        "ja": "FIATによると、初代Tipoは名称を「Tipo」だけにすることで、車の内容における新しさと成熟を際立たせました。"
+      },
+      "source_language": "it-IT",
+      "source_title": "Fiat Tipo: funzionalità, semplicità e personalità compiono trent’anni",
+      "source_url": "https://www.media.stellantis.com/it-it/fiat/press/fiat-tipo-funzionalita-semplicita-e-personalita-compiono-trent-anni",
+      "canonical_name_column": "en"
+    }
+  ],
+  "reviewed_model_ids": [
+    "model:fiat:091013f157",
+    "model:fiat:124",
+    "model:fiat:124-spider",
+    "model:fiat:126",
+    "model:fiat:5e41c4ca7b",
+    "model:fiat:7e37c7e188",
+    "model:fiat:brava",
+    "model:fiat:bravo",
+    "model:fiat:croma",
+    "model:fiat:doblo",
+    "model:fiat:ducato",
+    "model:fiat:f14d4ae730",
+    "model:fiat:fiorino",
+    "model:fiat:multipla",
+    "model:fiat:ottimo",
+    "model:fiat:palio",
+    "model:fiat:punto",
+    "model:fiat:stilo",
+    "model:fiat:tipo"
+  ],
+  "review_note": "2026-10-19：从当前 dist models.list 按 brand=Fiat 筛出 27 款，再与全部 name_origins*.json 中 models 和 reviewed_model_ids 去重求差，得到本批 19 款；新侧车 reviewed_model_ids 与该目标集合精确相等并包含正面释义条目。逐项检索 Stellantis Media/Fiat 官方车型资料和官方历史新闻，按具体车型名组合“nome/nome deriva/significato/meaning/origin”等查询。正式收录 9 条有直接官方依据的说明：Siena 的名字向托斯卡纳城市 Siena 致敬；Fiat Brasil 仅称 Brava、Bravo 属受意大利语启发的车名，不进一步推断词义；Fiat Brasil 将 Doblò 与 Ducato 列为源自意大利古代钱币的名称，但未指明具体币种；Fiat Professional 更具体地说明 Fiorino 系列以佛罗伦萨金币命名；Fiat 直接说明 Multipla 之名呼应车型使车内空间用途和组合“倍增”；Fiat 解释 Stilo 呼应 style/风格概念且便于跨语言发音；Fiat 对 Tipo 的历史回顾称初代车型特意只使用 Tipo 这一名称，以突出内容的新颖与成熟。其余 10 款未找到符合标准的直接名称来源：Perla、124、124 Spider、126、Linea、Croma、Palio Weekend、Ottimo、Palio、Punto。对 Fiat Punto 官方资料只确认名称沿用，未解释初始取名缘由；官方 2016 年 124 Spider 新闻说明新款复用经典车名并向 1966 年车型致敬，但没有解释原始 124 数字名称，且本数据项指 1966–1985 年经典车型，因此没有把复用/致敬混写成原车名释义。Tipo 的资料只纳入官方实际表达的车型命名理念，不把 Tipo 的字面翻译当作官方词源。未用普通词义、外部媒体猜测、字母数字规律或技术代号推导释义。官方参考页：https://www.media.stellantis.com/br-pt/fiat/press/meio-italiano-mezzo-brasileiro-fiat-relembra-sua-origem-no-dia-nacional-do-imigrante-italiano ; https://www.media.stellantis.com/de-de/fiat-professional/press/fiorino-ein-traditionsname ; https://www.media.stellantis.com/em-en/fiat/press/multipla-in-brief ; https://www.media.stellantis.com/it-it/fiat/press/fiat-stilo ; https://www.media.stellantis.com/it-it/fiat/press/fiat-tipo-funzionalita-semplicita-e-personalita-compiono-trent-anni ; https://www.media.stellantis.com/es-es/fiat/press/arranca-la-venta-del-nuevo-fiat-124-spider"
+}

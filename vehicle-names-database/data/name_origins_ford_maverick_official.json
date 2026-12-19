@@ -1,0 +1,17 @@
+{
+  "models": [
+    {
+      "id": "model:ford:maverick",
+      "summary": {
+        "en": "Ford says Maverick means “independent, innovative” in English.",
+        "zh-CN": "福特称，Maverick 在英语中意为“独立、创新”。",
+        "zh-TW": "福特表示，Maverick 在英語中意為「獨立、創新」。",
+        "ja": "フォードによると、Maverickは英語で「独立した、革新的な」という意味です。"
+      },
+      "source_language": "pt-BR",
+      "source_title": "Ford anuncia o lançamento da Maverick no Brasil, uma picape inovadora, versátil e conectada",
+      "source_url": "https://media.ford.com/content/fordmedia/fsa/br/pt/news/2021/08/30/ford-anuncia-o-lancamento-da-maverick-no-brasil--uma-picape-inov.html",
+      "canonical_name_column": "en"
+    }
+  ]
+}
