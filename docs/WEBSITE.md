@@ -12,6 +12,13 @@
 
 `docs/` 仅放维护文档。权威数据与生成数据保留原位置，部署时组合到临时 `_site/`，不在 `website/` 复制一份手工维护的数据。
 
+## 图片与社交分享卡
+
+- README 横幅使用 [`website/assets/vehicle-name-banner.webp`](../website/assets/vehicle-name-banner.webp)：1280 × 640，适合 GitHub README 的响应式展示。该图为文字型插画，使用高质量 WebP；原始 JPEG 继续保留在 `vehicle-names-database/assets/`，供已有外部链接兼容使用。
+- 官网不在首屏插入装饰性位图，避免增加目录检索页面的关键渲染请求。图标继续复用本地 SVG sprite；新增正文图片时，首屏图声明宽高并按需设置 `fetchpriority="high"`，首屏外图片使用 `loading="lazy"` 与 `decoding="async"`。
+- 分享卡使用 [`website/assets/vehicle-name-social.png`](../website/assets/vehicle-name-social.png)：1200 × 630 PNG。它是跨四种界面语言均适用的多语言资料库卡片；`index.html` 通过绝对 HTTPS 地址声明 Open Graph 和 X 标签、MIME、尺寸与替代文字。
+- 发布后从公开 Pages 回读 README 横幅、分享卡和各语言页面的图片状态、MIME、尺寸与标签。图片体积与验证结果记录在当次交付说明中。
+
 ## 本地预览
 
 以下命令从仓库根目录运行。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：
