@@ -3,8 +3,16 @@
 
   const site = "https://ixiehao.github.io/VehicleName/";
   const supported = ["en", "zh-CN", "zh-TW", "ja"];
-  const requested = new URLSearchParams(location.search).get("lang");
-  const lang = supported.includes(requested) ? requested : "zh-CN";
+  const params = new URLSearchParams(location.search);
+  const requested = params.get("lang");
+  const pathLanguage = location.pathname.match(/\/(en|zh-CN|zh-TW|ja)\.html$/)?.[1];
+  if (supported.includes(requested) && requested !== pathLanguage) {
+    params.delete("lang");
+    const root = location.pathname.replace(/(?:index\.html|(?:en|zh-CN|zh-TW|ja)\.html)?$/, "");
+    location.replace(root + requested + ".html" + (params.size ? "?" + params : "") + location.hash);
+    return;
+  }
+  const lang = pathLanguage || "zh-CN";
   const copy = {
     en: {
       meta: "VehicleName | A multilingual vehicle name index", desc: "Search 3,032 vehicle models across English, Simplified Chinese, Traditional Chinese, and Japanese.",
@@ -94,7 +102,7 @@
   document.title = t.meta;
   window.siteLanguage = lang;
   window.siteCopy = t;
-  const canonical = site + "?lang=" + encodeURIComponent(lang);
+  const canonical = site + lang + ".html";
   document.querySelector("#canonical").href = canonical;
   document.querySelector("#og-url").content = canonical;
   ["#meta-description", "#og-description", "#twitter-description"].forEach((selector) => { document.querySelector(selector).content = t.desc; });
@@ -132,10 +140,10 @@
   document.querySelector(".filters").setAttribute("aria-label", t.status + " and " + t.brand);
   document.querySelector("#pagination").setAttribute("aria-label", t.directory + " pagination");
   document.querySelectorAll("#language-nav a[data-language]").forEach((anchor) => {
-    const url = new URL(location.href);
     const code = anchor.dataset.language;
-    url.searchParams.set("lang", code);
-    anchor.href = url.pathname + url.search + url.hash;
+    const query = new URLSearchParams(location.search);
+    query.delete("lang");
+    anchor.href = code + ".html" + (query.size ? "?" + query : "") + location.hash;
     if (code === lang) anchor.setAttribute("aria-current", "page"); else anchor.removeAttribute("aria-current");
   });
   document.querySelectorAll("#status option").forEach((option) => {

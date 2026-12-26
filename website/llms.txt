@@ -4,10 +4,10 @@
 
 ## Pages
 
-- [English](https://ixiehao.github.io/VehicleName/?lang=en)
-- [简体中文](https://ixiehao.github.io/VehicleName/?lang=zh-CN)
-- [繁體中文](https://ixiehao.github.io/VehicleName/?lang=zh-TW)
-- [日本語](https://ixiehao.github.io/VehicleName/?lang=ja)
+- [English](https://ixiehao.github.io/VehicleName/en.md)
+- [简体中文](https://ixiehao.github.io/VehicleName/zh-CN.md)
+- [繁體中文](https://ixiehao.github.io/VehicleName/zh-TW.md)
+- [日本語](https://ixiehao.github.io/VehicleName/ja.md)
 
 ## Data
 

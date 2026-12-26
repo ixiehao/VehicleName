@@ -7,6 +7,7 @@ on:
       - 'website/**'
       - 'vehicle-names-database/dist/vehicle-names-database.json'
       - 'vehicle-names-database/scripts/build_pages_preview.py'
+      - 'scripts/build_pages_languages.py'
       - '.github/workflows/deploy-pages.yml'
   pull_request:
     paths:
@@ -38,6 +39,7 @@ jobs:
           cp -R website/. _site/
           cp vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-database.json
           python3 vehicle-names-database/scripts/build_pages_preview.py vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-preview.json
+          python3 scripts/build_pages_languages.py _site
       - name: Verify Pages artifact upload
         uses: actions/upload-pages-artifact@v5
         with:
@@ -63,6 +65,7 @@ jobs:
           cp -R website/. _site/
           cp vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-database.json
           python3 vehicle-names-database/scripts/build_pages_preview.py vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-preview.json
+          python3 scripts/build_pages_languages.py _site
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:

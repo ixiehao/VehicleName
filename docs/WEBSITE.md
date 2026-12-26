@@ -8,6 +8,8 @@
 - 公开地址：https://ixiehao.github.io/VehicleName/
 - 完整数据：`vehicle-names-database/dist/vehicle-names-database.json`。
 - 预览生成器：`vehicle-names-database/scripts/build_pages_preview.py`。
+- 语言页与 Markdown 生成器：[`scripts/build_pages_languages.py`](../scripts/build_pages_languages.py)，在发布目录生成 `en.html`、`zh-CN.html`、`zh-TW.html`、`ja.html` 与同名 `.md` 镜像，从 `promotion.js` 读取各语言元数据，并同步 `hreflang`、canonical、Markdown 声明与语言导航的 `aria-current`。
+- Search 与 AI 检索入口：[`website/llms.txt`](../website/llms.txt) 指向四语 `.md` 镜像；robots 放行常规与 AI 搜索抓取，sitemap 列出四语 `.html` 地址及其 `hreflang` 互指。
 - 部署工作流：[`deploy-pages.yml`](../.github/workflows/deploy-pages.yml)。
 
 `docs/` 仅放维护文档。权威数据与生成数据保留原位置，部署时组合到临时 `_site/`，不在 `website/` 复制一份手工维护的数据。
@@ -28,10 +30,13 @@ mkdir -p _site/data
 cp -R website/. _site/
 cp vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-database.json
 python3 vehicle-names-database/scripts/build_pages_preview.py vehicle-names-database/dist/vehicle-names-database.json _site/data/vehicle-names-preview.json
+python3 scripts/build_pages_languages.py _site
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 
-打开 <http://127.0.0.1:8000/>。`_site/` 是可再生成的本地产物，不提交。直接服务 `website/` 时可能缺少本地数据；不能只依赖远程回退判断预览成功。复用预览目录前检查其中是否有旧页面遗留。
+打开 <http://127.0.0.1:8000/>。`_site/` 是可再生成的本地产物，不提交。直接服务 `website/` 时可能缺少本地数据；不能只依赖远程回退判断预览成功；`website/` 里没有生成的语言页，缺了 `scripts/build_pages_languages.py _site` 会看不到 `/en.html` 等地址。复用预览目录前检查其中是否有旧页面遗留。
+
+静态语言页：`/en.html`、`/zh-CN.html`、`/zh-TW.html`、`/ja.html` 由生成器写入 `_site/`；根 `index.html` 的 canonical 指向 `/zh-CN.html`，旧 `?lang=` 链接在浏览器中跳转到对应 `.html`，静态托管无法向不执行脚本的抓取器为同一查询地址提供不同元数据。
 
 ## 验证
 
