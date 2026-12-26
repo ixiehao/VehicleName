@@ -100,12 +100,18 @@
   ["#meta-description", "#og-description", "#twitter-description"].forEach((selector) => { document.querySelector(selector).content = t.desc; });
   ["#og-title", "#twitter-title"].forEach((selector) => { document.querySelector(selector).content = t.meta; });
 
-  const schema = { "@context": "https://schema.org", "@type": "Dataset", name: "VehicleName", description: t.desc, url: canonical,
-    sameAs: "https://github.com/ixiehao/VehicleName", license: "https://creativecommons.org/licenses/by-sa/4.0/", inLanguage: supported };
-  const schemaScript = document.createElement("script");
-  schemaScript.type = "application/ld+json";
-  schemaScript.textContent = JSON.stringify(schema);
-  document.head.append(schemaScript);
+  const schemaScript = document.querySelector('script[type="application/ld+json"]');
+  if (schemaScript) {
+    const data = JSON.parse(schemaScript.textContent);
+    const nodes = data["@graph"] ?? [data];
+    const dataset = nodes.find((node) => node["@type"] === "Dataset");
+    if (dataset) {
+      dataset.url = canonical;
+      dataset.description = t.desc;
+      dataset.inLanguage = supported;
+      schemaScript.textContent = JSON.stringify(data);
+    }
+  }
 
   const labels = {
     "#brand-caption": lang === "en" ? "Multilingual vehicle name index" : lang === "ja" ? "多言語車名データベース" : lang === "zh-TW" ? "多語汽車名稱資料庫" : "汽车名称资料库",

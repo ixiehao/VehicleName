@@ -31,6 +31,56 @@
     <link rel="stylesheet" href="styles.css?v=20261019-landy-current" />
     <script src="promotion.js?v=20261019-landy-current" defer></script>
     <script src="app.js?v=20261019-landy-current" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://ixiehao.github.io/VehicleName/#website",
+      "url": "https://ixiehao.github.io/VehicleName/",
+      "name": "VehicleName 汽车名称资料库",
+      "alternateName": ["多语言汽车车名资料库", "Multilingual Vehicle Name Database"],
+      "inLanguage": ["en", "zh-CN", "zh-TW", "ja"],
+      "publisher": { "@id": "https://ixiehao.github.io/VehicleName/#author" },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://ixiehao.github.io/VehicleName/?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://ixiehao.github.io/VehicleName/#author",
+      "name": "ixiehao",
+      "url": "https://github.com/ixiehao"
+    },
+    {
+      "@type": "Dataset",
+      "@id": "https://ixiehao.github.io/VehicleName/#dataset",
+      "name": "Multilingual Vehicle Name Database",
+      "alternateName": "多语言汽车车名资料库",
+      "description": "汽车品牌、车型、分级术语与跨市场别名的四语资料库：164 个品牌、3,032 款车型、72 条术语，提供英文、简体中文、繁体中文与日文对照。",
+      "url": "https://ixiehao.github.io/VehicleName/",
+      "version": "1.2.0",
+      "dateModified": "2026-10-19",
+      "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "creator": { "@id": "https://ixiehao.github.io/VehicleName/#author" },
+      "inLanguage": ["en", "zh-CN", "zh-TW", "ja"],
+      "isAccessibleForFree": true,
+      "keywords": ["汽车名称", "车型对照", "多语言资料库", "vehicle names", "car models"],
+      "distribution": {
+        "@type": "DataDownload",
+        "encodingFormat": "application/json",
+        "contentUrl": "https://raw.githubusercontent.com/ixiehao/VehicleName/main/vehicle-names-database/dist/vehicle-names-database.json"
+      }
+    }
+  ]
+}
+    </script>
   </head>
   <body
     data-preview-source="./data/vehicle-names-preview.json"
