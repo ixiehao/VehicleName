@@ -33,6 +33,7 @@
       tableCaption: (count) => `Vehicle brands, ${count} four-language model names, and production years`, tableBrand: "Brand / ID",
       pageLabel: (page, pages) => `Page ${page} of ${pages}`, previous: "Previous", next: "Next", footerVersion: (version, date) => `Data v${version} · Updated ${date}`,
       license: "CC BY-SA 4.0", statuses: { current: "Current", "order-suspended": "Orders paused", discontinued: "Discontinued", concept: "Concept" }
+      starAsk: "If this database is useful to you, give it a star on GitHub — it helps more people find it.",
     },
     "zh-CN": {
       meta: "汽车名称资料库｜VehicleName 四语车型速查", desc: "四语汽车名称资料库，收录 3,032 款车型，支持英文、简体中文、繁体中文与日文检索。",
@@ -53,6 +54,7 @@
       tableCaption: (count) => `汽车品牌、${count} 款车型的四语名称与生产年份`, tableBrand: "品牌 / ID",
       pageLabel: (page, pages) => `第 ${page} / ${pages} 页`, previous: "上一页", next: "下一页", footerVersion: (version, date) => `数据版本 ${version} · 更新于 ${date}`,
       license: "CC BY-SA 4.0", statuses: { current: "在售", "order-suspended": "暂停接单", discontinued: "停产", concept: "概念" }
+      starAsk: "如果这个资料库对你有用，欢迎在 GitHub 上点一颗 star，让更多人发现它。",
     },
     "zh-TW": {
       meta: "汽車名稱資料庫｜VehicleName 四語車型速查", desc: "四語汽車名稱資料庫，收錄 3,032 款車型，支援英文、簡體中文、繁體中文與日文搜尋。",
@@ -73,6 +75,7 @@
       tableCaption: (count) => `汽車品牌、${count} 款車型的四語名稱與生產年份`, tableBrand: "品牌 / ID",
       pageLabel: (page, pages) => `第 ${page} / ${pages} 頁`, previous: "上一頁", next: "下一頁", footerVersion: (version, date) => `資料版本 ${version} · 更新於 ${date}`,
       license: "CC BY-SA 4.0", statuses: { current: "現售", "order-suspended": "暫停接單", discontinued: "停產", concept: "概念" }
+      starAsk: "如果這個資料庫對你有用，歡迎在 GitHub 上點一顆 star，讓更多人發現它。",
     },
     ja: {
       meta: "車名データベース｜VehicleName 4言語対応", desc: "英語・簡体字中国語・繁体字中国語・日本語で3,032車種を検索できる自動車名称データベース。",
@@ -93,6 +96,7 @@
       tableCaption: (count) => `自動車ブランド、${count}車種の4言語名と生産年`, tableBrand: "ブランド / ID",
       pageLabel: (page, pages) => `${pages}ページ中 ${page}ページ`, previous: "前へ", next: "次へ", footerVersion: (version, date) => `データ ${version} · 更新日 ${date}`,
       license: "CC BY-SA 4.0", statuses: { current: "販売中", "order-suspended": "新規受注停止", discontinued: "生産終了", concept: "コンセプト" }
+      starAsk: "このデータベースが役に立ったら、GitHub でスターを付けていただけると嬉しいです。",
     }
   };
 
@@ -130,7 +134,7 @@
     "#brand-label": t.brand, "#status-label": t.status, "#reset": t.reset, "#loading-label": t.loadingLabel,
     "#heading-brand": t.tableBrand, "#heading-years": t.years, "#retry-load": t.retry, "#skip-link": t.skipLink,
     "#repository-label": t.repository, "#data-link-label": t.dataLink, "#trust-title": t.trustTitle, "#footer-note": t.trust,
-    "#license-link": t.license, "#previous": t.previous, "#next": t.next
+    "#license-link": t.license, "#star-ask": t.starAsk, "#previous": t.previous, "#next": t.next
   };
   Object.entries(labels).forEach(([selector, value]) => setText(selector, value));
   document.querySelector("#query").placeholder = t.placeholder;
