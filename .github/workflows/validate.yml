@@ -20,13 +20,5 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Validate data integrity
-        working-directory: vehicle-names-database
-        run: python3 scripts/validate.py
-
-      - name: Ensure dist/ is in sync with data/
-        working-directory: vehicle-names-database
-        run: |
-          python3 scripts/build.py
-          git diff --exit-code -- dist/ \
-            || { echo "::error::dist/ 与 data/ 不同步,请先运行 python3 scripts/build.py 并提交 dist/ 产物"; exit 1; }
+      - name: Validate data integrity and dist/ sync
+        run: python3 scripts/maintain.py check-data

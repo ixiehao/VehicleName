@@ -21,6 +21,13 @@ This project loosely follows Semantic Versioning 2.0.0 (MAJOR.MINOR.PATCH):
 - 校正铃木 XBee、国际版 S-Cross、印度 Grand Vitara 与日本 Landy 的市场/销售状态；新增“暂停接单”状态，区分暂停售新订单与永久停产。
 - Corrected the market and sales states for Suzuki XBee, global S-Cross, India-market Grand Vitara, and Japan-market Landy; added `order-suspended` to distinguish a pause in new orders from permanent discontinuation.
 
+### 维护与修正 Maintenance and fixes
+
+- 新增统一维护入口，自动校验及重建分发数据、组装四语官网；Pages 部署复用校验通过的产物。
+- Added a shared maintenance command for dataset validation, regeneration and multilingual site assembly; Pages deploys the verified artifact directly.
+- 修复四种语言官网文案的 JavaScript 语法错误，并在官网构建时检查脚本语法。
+- Fixed JavaScript syntax in all four website language sections and added syntax checking to site builds.
+
 ### Documentation
 
 - 中英文 README 增补官方车名由来记录规范，四语 README 同步 `order-suspended` 状态说明；根目录徽章中的车型数更新为 3032。

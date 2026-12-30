@@ -32,7 +32,7 @@
       trust: "Regional names and sales status can change by market and over time. Confirm official naming with the manufacturer.",
       tableCaption: (count) => `Vehicle brands, ${count} four-language model names, and production years`, tableBrand: "Brand / ID",
       pageLabel: (page, pages) => `Page ${page} of ${pages}`, previous: "Previous", next: "Next", footerVersion: (version, date) => `Data v${version} · Updated ${date}`,
-      license: "CC BY-SA 4.0", statuses: { current: "Current", "order-suspended": "Orders paused", discontinued: "Discontinued", concept: "Concept" }
+      license: "CC BY-SA 4.0", statuses: { current: "Current", "order-suspended": "Orders paused", discontinued: "Discontinued", concept: "Concept" },
       starAsk: "If this database is useful to you, give it a star on GitHub — it helps more people find it.",
     },
     "zh-CN": {
@@ -53,7 +53,7 @@
       trust: "地区名称与销售状态可能随市场和时间变化；正式用名请以制造商公布的信息为准。",
       tableCaption: (count) => `汽车品牌、${count} 款车型的四语名称与生产年份`, tableBrand: "品牌 / ID",
       pageLabel: (page, pages) => `第 ${page} / ${pages} 页`, previous: "上一页", next: "下一页", footerVersion: (version, date) => `数据版本 ${version} · 更新于 ${date}`,
-      license: "CC BY-SA 4.0", statuses: { current: "在售", "order-suspended": "暂停接单", discontinued: "停产", concept: "概念" }
+      license: "CC BY-SA 4.0", statuses: { current: "在售", "order-suspended": "暂停接单", discontinued: "停产", concept: "概念" },
       starAsk: "如果这个资料库对你有用，欢迎在 GitHub 上点一颗 star，让更多人发现它。",
     },
     "zh-TW": {
@@ -74,7 +74,7 @@
       trust: "地區名稱與銷售狀態可能隨市場和時間變化；正式名稱請以製造商公布的資訊為準。",
       tableCaption: (count) => `汽車品牌、${count} 款車型的四語名稱與生產年份`, tableBrand: "品牌 / ID",
       pageLabel: (page, pages) => `第 ${page} / ${pages} 頁`, previous: "上一頁", next: "下一頁", footerVersion: (version, date) => `資料版本 ${version} · 更新於 ${date}`,
-      license: "CC BY-SA 4.0", statuses: { current: "現售", "order-suspended": "暫停接單", discontinued: "停產", concept: "概念" }
+      license: "CC BY-SA 4.0", statuses: { current: "現售", "order-suspended": "暫停接單", discontinued: "停產", concept: "概念" },
       starAsk: "如果這個資料庫對你有用，歡迎在 GitHub 上點一顆 star，讓更多人發現它。",
     },
     ja: {
@@ -95,7 +95,7 @@
       trust: "地域名や販売状況は市場や時期によって異なる場合があります。正式名称はメーカーの情報をご確認ください。",
       tableCaption: (count) => `自動車ブランド、${count}車種の4言語名と生産年`, tableBrand: "ブランド / ID",
       pageLabel: (page, pages) => `${pages}ページ中 ${page}ページ`, previous: "前へ", next: "次へ", footerVersion: (version, date) => `データ ${version} · 更新日 ${date}`,
-      license: "CC BY-SA 4.0", statuses: { current: "販売中", "order-suspended": "新規受注停止", discontinued: "生産終了", concept: "コンセプト" }
+      license: "CC BY-SA 4.0", statuses: { current: "販売中", "order-suspended": "新規受注停止", discontinued: "生産終了", concept: "コンセプト" },
       starAsk: "このデータベースが役に立ったら、GitHub でスターを付けていただけると嬉しいです。",
     }
   };

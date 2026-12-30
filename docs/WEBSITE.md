@@ -23,7 +23,16 @@
 
 ## 本地预览
 
-以下命令从仓库根目录运行。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：
+[`scripts/maintain.py`](../scripts/maintain.py) 提供本地与 Pages CI 共用的组合构建入口（Python 3.11、Node.js）：
+
+```sh
+python3 scripts/maintain.py build-site
+python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
+```
+
+`build-site` 校验源数据、检查 dist/ 同步及两个 JavaScript 文件的语法，在临时目录组装网站，成功后替换可再生成的 `_site/`。构建失败会保留原预览目录。
+
+对应的独立生成命令如下，仍可用于逐步排查。先按[开发指南](DEVELOPMENT.md)确认生成数据存在并与源数据一致：
 
 ```sh
 mkdir -p _site/data
@@ -50,6 +59,6 @@ git diff --check
 
 ## 发布
 
-Pages 使用 **GitHub Actions**。工作流监听官网、完整数据、预览生成器和自身配置；先复制 `website/`，再加入数据并上传 `_site/`。公开地址不增加 `website/`。
+Pages 使用 **GitHub Actions**。工作流监听官网、数据源、分发数据、生成与维护脚本和自身配置；verify 作业使用组合构建入口并上传 `_site/`，deploy 作业直接发布该已验证产物。公开地址不增加 `website/`。
 
 取得发布授权后推送；部署完成再回读官网、语言与搜索功能、数据请求、robots 和 sitemap。源码移动不需要重发数据库版本或更改数据许可。

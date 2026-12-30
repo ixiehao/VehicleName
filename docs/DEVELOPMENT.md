@@ -29,6 +29,15 @@ git diff --check
 
 嵌套数据包的 README 使用 `cd vehicle-names-database` 后的相对命令，两者等价，不要混用工作目录。构建会更新分发文件；提交源数据时审查并同步这些生成结果。
 
+[`scripts/maintain.py`](../scripts/maintain.py) 提供以上校验和构建步骤的组合入口，脚本自行定位仓库。以下命令从仓库根目录运行：
+
+```sh
+python3 scripts/maintain.py refresh-data  # 校验源数据并更新 dist/
+python3 scripts/maintain.py check-data    # 临时构建并比较 dist/，不覆写现有文件
+```
+
+`validate.yml` 使用 `check-data` 检查两份分发文件；源数据无效或产物缺失、过期时返回非零退出码。数据维护仍需要核对来源及审查实际差异。
+
 ## 官网与发布
 
 [WEBSITE.md](WEBSITE.md) 说明如何把官网源码、完整数据和预览数据组成 Pages 产物。纯文档/目录迁移不改变数据版本、许可证或公开 URL。字段、来源、贡献和许可细则继续使用嵌套数据包的独立文档。
