@@ -61,4 +61,12 @@ git diff --check
 
 Pages 使用 **GitHub Actions**。工作流监听官网、数据源、分发数据、生成与维护脚本和自身配置；verify 作业使用组合构建入口并上传 `_site/`，deploy 作业直接发布该已验证产物。公开地址不增加 `website/`。
 
+发布后的 `readback` 作业使用 verify 阶段记录的文件 SHA-256，逐一检查正式站所有构建文件及站点根地址，HTTP 200 且内容一致才通过。暂时获取不到或内容过期的文件会有限重试；失败时可在站点同步后单独重跑 readback 作业。
+
+在干净检出中也可执行同一回读（依赖 `curl`，临时生成并验证网站，再通过 HTTPS 回读正式官网；现有 `_site/` 目录不受影响）：
+
+```sh
+python3 scripts/maintain.py readback
+```
+
 取得发布授权后推送；部署完成再回读官网、语言与搜索功能、数据请求、robots 和 sitemap。源码移动不需要重发数据库版本或更改数据许可。

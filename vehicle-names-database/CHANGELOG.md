@@ -28,6 +28,9 @@ This project loosely follows Semantic Versioning 2.0.0 (MAJOR.MINOR.PATCH):
 - 修复四种语言官网文案的 JavaScript 语法错误，并在官网构建时检查脚本语法。
 - Fixed JavaScript syntax in all four website language sections and added syntax checking to site builds.
 
+- 新增部署后正式站自动回读，检查所有公开文件的 HTTP 状态和 SHA-256，与已验证产物不一致时有限重试，持续失配使 readback 作业失败。
+- Added post-deployment readback of HTTP responses and SHA-256 against the verified Pages artifact, with bounded retries and failure on persistent mismatches.
+
 ### Documentation
 
 - 中英文 README 增补官方车名由来记录规范，四语 README 同步 `order-suspended` 状态说明；根目录徽章中的车型数更新为 3032。

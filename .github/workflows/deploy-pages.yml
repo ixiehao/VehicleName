@@ -8,8 +8,7 @@ on:
       - 'vehicle-names-database/data/**'
       - 'vehicle-names-database/dist/**'
       - 'vehicle-names-database/scripts/**'
-      - 'scripts/build_pages_languages.py'
-      - 'scripts/maintain.py'
+      - 'scripts/**'
       - '.github/workflows/deploy-pages.yml'
   pull_request:
     paths:
@@ -17,8 +16,7 @@ on:
       - 'vehicle-names-database/data/**'
       - 'vehicle-names-database/dist/**'
       - 'vehicle-names-database/scripts/**'
-      - 'scripts/build_pages_languages.py'
-      - 'scripts/maintain.py'
+      - 'scripts/**'
       - '.github/workflows/deploy-pages.yml'
   workflow_dispatch:
 
@@ -34,6 +32,8 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    outputs:
+      manifest: ${{ steps.manifest.outputs.hashes }}
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -41,8 +41,15 @@ jobs:
         uses: actions/setup-python@v7
         with:
           python-version: "3.11"
+      - name: Test Pages readback
+        run: python3 -B -m unittest discover -s scripts -p 'test_*.py'
       - name: Validate data and generate site preview
         run: python3 scripts/maintain.py build-site
+      - name: Fingerprint verified Pages artifact
+        id: manifest
+        run: |
+          manifest=$(python3 scripts/check_pages.py manifest _site)
+          printf 'hashes=%s\n' "$manifest" >> "$GITHUB_OUTPUT"
       - name: Upload verified Pages artifact
         uses: actions/upload-pages-artifact@v5
         with:
@@ -64,3 +71,17 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v5
+  readback:
+    needs: [verify, deploy]
+    if: github.event_name != 'pull_request'
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Check published Pages responses and SHA-256
+        env:
+          VERIFIED_SITE_MANIFEST: ${{ needs.verify.outputs.manifest }}
+        run: printf '%s' "$VERIFIED_SITE_MANIFEST" | python3 scripts/check_pages.py readback
